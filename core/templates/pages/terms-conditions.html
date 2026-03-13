@@ -1,0 +1,405 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Terms and Conditions" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-16 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-energy-900/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-4 animate-on-scroll fade-in-up">
+            {% trans "Terms and Conditions" %}
+        </h1>
+        <p class="text-carbon-400 text-sm">{% trans "Effective date" %}: 26.01.2026</p>
+    </div>
+</section>
+
+<!-- Content Section -->
+<section class="py-16 bg-white dark:bg-carbon-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="space-y-10">
+
+            <!-- Section 1 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">1</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "COMPANY IDENTIFICATION" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="bg-carbon-50 dark:bg-carbon-900 rounded-xl p-6 border border-carbon-200 dark:border-carbon-800">
+                        <div class="space-y-2">
+                            <p class="text-carbon-600 dark:text-carbon-400"><strong class="text-carbon-900 dark:text-white">{% trans "Company" %}:</strong> VOFFLIGHT SRL</p>
+                            <p class="text-carbon-600 dark:text-carbon-400"><strong class="text-carbon-900 dark:text-white">{% trans "Administrator" %}:</strong> COCIMARIUC VLADISLAV</p>
+                            <p class="text-carbon-600 dark:text-carbon-400"><strong class="text-carbon-900 dark:text-white">{% trans "Address" %}:</strong> mun. Chișinău, Băcioi, str. Andriana, 16/1</p>
+                            <p class="text-carbon-600 dark:text-carbon-400"><strong class="text-carbon-900 dark:text-white">{% trans "Phone" %}:</strong> <a href="tel:+37379198979" class="text-energy-600 hover:underline">+373 79 19 89 79</a></p>
+                            <p class="text-carbon-600 dark:text-carbon-400"><strong class="text-carbon-900 dark:text-white">{% trans "Email" %}:</strong> <a href="mailto:contact@energiq.md" class="text-energy-600 hover:underline">contact@energiq.md</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">2</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "ACCEPTANCE OF TERMS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">2.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Accessing and using the website www.energiq.md implies acceptance of these Terms and Conditions (T&C)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">2.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "If we use contact forms, quote requests, appointments or (when available) payment functions, express checking of 'I accept the Terms and Conditions' may be required." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">2.3.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "If you do not agree with the T&C, please do not use the website." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">3</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "SCOPE OF APPLICATION" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">3.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "The website functions primarily as a 'business card' and presentation portal for the design, installation, maintenance, energy audit, industrial automation and renewable energy solutions services of VOFFLIGHT SRL, as well as, when available, as an interface for quote requests or online payments." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">3.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "The website can be used by anyone. The conclusion of contracts for services takes place on the basis of offers transmitted by the Company and accepted in writing by the client (order/contract). Online purchases, if activated, can only be made by adults with full legal capacity or by the legal representative." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 4 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">4</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "DESCRIPTION OF SERVICES" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">4.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Services may include, but are not limited to: electrical systems and automation design (including 3D modeling), installation and commissioning, maintenance, energy audit, studies and consulting, photovoltaic/renewable energy solutions, efficiency and consumption optimization." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">4.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Service descriptions, technical specifications, applicable standards, execution stages, estimated deadlines and deliverables are communicated in the offer/contract and may be detailed in technical annexes." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">4.3.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We reserve the right to update the website content, portfolio, features and availability of services. The provisions of point 17 apply accordingly." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 5 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">5</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "PRICES, QUOTES AND DISPLAY ERRORS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">5.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Prices displayed on the website (if any) are for informational purposes. The firm offer (quote, deadlines) is transmitted after technical analysis and may include a site visit." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">5.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We reserve the right to correct obvious price/description errors. In such cases, we inform you and offer you the option to confirm the corrected offer or to cancel without costs." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 6 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">6</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "CONTRACT CONCLUSION" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">6.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Typical steps: quote request, technical evaluation, offer/contract transmission, acceptance, (if applicable) advance payment, execution planning." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">6.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "The contract is considered concluded at the time of written acceptance of the offer/contract; for online payments (if activated), upon payment confirmation you will receive a confirmation on a durable medium (email)." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 7 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">7</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "PAYMENTS AND SECURITY" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">7.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Accepted payment methods (e.g., bank card on the processor's secure page) are displayed at checkout or mentioned in the offer/contract." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">7.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Card data is processed exclusively by the payment processor; the Company does not store or access complete card data." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">7.3.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "For fraud prevention, we may request additional verifications or refuse transactions." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 8 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">8</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "SCHEDULING, EXECUTION AND RECEPTION OF SERVICES" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">8.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Scheduling of interventions/execution is done by mutual agreement, depending on team availability and technical particularities." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">8.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Service reception is done through minutes/intervention report; for projects, testing, commissioning and training stages apply." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">8.3.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "For equipment solutions, deadlines may depend on stocks/transport and other factors independent of the Company (customs, suppliers)." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 9 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">9</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "RIGHT OF WITHDRAWAL (CONSUMERS) AND SERVICE PARTICULARITIES" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">9.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "For services started at the express request of the consumer before the expiry of the legal withdrawal period, they may lose the right of withdrawal proportionally to the service provided, according to legislation." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">9.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "For products/equipment procured on order, withdrawal exceptions may apply according to law and supplier policies." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 10 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">10</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "INTELLECTUAL PROPERTY" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">10.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "All rights to trademarks, texts, design, photographs, technical materials and website content belong to VOFFLIGHT SRL or partners/licensors." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">10.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Copying/reproduction of website content without the written consent of the rights holders is prohibited." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 11 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">11</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "USER ACCOUNTS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">11.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "You are responsible for the confidentiality of authentication data and actions from your account." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">11.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We may suspend/close accounts in case of abuse, fraud or non-compliance with T&C." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 12 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">12</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "ACCEPTABLE USE OF THE WEBSITE" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">12.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "It is prohibited to use the website for illegal activities, malware distribution, unauthorized access attempts, automatic data collection without consent, or any actions that may affect the integrity/security of services." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 13 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">13</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "LIMITATION OF LIABILITY" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">13.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "To the extent permitted by law, our liability for claims related to website use is limited to direct, foreseeable and proven damage; for projects/works, contractual limitations and conditions apply." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">13.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We are not liable for indirect losses, loss of opportunity, data/profit losses, interruptions caused by third-party services, suppliers, networks or factors beyond our control." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 14 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">14</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "FORCE MAJEURE" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">14.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Neither party is liable for non-performance in cases of justifiable impediment according to the Civil Code of the Republic of Moldova; the affected party will notify the other party." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 15 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">15</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "THIRD-PARTY LINKS AND SERVICES" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">15.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "The website may contain links to third-party services (payment pages, external tools). We do not control their content or availability." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 16 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">16</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "PRIVACY AND COOKIES" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">16.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Data processing takes place according to the Privacy Policy and Cookie Policy published on the website." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">16.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "When using online payments (if available), certain data may be transmitted to the bank processor, strictly for transaction processing and fraud prevention." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 17 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">17</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "MODIFICATION OF T&C" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">17.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We may update the T&C at any time; the version in force is the one published on the website at the time of use." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">17.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "For substantial changes concerning ongoing contracts, we will inform by reasonable means (email/account display, if available)." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 18 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">18</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "APPLICABLE LAW AND DISPUTE RESOLUTION" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">18.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "This document is governed by the law of the Republic of Moldova." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">18.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Disputes are resolved amicably; otherwise, they are under the jurisdiction of the courts in Chișinău municipality. Consumers may use alternative mechanisms where available." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 19 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">19</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "SPECIAL PROVISIONS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">19.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Automatic renewal of certain services (if subscriptions, monitoring, maintenance exist) is done only with prior consent and with the possibility of stopping before the renewal date." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">19.2.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Upon termination of a subscription, access to included services ceases at the end of the already paid period, unless otherwise provided in the offer." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 20 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">20</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "RESTRICTIVE MEASURES / EXPORT" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">20.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Products/services cannot be used for purposes prohibited by applicable sanctions regimes; we reserve the right to block delivery/activation in such situations." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 21 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">21</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "LANGUAGE VERSIONS" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 font-medium">21.1.</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "In case of discrepancies between language versions, the Romanian version prevails, unless otherwise indicated." %}</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}

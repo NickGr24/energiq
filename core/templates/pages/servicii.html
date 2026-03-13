@@ -1,0 +1,151 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% trans "Services" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-20 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-energy-900/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-6 animate-on-scroll fade-in-up">
+            {% trans "Complete services from A to Z" %}
+        </h1>
+        <p class="text-xl text-carbon-300 max-w-3xl mx-auto animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "From design and installation to maintenance and consulting, we offer complete solutions for all your energy needs." %}
+        </p>
+    </div>
+</section>
+
+<!-- Services Grid -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-group">
+
+            <!-- Service 1: Proiectare 3D -->
+            <a href="{% url 'core:proiectare_3d' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/proiectare.webp' %}" alt="{% trans 'Electrical systems design' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Electrical systems design" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Advanced 3D electrical design for maximum precision and complete visualization of electrical systems." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Service 2: Instalare & Mentenanță -->
+            <a href="{% url 'core:instalare_mentenanta' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/instalare-mentenanta.webp' %}" alt="{% trans 'Installation & Maintenance' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Installation & Maintenance" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Professional installation and periodic maintenance for the safety and efficiency of electrical installations." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Service 3: Energie regenerabilă -->
+            <a href="{% url 'core:energie_regenerabila' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/energie-regenerabila.webp' %}" alt="{% trans 'Renewable energy' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Renewable energy" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Complete renewable energy solutions: photovoltaic, wind and other green energy sources." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Service 4: Audituri energetice -->
+            <a href="{% url 'core:audituri_energetice' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/audit-energetic.webp' %}" alt="{% trans 'Energy audits' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Energy audits" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Detailed energy audits to identify savings and efficiency opportunities." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Service 5: Automatizare industrială -->
+            <a href="{% url 'core:automatizare' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/automatizare.webp' %}" alt="{% trans 'Industrial automation' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Industrial automation" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Advanced industrial automation to optimize processes and reduce operational costs." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Service 6: Studii de fezabilitate -->
+            <a href="{% url 'core:studii_fezabilitate' %}" class="group block bg-carbon-50 dark:bg-carbon-900 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-video overflow-hidden">
+                    <img src="{% static 'images/servicii/studii-fezabilitate.webp' %}" alt="{% trans 'Feasibility studies' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Feasibility studies" %}</h3>
+                    <p class="text-carbon-600 dark:text-carbon-400 mb-4">{% trans "Technical-economic and feasibility studies to support investment decisions." %}</p>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Details" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-carbon-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display font-bold text-3xl md:text-4xl text-white mb-6 animate-on-scroll fade-in-up">
+            {% trans "Don't know where to start?" %}
+        </h2>
+        <p class="text-xl text-carbon-300 mb-10 animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "Request a free consultation and we will analyze your needs together to find the optimal solution." %}
+        </p>
+        <a href="{% url 'core:contact' %}" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-energy-600 to-energy-700 hover:from-energy-500 hover:to-energy-600 text-white font-display font-semibold rounded-xl transition-all animate-on-scroll scale-in" style="animation-delay: 0.4s;">
+            {% trans "Request free consultation" %}
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+        </a>
+    </div>
+</section>
+{% endblock %}

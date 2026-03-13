@@ -1,0 +1,120 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block title %}{% trans "Projects" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-20 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-energy-900/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-6 animate-on-scroll fade-in-up">
+            {% trans "Measurable results for our clients" %}
+        </h1>
+        <p class="text-xl text-carbon-300 max-w-3xl mx-auto animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "Real case studies with measurable KPIs. This is what success looks like in energy projects." %}
+        </p>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 stagger-group">
+        {% for project in projects %}
+        <article class="bg-carbon-50 dark:bg-carbon-900 rounded-3xl overflow-hidden stagger-item animate-on-scroll fade-in-up border border-carbon-100 dark:border-carbon-800">
+            <div class="grid lg:grid-cols-2">
+                <div class="aspect-video lg:aspect-auto bg-gradient-to-br from-energy-700 to-carbon-800 relative group overflow-hidden {% if forloop.counter|divisibleby:2 %}lg:order-2{% endif %}">
+                    {% if project.video %}
+                    <!-- Video Background -->
+                    <video
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="auto"
+                        class="absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-1000 group-hover:scale-105"
+                        onloadeddata="this.style.opacity='0.7'"
+                    >
+                        <source src="{{ project.video.url }}" type="video/webm">
+                    </video>
+                    <!-- Dark overlay for text readability -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-energy-900/80 to-carbon-900/80 group-hover:from-energy-900/70 group-hover:to-carbon-900/70 transition-all"></div>
+                    {% elif project.image %}
+                    <img src="{{ project.image.url }}" alt="{{ project.title }}" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:scale-105 transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-br from-energy-900/80 to-carbon-900/80"></div>
+                    {% endif %}
+
+                    <!-- Content overlay -->
+                    <div class="relative z-10 h-full flex items-center justify-center p-12">
+                        <div class="text-center">
+                            <div class="inline-block px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full text-white text-sm font-medium mb-4">
+                                {{ project.get_category_display }}
+                            </div>
+                            <h2 class="font-display font-bold text-3xl text-white">{{ project.title }}</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 lg:p-12">
+                    <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-carbon-900 dark:text-white mb-2">{% trans "Context" %}</h3>
+                            <p class="text-carbon-600 dark:text-carbon-400 text-sm">{{ project.context }}</p>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-semibold text-lg text-carbon-900 dark:text-white mb-2">{% trans "Objectives" %}</h3>
+                            <p class="text-carbon-600 dark:text-carbon-400 text-sm">{{ project.objectives }}</p>
+                        </div>
+                    </div>
+
+                    <h3 class="font-display font-semibold text-lg text-carbon-900 dark:text-white mb-4">{% trans "Implemented solution" %}</h3>
+                    <ul class="space-y-2 mb-8">
+                        {% for item in project.get_solution_list %}
+                        <li class="flex items-start gap-3 text-carbon-600 text-sm">
+                            <svg class="w-5 h-5 text-volt-400 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                            {{ item }}
+                        </li>
+                        {% endfor %}
+                    </ul>
+
+                    <div class="grid grid-cols-3 gap-4 mb-8">
+                        <div class="text-center p-4 bg-white rounded-xl">
+                            <div class="font-display font-bold text-2xl text-energy-600">{{ project.kpi1_value }}</div>
+                            <div class="text-carbon-500 dark:text-carbon-400 text-xs">{{ project.kpi1_label }}</div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl">
+                            <div class="font-display font-bold text-2xl text-energy-600">{{ project.kpi2_value }}</div>
+                            <div class="text-carbon-500 dark:text-carbon-400 text-xs">{{ project.kpi2_label }}</div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl">
+                            <div class="font-display font-bold text-2xl text-energy-600">{{ project.kpi3_value }}</div>
+                            <div class="text-carbon-500 dark:text-carbon-400 text-xs">{{ project.kpi3_label }}</div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between">
+                        <span class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Timeline" %}: {{ project.timeline }}</span>
+                        <a href="{% url 'core:contact' %}#contact-form" class="inline-flex items-center gap-2 px-5 py-2.5 bg-energy-600 hover:bg-energy-700 text-white text-sm font-medium rounded-lg transition-colors">
+                            {% trans "Discuss your project" %}
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </article>
+        {% empty %}
+        <!-- Fallback message if no projects -->
+        <div class="text-center py-12">
+            <p class="text-carbon-500 text-lg">{% trans "Projects coming soon..." %}</p>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,20 @@
+[Unit]
+Description=energiq gunicorn daemon
+Requires=energiq.socket
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/energiq
+ExecStart=/var/www/energiq/venv/bin/gunicorn \
+          --access-logfile /var/www/energiq/logs/gunicorn-access.log \
+          --error-logfile /var/www/energiq/logs/gunicorn-error.log \
+          --workers 3 \
+          --bind unix:/run/energiq.sock \
+          energiq.wsgi:application
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

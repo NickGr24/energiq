@@ -1,0 +1,380 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Energy Audits" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-20 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-volt-500/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-volt-400/10 rounded-full mb-6">
+                    <svg class="w-5 h-5 text-volt-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                    </svg>
+                    <span class="text-sm text-volt-400">{% trans "Professional analysis" %}</span>
+                </div>
+                <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-6">
+                    {% trans "Certified Energy Audits" %}
+                </h1>
+                <p class="text-xl text-carbon-300 mb-8">
+                    {% trans "Discover where energy is lost in your building and how you can reduce costs by up to 40%. Audits according to European standards." %}
+                </p>
+                <a href="{% url 'core:contact' %}#contact-form" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-volt-400 to-energy-500 text-white font-display font-semibold rounded-xl hover:opacity-90 transition-opacity">
+                    {% trans "Request free audit" %}
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+            <div class="text-center">
+                <div class="inline-block p-8 bg-carbon-800 rounded-3xl">
+                    <div class="grid grid-cols-3 gap-6 mb-6">
+                        <div class="text-center">
+                            <div class="font-display font-bold text-3xl text-volt-400">500+</div>
+                            <span class="text-carbon-400 text-sm">{% trans "Audits completed" %}</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-display font-bold text-3xl text-energy-400">35%</div>
+                            <span class="text-carbon-400 text-sm">{% trans "Average savings" %}</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-display font-bold text-3xl text-green-400">ISO</div>
+                            <span class="text-carbon-400 text-sm">{% trans "Certified" %}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive Efficiency Quiz -->
+<section class="py-20 bg-white dark:bg-carbon-950" x-data="{
+    currentQuestion: 0,
+    answers: {},
+    submitted: false,
+    questions: [
+        {
+            id: 'building_age',
+            text: '{% trans "How old is your building?" %}',
+            options: [
+                { value: 'new', label: '{% trans "Under 10 years" %}', score: 10 },
+                { value: 'medium', label: '{% trans "10-25 years" %}', score: 6 },
+                { value: 'old', label: '{% trans "Over 25 years" %}', score: 3 }
+            ]
+        },
+        {
+            id: 'insulation',
+            text: '{% trans "What type of insulation does the building have?" %}',
+            options: [
+                { value: 'modern', label: '{% trans "Modern insulation (after 2010)" %}', score: 10 },
+                { value: 'partial', label: '{% trans "Partial insulation" %}', score: 5 },
+                { value: 'none', label: '{% trans "No insulation/don\'t know" %}', score: 2 }
+            ]
+        },
+        {
+            id: 'equipment',
+            text: '{% trans "How old is the HVAC equipment?" %}',
+            options: [
+                { value: 'new', label: '{% trans "Under 5 years" %}', score: 10 },
+                { value: 'medium', label: '{% trans "5-15 years" %}', score: 6 },
+                { value: 'old', label: '{% trans "Over 15 years" %}', score: 2 }
+            ]
+        },
+        {
+            id: 'monitoring',
+            text: '{% trans "Do you have a consumption monitoring system?" %}',
+            options: [
+                { value: 'smart', label: '{% trans "Yes, with real-time analysis" %}', score: 10 },
+                { value: 'basic', label: '{% trans "Only classic meters" %}', score: 5 },
+                { value: 'none', label: '{% trans "I don\'t monitor" %}', score: 1 }
+            ]
+        }
+    ],
+    get totalScore() {
+        let sum = 0;
+        for (let key in this.answers) {
+            sum += this.answers[key];
+        }
+        return sum;
+    },
+    get maxScore() {
+        return this.questions.length * 10;
+    },
+    get efficiencyPercent() {
+        return Math.round((this.totalScore / this.maxScore) * 100);
+    },
+    get recommendation() {
+        const pct = this.efficiencyPercent;
+        if (pct >= 80) return { level: '{% trans "Excellent" %}', color: 'green', text: '{% trans "Your building is energy efficient! An audit could identify small optimizations." %}' };
+        if (pct >= 50) return { level: '{% trans "Medium" %}', color: 'yellow', text: '{% trans "There is significant savings potential. A complete audit is recommended." %}' };
+        return { level: '{% trans "Urgent" %}', color: 'red', text: '{% trans "The building is losing a lot of energy. An energy audit is essential to reduce costs." %}' };
+    },
+    selectAnswer(questionId, score) {
+        this.answers[questionId] = score;
+        if (this.currentQuestion < this.questions.length - 1) {
+            setTimeout(() => this.currentQuestion++, 300);
+        }
+    },
+    canSubmit() {
+        return Object.keys(this.answers).length === this.questions.length;
+    }
+}">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="font-display font-bold text-3xl text-carbon-900 dark:text-white mb-4">{% trans "Quick test: How efficient is your building?" %}</h2>
+            <p class="text-carbon-600 dark:text-carbon-400">{% trans "Answer 4 questions and find out the savings potential" %}</p>
+        </div>
+
+        <div class="bg-carbon-50 dark:bg-carbon-800 rounded-3xl p-8">
+            <!-- Progress -->
+            <div class="mb-8">
+                <div class="flex justify-between text-sm text-carbon-500 dark:text-carbon-400 mb-2">
+                    <span>{% trans "Progress" %}</span>
+                    <span x-text="Object.keys(answers).length + '/' + questions.length"></span>
+                </div>
+                <div class="h-2 bg-carbon-200 dark:bg-carbon-700 rounded-full overflow-hidden">
+                    <div class="h-full bg-gradient-to-r from-energy-600 to-volt-400 transition-all duration-500"
+                         :style="'width: ' + (Object.keys(answers).length / questions.length * 100) + '%'"></div>
+                </div>
+            </div>
+
+            <!-- Questions -->
+            <template x-if="!submitted">
+                <div>
+                    <template x-for="(q, index) in questions" :key="q.id">
+                        <div x-show="currentQuestion === index" x-transition:enter="transition ease-out duration-300"
+                             x-transition:enter-start="opacity-0 transform translate-x-4"
+                             x-transition:enter-end="opacity-100 transform translate-x-0">
+                            <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-6" x-text="q.text"></h3>
+                            <div class="space-y-3">
+                                <template x-for="opt in q.options" :key="opt.value">
+                                    <button @click="selectAnswer(q.id, opt.score)"
+                                            :class="answers[q.id] === opt.score ? 'border-energy-600 bg-energy-50 dark:bg-energy-900/30' : 'border-carbon-200 dark:border-carbon-600 hover:border-energy-300'"
+                                            class="w-full p-4 text-left border-2 rounded-xl transition-all">
+                                        <span class="font-medium text-carbon-900 dark:text-white" x-text="opt.label"></span>
+                                    </button>
+                                </template>
+                            </div>
+
+                            <!-- Navigation -->
+                            <div class="flex justify-between mt-8">
+                                <button @click="currentQuestion--" x-show="currentQuestion > 0"
+                                        class="px-4 py-2 text-carbon-600 dark:text-carbon-400 hover:text-carbon-900 dark:hover:text-white transition-colors">
+                                    {% trans "Back" %}
+                                </button>
+                                <div x-show="currentQuestion === 0"></div>
+                                <button @click="currentQuestion++" x-show="currentQuestion < questions.length - 1 && answers[q.id]"
+                                        class="px-4 py-2 text-energy-600 hover:text-energy-700 font-medium transition-colors">
+                                    {% trans "Next" %} →
+                                </button>
+                                <button @click="submitted = true" x-show="currentQuestion === questions.length - 1 && canSubmit()"
+                                        class="px-6 py-3 bg-gradient-to-r from-energy-600 to-volt-400 text-white font-medium rounded-xl hover:opacity-90 transition-opacity">
+                                    {% trans "See result" %}
+                                </button>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </template>
+
+            <!-- Results -->
+            <template x-if="submitted">
+                <div x-transition:enter="transition ease-out duration-500"
+                     x-transition:enter-start="opacity-0 transform scale-95"
+                     x-transition:enter-end="opacity-100 transform scale-100"
+                     class="text-center">
+                    <div class="mb-8">
+                        <div class="inline-flex items-center justify-center w-32 h-32 rounded-full mb-4"
+                             :class="{
+                                 'bg-green-100 dark:bg-green-900/30': recommendation.color === 'green',
+                                 'bg-yellow-100 dark:bg-yellow-900/30': recommendation.color === 'yellow',
+                                 'bg-red-100 dark:bg-red-900/30': recommendation.color === 'red'
+                             }">
+                            <span class="font-display font-bold text-4xl"
+                                  :class="{
+                                      'text-green-600': recommendation.color === 'green',
+                                      'text-yellow-600': recommendation.color === 'yellow',
+                                      'text-red-600': recommendation.color === 'red'
+                                  }"
+                                  x-text="efficiencyPercent + '%'"></span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-carbon-900 dark:text-white mb-2">
+                            {% trans "Efficiency level" %}: <span x-text="recommendation.level"></span>
+                        </h3>
+                        <p class="text-carbon-600 dark:text-carbon-400" x-text="recommendation.text"></p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="bg-white dark:bg-carbon-900 rounded-xl p-6">
+                            <div class="font-display font-bold text-2xl text-energy-600" x-text="(100 - efficiencyPercent) + '%'"></div>
+                            <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Improvement potential" %}</p>
+                        </div>
+                        <div class="bg-white dark:bg-carbon-900 rounded-xl p-6">
+                            <div class="font-display font-bold text-2xl text-volt-500">~35%</div>
+                            <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Estimated savings/year" %}</p>
+                        </div>
+                    </div>
+
+                    <a href="{% url 'core:contact' %}#contact-form" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-energy-600 to-volt-400 text-white font-display font-semibold rounded-xl hover:opacity-90 transition-opacity">
+                        {% trans "Request free detailed audit" %}
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+
+                    <button @click="submitted = false; answers = {}; currentQuestion = 0"
+                            class="block mx-auto mt-4 text-carbon-500 hover:text-carbon-700 dark:hover:text-carbon-300 text-sm">
+                        {% trans "Retake test" %}
+                    </button>
+                </div>
+            </template>
+        </div>
+    </div>
+</section>
+
+<!-- Process -->
+<section class="py-20 bg-carbon-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-display font-bold text-3xl text-white mb-4">{% trans "How the energy audit works" %}</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-volt-400 to-energy-500 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-white mb-3">{% trans "Complete scan" %}</h3>
+                <p class="text-carbon-400">{% trans "We thermographically analyze all systems and identify energy loss points" %}</p>
+            </div>
+
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-white mb-3">{% trans "Loss identification" %}</h3>
+                <p class="text-carbon-400">{% trans "We measure exactly how much is lost and where, with concrete figures and clear visualizations" %}</p>
+            </div>
+
+            <div class="text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-white mb-3">{% trans "Concrete recommendations" %}</h3>
+                <p class="text-carbon-400">{% trans "You receive a detailed plan with solutions prioritized by ROI and impact" %}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Problems vs Solutions -->
+<section class="py-20 bg-white dark:bg-carbon-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-display font-bold text-3xl text-carbon-900 dark:text-white mb-4">{% trans "What the energy audit detects" %}</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Problems -->
+            <div class="bg-red-50 dark:bg-red-900/20 rounded-2xl p-8">
+                <h3 class="font-display font-semibold text-xl text-red-700 dark:text-red-400 mb-6 flex items-center gap-2">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                    </svg>
+                    {% trans "Common problems" %}
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Deficient or degraded thermal insulation" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Outdated or inefficient HVAC equipment" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "High consumption lighting" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Losses in the electrical installation" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Lack of automation and control" %}</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Solutions -->
+            <div class="bg-green-50 dark:bg-green-900/20 rounded-2xl p-8">
+                <h3 class="font-display font-semibold text-xl text-green-700 dark:text-green-400 mb-6 flex items-center gap-2">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    {% trans "Recommended solutions" %}
+                </h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Thermal rehabilitation with high-performance materials" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Upgrade to A+++ efficiency HVAC systems" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Complete transition to smart LED lighting" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "Modernization of electrical panels and wiring" %}</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></span>
+                        <span class="text-carbon-700 dark:text-carbon-300">{% trans "BMS implementation for centralized control" %}</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 bg-gradient-to-br from-energy-600 to-energy-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display font-bold text-3xl text-white mb-6">{% trans "First step to efficiency: the free audit" %}</h2>
+        <p class="text-xl text-energy-100 mb-10">
+            {% trans "Schedule a free preliminary evaluation and discover your building's real savings potential." %}
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="tel:+40123456789" class="px-8 py-4 bg-white text-energy-700 font-display font-semibold rounded-xl hover:bg-carbon-100 transition-colors flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                {% trans "Call now" %}
+            </a>
+            <a href="{% url 'core:contact' %}#contact-form" class="px-8 py-4 bg-transparent border-2 border-white text-white font-display font-semibold rounded-xl hover:bg-white/10 transition-colors">
+                {% trans "Fill out the form" %}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

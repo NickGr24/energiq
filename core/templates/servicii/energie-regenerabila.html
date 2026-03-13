@@ -1,0 +1,230 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Renewable Energy" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-20 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-volt-500/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-volt-400/10 rounded-full mb-6">
+                    <svg class="w-5 h-5 text-volt-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <span class="text-sm text-volt-400">{% trans "Clean energy" %}</span>
+                </div>
+                <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-6">
+                    {% trans "Renewable Energy Solutions" %}
+                </h1>
+                <p class="text-xl text-carbon-300 mb-8">
+                    {% trans "Photovoltaic, wind and hybrid systems for energy independence, reduced costs and long-term sustainability." %}
+                </p>
+                <a href="{% url 'core:contact' %}#contact-form" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-volt-400 to-energy-500 text-white font-display font-semibold rounded-xl hover:opacity-90 transition-opacity">
+                    {% trans "Start your journey" %}
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+            <div class="text-center">
+                <div class="inline-block p-8 bg-carbon-800 rounded-3xl">
+                    <div class="grid grid-cols-3 gap-6 mb-6">
+                        <div class="text-center">
+                            <svg class="w-12 h-12 text-yellow-400 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                            </svg>
+                            <span class="text-white text-sm">{% trans "Solar" %}</span>
+                        </div>
+                        <div class="text-center">
+                            <svg class="w-12 h-12 text-volt-400 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.121 15.536c-1.171 1.952-3.07 1.952-4.242 0-1.172-1.953-1.172-5.119 0-7.072 1.171-1.952 3.07-1.952 4.242 0M8 10.5h4m-4 3h4m9-1.5a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span class="text-white text-sm">{% trans "Wind" %}</span>
+                        </div>
+                        <div class="text-center">
+                            <svg class="w-12 h-12 text-green-400 mx-auto mb-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                            </svg>
+                            <span class="text-white text-sm">{% trans "Storage" %}</span>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-r from-volt-400 to-energy-500 rounded-xl p-4">
+                        <span class="font-display font-bold text-4xl text-white">-60%</span>
+                        <p class="text-white/80 text-sm">{% trans "Average monthly savings" %}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solar Calculator - Interactive -->
+<section class="py-20 bg-white dark:bg-carbon-950" x-data="{
+    monthlyBill: 200,
+    systemSize: 10,
+    get savings() { return Math.round(this.monthlyBill * 0.6) },
+    get yearlyTotal() { return this.savings * 12 },
+    get roiYears() { return Math.round((this.systemSize * 800) / this.yearlyTotal * 10) / 10 }
+}">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="font-display font-bold text-3xl text-carbon-900 dark:text-white mb-4">{% trans "Calculate your energy freedom" %}</h2>
+            <p class="text-carbon-600 dark:text-carbon-400">{% trans "Discover how much you can save and how fast you can recover your investment" %}</p>
+        </div>
+
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-carbon-50 dark:bg-carbon-800 rounded-3xl p-8">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-12 h-12 bg-gradient-to-br from-volt-400 to-energy-500 rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white">{% trans "Solar Savings Calculator" %}</h3>
+                        <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Find out how much you can save with renewable energy" %}</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6 mb-8">
+                    <div>
+                        <label class="block text-sm font-medium text-carbon-700 dark:text-carbon-300 mb-2">
+                            {% trans "Current monthly bill" %} (EUR): <span class="text-energy-600 font-bold" x-text="monthlyBill"></span>
+                        </label>
+                        <input type="range" x-model="monthlyBill" min="50" max="1000" step="10"
+                            class="w-full h-2 bg-carbon-200 dark:bg-carbon-700 rounded-lg appearance-none cursor-pointer accent-energy-600">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-carbon-700 dark:text-carbon-300 mb-2">
+                            {% trans "System size" %} (kW): <span class="text-energy-600 font-bold" x-text="systemSize"></span>
+                        </label>
+                        <input type="range" x-model="systemSize" min="3" max="50" step="1"
+                            class="w-full h-2 bg-carbon-200 dark:bg-carbon-700 rounded-lg appearance-none cursor-pointer accent-energy-600">
+                    </div>
+                </div>
+
+                <!-- Results -->
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-white dark:bg-carbon-900 rounded-xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl text-energy-600" x-text="savings + '€'"></div>
+                        <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Monthly savings" %}</p>
+                    </div>
+                    <div class="bg-white dark:bg-carbon-900 rounded-xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl text-volt-500" x-text="yearlyTotal + '€'"></div>
+                        <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Yearly savings" %}</p>
+                    </div>
+                    <div class="bg-white dark:bg-carbon-900 rounded-xl p-6 text-center">
+                        <div class="font-display font-bold text-3xl text-green-600" x-text="roiYears + ' {% trans "years" %}'"></div>
+                        <p class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Investment recovery" %}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Solutions -->
+<section class="py-20 bg-carbon-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-display font-bold text-3xl text-white mb-4">{% trans "Complete solutions for clean energy" %}</h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-volt-400 to-energy-500 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">1</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Design and installation of photovoltaic systems (roof and ground)" %}</p>
+            </div>
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">2</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Wind system integration for hybrid and standalone solutions" %}</p>
+            </div>
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">3</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Energy storage systems (batteries, smart inverters, management)" %}</p>
+            </div>
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">4</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Hybrid solutions combining solar, wind and grid backup" %}</p>
+            </div>
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">5</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Performance monitoring and real-time dashboards" %}</p>
+            </div>
+            <div class="flex items-start gap-4 p-6 bg-carbon-800 rounded-xl">
+                <div class="w-8 h-8 bg-volt-400/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-volt-400 font-display font-bold">6</span>
+                </div>
+                <p class="text-carbon-300">{% trans "Maintenance and warranty support for long-term stability" %}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+{% if faq_items %}
+<section class="py-20 bg-carbon-50 dark:bg-carbon-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "Frequently Asked Questions" %}
+            </h2>
+        </div>
+        <div class="space-y-4" x-data="{ openFaq: null }">
+            {% for faq in faq_items %}
+            <div class="bg-white dark:bg-carbon-800 rounded-2xl shadow-sm border border-carbon-200 dark:border-carbon-700 overflow-hidden">
+                <button @click="openFaq = openFaq === {{ forloop.counter }} ? null : {{ forloop.counter }}" class="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-carbon-50 dark:hover:bg-carbon-700/50 transition-colors">
+                    <span class="font-display font-semibold text-carbon-900 dark:text-white pr-4">{{ faq.question }}</span>
+                    <svg class="w-5 h-5 text-energy-600 flex-shrink-0 transition-transform duration-200" :class="{ 'rotate-180': openFaq === {{ forloop.counter }} }" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+                <div x-show="openFaq === {{ forloop.counter }}" x-collapse class="px-6 pb-5">
+                    <p class="text-carbon-600 dark:text-carbon-300 leading-relaxed">{{ faq.answer }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- CTA -->
+<section class="py-20 bg-gradient-to-br from-volt-400 to-energy-600">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display font-bold text-3xl text-white mb-6">{% trans "Energy freedom for the next 25 years" %}</h2>
+        <p class="text-xl text-white/80 mb-10">
+            {% trans "Invest today in independence and save tomorrow. Let's calculate your benefits together." %}
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="tel:+40123456789" class="px-8 py-4 bg-white text-energy-700 font-display font-semibold rounded-xl hover:bg-carbon-100 transition-colors flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                {% trans "Call now" %}
+            </a>
+            <a href="{% url 'core:contact' %}#contact-form" class="px-8 py-4 bg-transparent border-2 border-white text-white font-display font-semibold rounded-xl hover:bg-white/10 transition-colors">
+                {% trans "Request consultation" %}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,816 @@
+{% extends 'base.html' %}
+{% load static i18n %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative h-[100vh] flex items-center bg-carbon-900 overflow-hidden">
+    <!-- Video Background -->
+    <div class="absolute inset-0 z-0">
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            fetchpriority="high"
+            class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000"
+            onloadeddata="this.style.opacity='1'"
+        >
+            <source src="{% static 'background.webm' %}" type="video/webm">
+            <source src="{% static 'background.mp4' %}" type="video/mp4">
+            <!-- Fallback message for browsers that don't support video -->
+            <p class="text-white text-center">Your browser doesn't support HTML5 video.</p>
+        </video>
+        <!-- Dark overlay for text readability -->
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900/85 via-carbon-900/80 to-carbon-900/85"></div>
+        <div class="absolute inset-0 bg-carbon-900/40"></div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+        <!-- Animated orbs (more subtle with video) -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-energy-600/5 rounded-full blur-3xl animate-pulse-slow"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-volt-400/5 rounded-full blur-3xl animate-pulse-slow" style="animation-delay: 2s;"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 hero-parallax">
+        <!-- Main Headline -->
+        <div class="text-center max-w-4xl mx-auto">
+            <h1 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-white leading-tight mb-6 animate-on-scroll fade-in-up">
+                {% trans "High-precision energy" %}
+                <span class="relative">
+                    <span class="bg-gradient-to-r from-energy-500 via-volt-400 to-energy-500 bg-clip-text text-transparent">{% trans "solutions" %}</span>
+                    <svg class="absolute -bottom-2 left-0 w-full" viewBox="0 0 300 12" fill="none">
+                        <path d="M2 10C50 2 100 2 150 6C200 10 250 10 298 2" stroke="url(#gradient)" stroke-width="3" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#0066FF"/>
+                                <stop offset="50%" style="stop-color:#00D4FF"/>
+                                <stop offset="100%" style="stop-color:#0066FF"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+            </h1>
+            <p class="text-xl md:text-2xl text-carbon-300 mb-10 leading-relaxed animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+                {% trans "3D design, installation, automation and maintenance." %}
+                <span class="text-white">{% trans "Your trusted expert" %}</span> {% trans "in energy efficiency and maximum safety." %}
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-on-scroll fade-in-up" style="animation-delay: 0.4s;">
+                <a href="tel:{{ phone_tel }}" class="group flex items-center gap-3 px-8 py-4 bg-white text-carbon-900 font-display font-semibold rounded-xl hover:bg-carbon-100 transition-colors">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    {% trans "Call now" %}
+                </a>
+                <a href="{% url 'core:contact' %}#contact-form" class="btn-shine group flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-energy-600 to-energy-700 text-white font-display font-semibold rounded-xl hover:from-energy-500 hover:to-energy-600 transition-all">
+                    {% trans "Get free quote" %}
+                    <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute z-10 bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+        <svg class="w-6 h-6 text-carbon-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="py-24 bg-white dark:bg-carbon-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "We solve your energy challenges" %}
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 stagger-group">
+            <!-- Benefit 1 -->
+            <div class="group p-8 bg-carbon-50 dark:bg-carbon-900 rounded-2xl hover:bg-white dark:hover:bg-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-100 dark:hover:border-energy-600/50 stagger-item animate-on-scroll hover-enhance text-center">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform mx-auto">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Guaranteed safety" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                    {% trans "Complete certifications and expertise for total compliance. We work to the strictest standards." %}
+                </p>
+            </div>
+
+            <!-- Benefit 2 -->
+            <div class="group p-8 bg-carbon-50 dark:bg-carbon-900 rounded-2xl hover:bg-white dark:hover:bg-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-100 dark:hover:border-energy-600/50 stagger-item animate-on-scroll hover-enhance text-center">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform mx-auto">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Maximum comfort" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                    {% trans "Personalized projects with 3D precision. We optimize every detail for your comfort." %}
+                </p>
+            </div>
+
+            <!-- Benefit 3 -->
+            <div class="group p-8 bg-carbon-50 dark:bg-carbon-900 rounded-2xl hover:bg-white dark:hover:bg-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all duration-300 border border-transparent dark:border-carbon-800 hover:border-energy-100 dark:hover:border-energy-600/50 stagger-item animate-on-scroll hover-enhance text-center">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform mx-auto">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Real savings" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                    {% trans "We reduce consumption by up to 40%. Energy audits and efficient solutions for long-term savings." %}
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-24 bg-carbon-50 dark:bg-carbon-900 energy-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "Complete services from A to Z" %}
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-group">
+            <!-- Service Cards -->
+            <a href="{% url 'core:proiectare_3d' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/proiectare.webp' %}" alt="{% trans 'Electrical systems design' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Electrical systems design" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <a href="{% url 'core:instalare_mentenanta' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/instalare-mentenanta.webp' %}" alt="{% trans 'Installation & Maintenance' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Installation & Maintenance" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <a href="{% url 'core:energie_regenerabila' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/energie-regenerabila.webp' %}" alt="{% trans 'Renewable energy' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Renewable energy" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <a href="{% url 'core:audituri_energetice' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/audit-energetic.webp' %}" alt="{% trans 'Energy audits' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Energy audits" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <a href="{% url 'core:automatizare' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/automatizare.webp' %}" alt="{% trans 'Industrial automation' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Industrial automation" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+
+            <a href="{% url 'core:studii_fezabilitate' %}" class="group block bg-white dark:bg-carbon-800 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-energy-600/10 transition-all duration-300 border border-carbon-200 dark:border-carbon-700 hover:border-energy-200 dark:hover:border-energy-600 stagger-item animate-on-scroll scale-in">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img src="{% static 'images/servicii/studii-fezabilitate.webp' %}" alt="{% trans 'Feasibility studies' %}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3 group-hover:text-energy-600 transition-colors">{% trans "Feasibility studies" %}</h3>
+                    <div class="flex items-center text-energy-600 font-medium">
+                        <span>{% trans "Learn more" %}</span>
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="py-24 bg-white dark:bg-carbon-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "Why choose ENERGIQ?" %}
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 stagger-group">
+            <div class="text-center stagger-item animate-on-scroll scale-in">
+                <div class="w-16 h-16 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-transform">
+                    <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Guaranteed 3D precision" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "We visualize everything before implementation." %}<br>{% trans "Zero surprises, perfect results." %}</p>
+            </div>
+
+            <div class="text-center stagger-item animate-on-scroll scale-in">
+                <div class="w-16 h-16 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6 -rotate-3 hover:rotate-0 transition-transform">
+                    <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "100% certified team" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "Accredited energy auditor. Authorized electrician." %}<br>{% trans "5+ years experience." %}</p>
+            </div>
+
+            <div class="text-center stagger-item animate-on-scroll scale-in">
+                <div class="w-16 h-16 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-transform">
+                    <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Fast delivery" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "From project to commissioning in just 2-4 weeks." %}</p>
+            </div>
+
+            <div class="text-center stagger-item animate-on-scroll scale-in">
+                <div class="w-16 h-16 bg-gradient-to-br from-energy-600 to-volt-400 rounded-2xl flex items-center justify-center mx-auto mb-6 -rotate-3 hover:rotate-0 transition-transform">
+                    <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-semibold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Best price-quality ratio" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "Invest wisely." %}<br>{% trans "Save in the long term." %}<br>{% trans "Extended warranty." %}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process Roadmap Section -->
+<section class="py-24 bg-carbon-900 relative overflow-hidden">
+    <!-- Background decorations -->
+    <div class="absolute inset-0 opacity-30">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-energy-600/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-volt-400/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-white mb-4">
+                {% trans "How we work" %}
+            </h2>
+            <p class="text-carbon-400 text-lg">{% trans "An efficient process from concept to completion" %}</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full mt-6"></div>
+        </div>
+
+        <!-- S-Curve Roadmap -->
+        <div class="relative max-w-5xl mx-auto">
+            <!-- S-Shaped Timeline SVG - Desktop -->
+            <svg class="absolute left-1/2 top-0 transform -translate-x-1/2 hidden md:block" width="400" height="1300" viewBox="0 0 400 1300" fill="none" xmlns="http://www.w3.org/2000/svg" style="z-index: 0;">
+                <defs>
+                    <linearGradient id="s-curve-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#82CB15;stop-opacity:1" />
+                        <stop offset="50%" style="stop-color:#0066FF;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#00D4FF;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <!-- S-shaped path connecting all 4 points -->
+                <path
+                    id="s-curve-path"
+                    d="M 80 50
+                       C 100 120, 150 200, 220 280
+                       C 250 320, 260 350, 260 380
+                       C 260 480, 240 520, 200 600
+                       C 130 670, 100 700, 100 750
+                       C 100 830, 150 900, 240 960
+                       C 300 1000, 320 1020, 320 1040
+                       C 320 1100, 250 1140, 150 1180
+                       C 100 1200, 80 1220, 80 1250"
+                    stroke="url(#s-curve-gradient)"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    fill="none"
+                    filter="url(#glow)"
+                    opacity="0.8"
+                />
+            </svg>
+
+            <!-- S-Shaped Timeline SVG - Mobile -->
+            <svg class="absolute left-1/2 top-0 transform -translate-x-1/2 block md:hidden" width="100" height="1300" viewBox="0 0 100 1300" fill="none" xmlns="http://www.w3.org/2000/svg" style="z-index: 0;">
+                <defs>
+                    <linearGradient id="s-curve-gradient-mobile" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#82CB15;stop-opacity:1" />
+                        <stop offset="50%" style="stop-color:#0066FF;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#00D4FF;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="glow-mobile">
+                        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <!-- Pronounced S-curve for mobile -->
+                <path
+                    id="s-curve-path-mobile"
+                    d="M 50 50
+                       C 50 120, 80 200, 80 300
+                       C 80 420, 20 550, 20 700
+                       C 20 850, 80 980, 80 1100
+                       C 80 1180, 50 1220, 50 1250"
+                    stroke="url(#s-curve-gradient-mobile)"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    fill="none"
+                    filter="url(#glow-mobile)"
+                    opacity="0.8"
+                />
+            </svg>
+
+            <!-- Step 1 - Start of S-curve (left side) -->
+            <div class="relative mb-16 md:mb-24" style="min-height: 200px;">
+                <div class="md:flex md:items-center">
+                    <!-- Content Left -->
+                    <div class="md:w-5/12 md:pr-12 mb-8 md:mb-0">
+                        <div class="group bg-gradient-to-br from-carbon-800 to-carbon-900 rounded-2xl p-6 py-10 md:p-8 max-w-xs mx-auto md:max-w-none border border-carbon-700 hover:border-energy-600/50 transition-all duration-300 hover:shadow-2xl hover:shadow-energy-600/20 hover:-translate-y-1 animate-on-scroll fade-in-left">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <span class="inline-block px-3 py-1 bg-energy-600/20 text-energy-400 rounded-full text-sm font-medium mb-3">{% trans "Step 1" %}</span>
+                                    <h3 class="font-display font-bold text-2xl text-white mb-3">{% trans "We discover your needs" %}</h3>
+                                    <p class="text-carbon-400 leading-relaxed">{% trans "Free consultation. We analyze the situation and propose personalized solutions for your challenges." %}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Point - positioned along S-curve -->
+                    <div class="timeline-point hidden md:flex absolute items-center justify-center" style="left: calc(50% - 120px); top: 50px; z-index: 10;" data-point="1">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-energy-600 rounded-full animate-ping opacity-75"></div>
+                            <div class="relative w-16 h-16 bg-gradient-to-br from-energy-600 to-energy-700 rounded-full flex items-center justify-center border-4 border-carbon-900 shadow-lg shadow-energy-600/50">
+                                <span class="font-display font-bold text-2xl text-white">01</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Timeline Point - Hidden -->
+                    <div class="timeline-point hidden absolute items-center justify-center" style="left: calc(50% - 8px); top: 50px;" data-point="1">
+                        <div class="relative w-12 h-12 bg-gradient-to-br from-energy-600 to-energy-700 rounded-full flex items-center justify-center border-3 border-carbon-900 shadow-lg shadow-energy-600/50">
+                        </div>
+                    </div>
+
+                    <!-- Empty Right -->
+                    <div class="md:w-5/12"></div>
+                </div>
+            </div>
+
+            <!-- Step 2 - Right side of S-curve -->
+            <div class="relative mb-16 md:mb-24" style="min-height: 250px;">
+                <div class="md:flex md:items-center md:justify-end">
+                    <!-- Empty Left -->
+                    <div class="md:w-5/12"></div>
+
+                    <!-- Timeline Point - positioned along S-curve (right side) -->
+                    <div class="timeline-point hidden md:flex absolute items-center justify-center" style="left: calc(50% + 60px); top: 130px; z-index: 10;" data-point="2">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-energy-600 rounded-full animate-pulse opacity-75"></div>
+                            <div class="relative w-16 h-16 bg-gradient-to-br from-energy-500 to-volt-400 rounded-full flex items-center justify-center border-4 border-carbon-900 shadow-lg shadow-energy-500/50">
+                                <span class="font-display font-bold text-2xl text-white">02</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Timeline Point - Hidden -->
+                    <div class="timeline-point hidden absolute items-center justify-center" style="left: calc(50% + 2px); top: 140px;" data-point="2">
+                        <div class="relative w-12 h-12 bg-gradient-to-br from-energy-500 to-volt-400 rounded-full flex items-center justify-center border-3 border-carbon-900 shadow-lg shadow-energy-500/50">
+                        </div>
+                    </div>
+
+                    <!-- Content Right -->
+                    <div class="md:w-5/12 md:pl-12">
+                        <div class="group bg-gradient-to-br from-carbon-800 to-carbon-900 rounded-2xl p-6 py-10 md:p-8 max-w-xs mx-auto md:max-w-none border border-carbon-700 hover:border-energy-600/50 transition-all duration-300 hover:shadow-2xl hover:shadow-energy-600/20 hover:-translate-y-1 animate-on-scroll fade-in-right">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <span class="inline-block px-3 py-1 bg-energy-600/20 text-energy-400 rounded-full text-sm font-medium mb-3">{% trans "Step 2" %}</span>
+                                    <h3 class="font-display font-bold text-2xl text-white mb-3">{% trans "We design in 3D" %}</h3>
+                                    <p class="text-carbon-400 leading-relaxed">{% trans "Complete visualization. Quick approval. Transparent budget with no surprises." %}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 - Back to left side of S-curve -->
+            <div class="relative mb-16 md:mb-24" style="min-height: 250px;">
+                <div class="md:flex md:items-center">
+                    <!-- Content Left -->
+                    <div class="md:w-5/12 md:pr-12 mb-8 md:mb-0">
+                        <div class="group bg-gradient-to-br from-carbon-800 to-carbon-900 rounded-2xl p-6 py-10 md:p-8 max-w-xs mx-auto md:max-w-none border border-carbon-700 hover:border-energy-600/50 transition-all duration-300 hover:shadow-2xl hover:shadow-energy-600/20 hover:-translate-y-1 animate-on-scroll fade-in-left">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <span class="inline-block px-3 py-1 bg-energy-600/20 text-energy-400 rounded-full text-sm font-medium mb-3">{% trans "Step 3" %}</span>
+                                    <h3 class="font-display font-bold text-2xl text-white mb-3">{% trans "We implement and optimize" %}</h3>
+                                    <p class="text-carbon-400 leading-relaxed">{% trans "Professional installation. Rigorous testing. Continuous support throughout the project." %}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Point - positioned along S-curve (center-left) -->
+                    <div class="timeline-point hidden md:flex absolute items-center justify-center" style="left: calc(50% - 100px); top: 130px; z-index: 10;" data-point="3">
+                        <div class="relative">
+                            <div class="relative w-16 h-16 bg-gradient-to-br from-volt-400 to-energy-600 rounded-full flex items-center justify-center border-4 border-carbon-900 shadow-lg shadow-volt-400/50">
+                                <span class="font-display font-bold text-2xl text-white">03</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Timeline Point - Hidden -->
+                    <div class="timeline-point hidden absolute items-center justify-center" style="left: calc(50% - 14px); top: 140px;" data-point="3">
+                        <div class="relative w-12 h-12 bg-gradient-to-br from-volt-400 to-energy-600 rounded-full flex items-center justify-center border-3 border-carbon-900 shadow-lg shadow-volt-400/50">
+                        </div>
+                    </div>
+
+                    <!-- Empty Right -->
+                    <div class="md:w-5/12"></div>
+                </div>
+            </div>
+
+            <!-- Step 4 - End of S-curve (left side, lower) -->
+            <div class="relative mb-16 md:mb-24" style="min-height: 300px;">
+                <div class="md:flex md:items-center">
+                    <!-- Content Left - now empty for spacing -->
+                    <div class="md:w-5/12 md:pr-12 mb-8 md:mb-0"></div>
+
+                    <!-- Timeline Point - positioned along S-curve (left side, lower) -->
+                    <div class="timeline-point hidden md:flex absolute items-center justify-center" style="left: calc(50% - 120px); top: 100px; z-index: 10;" data-point="4">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-volt-400 rounded-full animate-pulse opacity-75"></div>
+                            <div class="relative w-16 h-16 bg-gradient-to-br from-volt-400 to-volt-500 rounded-full flex items-center justify-center border-4 border-carbon-900 shadow-lg shadow-volt-400/50">
+                                <span class="font-display font-bold text-2xl text-white">04</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Timeline Point - Hidden -->
+                    <div class="timeline-point hidden absolute items-center justify-center" style="left: calc(50% - 8px); top: 200px;" data-point="4">
+                        <div class="relative w-12 h-12 bg-gradient-to-br from-volt-400 to-volt-500 rounded-full flex items-center justify-center border-3 border-carbon-900 shadow-lg shadow-volt-400/50">
+                        </div>
+                    </div>
+
+                    <!-- Content Right -->
+                    <div class="md:w-5/12 md:pl-12">
+                        <div class="group bg-gradient-to-br from-carbon-800 to-carbon-900 rounded-2xl p-6 py-10 md:p-8 max-w-xs mx-auto md:max-w-none border border-carbon-700 hover:border-energy-600/50 transition-all duration-300 hover:shadow-2xl hover:shadow-energy-600/20 hover:-translate-y-1 animate-on-scroll fade-in-right">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <span class="inline-block px-3 py-1 bg-volt-400/20 text-volt-400 rounded-full text-sm font-medium mb-3">{% trans "Step 4" %}</span>
+                                    <h3 class="font-display font-bold text-2xl text-white mb-3">{% trans "Continuous maintenance" %}</h3>
+                                    <p class="text-carbon-400 leading-relaxed">{% trans "24/7 support. Permanent optimization. Extended warranty for your peace of mind." %}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Partners Slider Section -->
+<section class="py-24 bg-white dark:bg-carbon-950 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "Our trusted partners" %}
+            </h2>
+            <p class="text-carbon-600 dark:text-carbon-400 text-lg mb-6">{% trans "We collaborate with leaders in the energy industry from Romania and Moldova" %}</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full"></div>
+        </div>
+
+        <!-- Infinite Slider -->
+        <div class="relative">
+            <!-- Gradient overlays for smooth edges -->
+            <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white dark:from-carbon-950 to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white dark:from-carbon-950 to-transparent z-10 pointer-events-none"></div>
+
+            <div class="clients-slider-container">
+                <div class="clients-slider">
+                    <!-- First set of partner logos -->
+                    <div class="client-logo-item">
+                        <a href="https://anre.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/ANRE.svg' %}" alt="ANRE" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://www.cned.gov.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Centrul National pentru Energie Durabila.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Centrul National pentru Energie Durabila.png' %}" alt="Centrul National pentru Energie Durabila" loading="lazy" width="160" height="64" class="h-16 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="http://facebook.com/ESCOVoltaj" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Esco Voltaj.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Esco Voltaj.png' %}" alt="Esco Voltaj" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://energie.gov.md/ro" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/Ministerul Energiei RM.svg' %}" alt="Ministerul Energiei RM" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://rdp.moldelectrica.md/ro/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Moldelectrica.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Moldelectrica.png' %}" alt="Moldelectrica" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://premierenergy.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Premier-Energy.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Premier-Energy.jpg' %}" alt="Premier Energy" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://renergy.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/Renergy.png' %}" alt="Renergy" loading="lazy" width="160" height="64" class="h-16 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://sarco.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/SARCO.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/SARCO.png' %}" alt="SARCO" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <!-- Duplicate set for seamless loop -->
+                    <div class="client-logo-item">
+                        <a href="https://anre.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/ANRE.svg' %}" alt="ANRE" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://www.cned.gov.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Centrul National pentru Energie Durabila.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Centrul National pentru Energie Durabila.png' %}" alt="Centrul National pentru Energie Durabila" loading="lazy" width="160" height="64" class="h-16 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="http://facebook.com/ESCOVoltaj" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Esco Voltaj.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Esco Voltaj.png' %}" alt="Esco Voltaj" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://energie.gov.md/ro" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/Ministerul Energiei RM.svg' %}" alt="Ministerul Energiei RM" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://rdp.moldelectrica.md/ro/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Moldelectrica.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Moldelectrica.png' %}" alt="Moldelectrica" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://premierenergy.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/Premier-Energy.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/Premier-Energy.jpg' %}" alt="Premier Energy" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://renergy.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <img src="{% static 'images/partners/Renergy.png' %}" alt="Renergy" loading="lazy" width="160" height="64" class="h-16 w-auto object-contain transition-all duration-300">
+                        </a>
+                    </div>
+
+                    <div class="client-logo-item">
+                        <a href="https://sarco.md/" target="_blank" rel="noopener noreferrer" class="client-logo-card group">
+                            <picture>
+                                <source srcset="{% static 'images/partners/SARCO.webp' %}" type="image/webp">
+                                <img src="{% static 'images/partners/SARCO.png' %}" alt="SARCO" loading="lazy" width="200" height="80" class="h-20 w-auto object-contain transition-all duration-300">
+                            </picture>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="mt-16 flex flex-wrap justify-center items-center gap-8 text-center stagger-group">
+            <div class="flex items-center gap-3 stagger-item animate-on-scroll fade-in-up">
+                <div class="w-12 h-12 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="font-display font-bold text-2xl text-carbon-900 dark:text-white counter-animate" data-target="200">0+</div>
+                    <div class="text-carbon-600 dark:text-carbon-400 text-sm">{% trans "Active clients" %}</div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 stagger-item animate-on-scroll fade-in-up">
+                <div class="w-12 h-12 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="font-display font-bold text-2xl text-carbon-900 dark:text-white counter-animate" data-target="500">0+</div>
+                    <div class="text-carbon-600 dark:text-carbon-400 text-sm">{% trans "Completed projects" %}</div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 stagger-item animate-on-scroll fade-in-up">
+                <div class="w-12 h-12 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="font-display font-bold text-2xl text-carbon-900 dark:text-white counter-animate" data-target="15">0+</div>
+                    <div class="text-carbon-600 dark:text-carbon-400 text-sm">{% trans "Years of experience" %}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-24 bg-white dark:bg-carbon-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "What our clients say" %}
+            </h2>
+            <div class="w-20 h-1 bg-gradient-to-r from-energy-600 to-volt-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-group">
+            {% for testimonial in testimonials %}
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll fade-in-up">
+                <div class="flex gap-1 mb-6">
+                    {% for i in "12345" %}
+                    <svg class="w-5 h-5 {% if forloop.counter <= testimonial.rating %}text-yellow-400{% else %}text-carbon-300{% endif %}" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    {% endfor %}
+                </div>
+                <blockquote class="text-lg text-carbon-700 dark:text-carbon-300 mb-6 italic">
+                    "{{ testimonial.quote }}"
+                </blockquote>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-gradient-to-br from-energy-600 to-volt-400 rounded-full flex items-center justify-center text-white font-display font-bold">
+                        {{ testimonial.author_initials }}
+                    </div>
+                    <div>
+                        <div class="font-medium text-carbon-900 dark:text-white">{{ testimonial.author_role }}</div>
+                        <div class="text-carbon-500 dark:text-carbon-400 text-sm">{{ testimonial.company_type }}</div>
+                    </div>
+                </div>
+            </div>
+            {% empty %}
+            <!-- Fallback testimonials if none in database -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll fade-in-up">
+                <div class="flex gap-1 mb-6">
+                    {% for i in "12345" %}
+                    <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    {% endfor %}
+                </div>
+                <blockquote class="text-lg text-carbon-700 dark:text-carbon-300 mb-6 italic">
+                    "{% trans "Impeccable professionalism. They reduced our consumption by 32% in just 6 months." %}"
+                </blockquote>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-gradient-to-br from-energy-600 to-volt-400 rounded-full flex items-center justify-center text-white font-display font-bold">
+                        M.A.
+                    </div>
+                    <div>
+                        <div class="font-medium text-carbon-900 dark:text-white">{% trans "Operations Director" %}</div>
+                        <div class="text-carbon-500 dark:text-carbon-400 text-sm">{% trans "Industrial company" %}</div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-24 bg-gradient-to-br from-energy-600 to-energy-800 dark:from-energy-700 dark:to-carbon-900 relative overflow-hidden">
+    <div class="absolute inset-0 energy-grid opacity-10"></div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-on-scroll fade-in-up">
+        <h2 class="font-display font-bold text-3xl md:text-4xl text-white mb-6">
+            {% trans "Ready to optimize your energy consumption?" %}
+        </h2>
+        <p class="text-xl text-energy-100 dark:text-carbon-300 mb-10">
+            {% trans "Request a free consultation and discover how we can make your energy systems more efficient." %}
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="{% url 'core:contact' %}" class="group px-8 py-4 bg-white text-energy-700 font-display font-semibold rounded-xl hover:bg-carbon-100 transition-colors flex items-center gap-2">
+                {% trans "Request free consultation" %}
+                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+            <a href="tel:{{ phone_tel }}" class="px-8 py-4 bg-transparent border-2 border-white/30 text-white font-display font-semibold rounded-xl hover:bg-white/10 transition-colors flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                {% trans "Call now" %}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,318 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "Privacy Policy" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-16 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-energy-900/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-4 animate-on-scroll fade-in-up">
+            {% trans "Privacy Policy" %}
+        </h1>
+        <p class="text-carbon-400 text-sm">{% trans "Effective date" %}: 26.01.2026</p>
+    </div>
+</section>
+
+<!-- Content Section -->
+<section class="py-16 bgdaj-white dark:bg-carbon-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="space-y-10">
+
+            <!-- Section 1 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">1</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "SCOPE OF APPLICATION" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "This policy explains how we process the personal data of website visitors, clients and potential clients of VOFFLIGHT SRL, as well as persons who communicate with us through online forms, email or telephone. The policy applies together with the Terms and Conditions available at www.energiq.md/terms-and-conditions." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 2 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">2</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "WHAT DATA WE PROCESS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Directly provided data" %}:</strong> {% trans "name and surname, email, phone, company/position, execution/project addresses, billing data, content of messages/quote requests, intervention scheduling preferences." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Data generated/provided by third parties" %}:</strong> {% trans "if online payments are used, payment identifiers (tokenized) from the bank processor, confirmations and transaction status, anti-fraud verifications." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Technical/analytical data" %}:</strong> {% trans "IP addresses, cookie identifiers, browser type/version, device settings, pages visited, usage events (according to cookie settings and consent)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Support/customer relations" %}:</strong> {% trans "request records, support tickets, correspondence and, where applicable, intervention reports/sheets." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">3</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "LEGAL BASIS FOR PROCESSING" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Performance of a contract or pre-contractual steps (quote requests, technical evaluations, service provision, billing)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Fulfillment of legal obligations (fiscal-accounting, archiving)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Legitimate interest (IT security, fraud prevention, service improvement, defense of rights)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Consent (email marketing, non-essential cookies, certain analytics/remarketing). You can withdraw your consent at any time." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 4 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">4</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "PURPOSES OF PROCESSING" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Website administration and provision of informational content." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Management of quote requests, scheduling of visits/executions, contractual and post-sale communication." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Online payment processing (if active) through the bank processor and fraud prevention." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Website usage analysis and experience improvement (only with consent for non-essential cookies)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Direct marketing via email/SMS only with consent." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 5 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">5</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "ONLINE PAYMENTS" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "If you use card payment, payment data is collected and processed on the bank processor's secure page. We do not store or access complete card data. We may receive from the processor information about transaction status, amount, currency and technical identifiers, exclusively for confirmation, settlement and fraud prevention." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 6 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">6</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "RECIPIENTS AND PROCESSORS" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "IT suppliers (hosting, maintenance, email, CRM), commercial bank payment processor (if online payments are active), analytical/anti-fraud solution providers, consultants (legal/accounting), public authorities when required by law. We transmit only necessary data, based on contracts and confidentiality and security obligations." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 7 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">7</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "INTERNATIONAL TRANSFERS" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "If certain suppliers operate outside the Republic of Moldova or in states without an equivalent level of protection, we will ensure adequate safeguards (standard contractual clauses or other recognized mechanisms) and will indicate these transfers in the Cookie Policy/relevant section." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 8 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">8</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "DATA RETENTION" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Contractual and customer relationship data" %}:</strong> {% trans "for the duration of the contractual relationship and a subsequent period necessary for establishing, exercising or defending a right in court." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Financial-accounting documents" %}:</strong> {% trans "according to applicable legislation." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed"><strong class="text-carbon-900 dark:text-white">{% trans "Technical/analytical logs" %}:</strong> {% trans "according to operational cycles and cookie settings (reduced term for IP/ID where possible)." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "Upon expiration of deadlines, data is deleted or securely anonymized." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 9 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">9</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "SECURITY" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "We apply appropriate technical and organizational measures (access control, encryption in transit, data limitation, backup policies, periodic reviews). Although we make reasonable efforts, no system can guarantee absolute security." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 10 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">10</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "YOUR RIGHTS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "You have the right of access, rectification, erasure (under legal conditions), restriction, objection to processing, data portability (where applicable), as well as the right not to be subject to a decision based solely on automated processing, including profiling, if it produces similar legal effects." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "You can withdraw your consent at any time, without affecting the legality of processing performed prior to withdrawal." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "You can file a complaint with the National Center for Personal Data Protection of the Republic of Moldova." %}</p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "To exercise your rights, contact us at" %} <a href="tel:+37379198979" class="text-energy-600 hover:underline">+373 79 19 89 79</a> {% trans "or at" %} <a href="mailto:contact@energiq.md" class="text-energy-600 hover:underline">contact@energiq.md</a>. {% trans "We may request additional information to confirm your identity." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 11 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">11</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "MINORS" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "Our services are primarily aimed at adults. We do not intentionally process minors' data for marketing purposes. If you have reason to believe we have collected data from a minor without the legal representative's consent, please contact us for deletion." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 12 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">12</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "AUTOMATED DECISIONS AND PROFILING" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "We do not make decisions with legal or similar effects solely on the basis of automated processing. We may use aggregate/statistical analyses to improve services, without producing individual legal effects." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 13 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">13</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "THIRD-PARTY LINKS AND SERVICES" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">
+                        {% trans "The website may include links to external services (e.g., bank payment page, analytics solutions). We do not control their policies; please consult the privacy policies of the respective providers." %}
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 14 -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">14</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "POLICY MODIFICATIONS" %}</h2>
+                </div>
+                <div class="pl-11 space-y-3">
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "We may periodically update this policy to reflect legislative or operational changes. The current version is available at" %} <a href="https://www.energiq.md" class="text-energy-600 hover:underline">www.energiq.md</a></p>
+                    </div>
+                    <div class="flex gap-3">
+                        <span class="text-energy-600 mt-1.5">•</span>
+                        <p class="text-carbon-600 dark:text-carbon-400 leading-relaxed">{% trans "If changes are substantial, we will notify users by reasonable means (e.g., banner or email, where applicable)." %}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 15 - Contact -->
+            <div class="animate-on-scroll fade-in-up">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="flex items-center justify-center w-8 h-8 rounded-lg bg-energy-600 text-white font-bold text-sm">15</span>
+                    <h2 class="font-display font-bold text-xl text-carbon-900 dark:text-white">{% trans "CONTACT" %}</h2>
+                </div>
+                <div class="pl-11">
+                    <div class="bg-carbon-50 dark:bg-carbon-900 rounded-xl p-6 border border-carbon-200 dark:border-carbon-800">
+                        <div class="space-y-3">
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "Operator" %}:</strong> ENERGIQ, VOFFLIGHT SRL
+                            </p>
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "Address" %}:</strong> mun. Chișinău, Băcioi, str. Andriana, 16/1
+                            </p>
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "IDNO" %}:</strong> 1024600004896
+                            </p>
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "Email" %}:</strong> <a href="mailto:contact@energiq.md" class="text-energy-600 hover:underline">contact@energiq.md</a>
+                            </p>
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "Phone" %}:</strong> <a href="tel:+37379198979" class="text-energy-600 hover:underline">+373 79 19 89 79</a>
+                            </p>
+                            <p class="text-carbon-600 dark:text-carbon-400">
+                                <strong class="text-carbon-900 dark:text-white">{% trans "Website" %}:</strong> <a href="https://www.energiq.md" class="text-energy-600 hover:underline">www.energiq.md</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}

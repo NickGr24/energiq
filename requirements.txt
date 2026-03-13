@@ -1,0 +1,20 @@
+# Django framework
+Django==5.2.9
+
+# Internationalization
+django-modeltranslation==0.19.11
+
+# Production server
+gunicorn==23.0.0
+
+# PostgreSQL adapter
+psycopg2-binary==2.9.9
+
+# Environment variables
+python-dotenv==1.2.1
+
+# Image processing (for ImageField)
+pillow==10.2.0
+
+# HTTP client (for IP geolocation)
+requests==2.32.3

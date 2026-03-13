@@ -1,0 +1,10 @@
+{% comment %}
+Hreflang tags for SEO - tells search engines about language variants.
+Usage: {% render_hreflang_tags %}
+{% endcomment %}
+{% for lang_code, url in alternate_urls.items %}
+<link rel="alternate" hreflang="{{ lang_code }}" href="{{ url }}">
+{% endfor %}
+{% if default_lang %}
+<link rel="alternate" hreflang="x-default" href="{{ alternate_urls.default_lang }}">
+{% endif %}

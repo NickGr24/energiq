@@ -1,0 +1,8 @@
+[Unit]
+Description=energiq socket
+
+[Socket]
+ListenStream=/run/energiq.sock
+
+[Install]
+WantedBy=sockets.target

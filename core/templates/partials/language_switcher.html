@@ -1,0 +1,52 @@
+{% comment %}
+Language switcher dropdown component.
+Uses Alpine.js for interactivity.
+
+Usage: {% include 'partials/language_switcher.html' %}
+{% endcomment %}
+{% load i18n i18n_extras %}
+{% get_alternate_urls as alternate_urls %}
+{% get_current_language as current_lang %}
+
+<div x-data="{ langOpen: false }" class="relative">
+    <!-- Language Button -->
+    <button
+        @click="langOpen = !langOpen"
+        @click.outside="langOpen = false"
+        class="flex items-center gap-2 px-3 py-2 text-carbon-300 hover:text-white hover:bg-carbon-800/50 rounded-lg transition-colors"
+        aria-label="{% trans 'Change language' %}"
+    >
+        <span class="text-sm font-semibold uppercase">{{ current_lang }}</span>
+        <svg class="w-4 h-4 transition-transform" :class="{ 'rotate-180': langOpen }" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <!-- Dropdown Menu -->
+    <div
+        x-show="langOpen"
+        x-transition:enter="transition ease-out duration-200"
+        x-transition:enter-start="opacity-0 scale-95"
+        x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition ease-in duration-150"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="absolute right-0 mt-2 w-32 bg-carbon-900 border border-carbon-700 rounded-xl shadow-xl overflow-hidden z-50"
+        x-cloak
+    >
+        {% for lang_code, lang_data in alternate_urls.items %}
+        <a
+            href="{{ lang_data.url }}"
+            class="flex items-center justify-between px-4 py-3 hover:bg-carbon-800 transition-colors {% if lang_data.current %}bg-carbon-800/50 text-energy-500{% else %}text-carbon-300 hover:text-white{% endif %}"
+            {% if lang_data.current %}aria-current="true"{% endif %}
+        >
+            <span class="font-semibold uppercase">{{ lang_code }}</span>
+            {% if lang_data.current %}
+            <svg class="w-4 h-4 text-energy-500" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+            </svg>
+            {% endif %}
+        </a>
+        {% endfor %}
+    </div>
+</div>

@@ -1,0 +1,180 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans "About Us" %} - ENERGIQ{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative py-20 bg-carbon-900 overflow-hidden">
+    <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-carbon-900 via-carbon-900 to-energy-900/20"></div>
+        <div class="absolute inset-0 energy-grid opacity-20"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-display font-bold text-4xl md:text-5xl text-white mb-6 animate-on-scroll fade-in-up">
+            {% trans "We build the future of safe and intelligent energy" %}
+        </h1>
+        <p class="text-xl text-carbon-300 max-w-3xl mx-auto animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "At ENERGIQ, innovation and reliability meet precision and passion." %}
+        </p>
+        <a href="#team" class="inline-flex items-center gap-2 mt-8 px-8 py-4 bg-gradient-to-r from-energy-600 to-energy-700 hover:from-energy-500 hover:to-energy-600 text-white font-display font-semibold rounded-xl transition-all animate-on-scroll scale-in" style="animation-delay: 0.4s;" onclick="event.preventDefault(); document.getElementById('team').scrollIntoView({behavior: 'smooth'});">
+            {% trans "Meet our team" %}
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+        </a>
+    </div>
+</section>
+
+<!-- Main Mission Section -->
+<section class="py-20 bg-white dark:bg-carbon-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-6">
+                {% trans "Energy, Innovation and Integrity" %}
+            </h2>
+            <p class="text-lg text-carbon-600 dark:text-carbon-300 max-w-4xl mx-auto">
+                {% trans "ENERGIQ is an engineering company that offers advanced energy and electrical solutions in the construction, industrial and renewable sectors. Our mission is to create safe, efficient and intelligent energy systems through technology, precision and innovation." %}
+            </p>
+        </div>
+
+        <!-- Values Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 stagger-group">
+            <!-- Value 1 -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll scale-in">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-600 to-energy-700 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Safety without compromise" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "We comply with the strictest security standards and certifications" %}</p>
+            </div>
+
+            <!-- Value 2 -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll scale-in">
+                <div class="w-14 h-14 bg-gradient-to-br from-volt-400 to-energy-600 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Innovation through expertise" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "We use state-of-the-art technologies and proven expertise" %}</p>
+            </div>
+
+            <!-- Value 3 -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll scale-in">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-700 to-carbon-800 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Trust through transparency" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "Open communication and measurable results in every project" %}</p>
+            </div>
+
+            <!-- Value 4 -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 hover:shadow-xl hover:shadow-energy-600/10 transition-all stagger-item animate-on-scroll scale-in">
+                <div class="w-14 h-14 bg-gradient-to-br from-energy-600 to-volt-400 rounded-xl flex items-center justify-center mb-6">
+                    <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-3">{% trans "Sustainability through intelligent design" %}</h3>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "We design solutions that protect the environment and reduce costs" %}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Story Section -->
+<section class="py-20 bg-carbon-50 dark:bg-carbon-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-8 text-center animate-on-scroll fade-in-up">
+            {% trans "Our story" %}
+        </h2>
+        <blockquote class="text-xl text-carbon-700 dark:text-carbon-300 italic text-center border-l-4 border-energy-600 pl-6 animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "Founded with the vision of combining engineering excellence with environmental responsibility, ENERGIQ has grown from a local expert to a regional leader in energy design and innovation — serving Moldova, Romania and beyond." %}
+        </blockquote>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section id="team" class="py-20 bg-white dark:bg-carbon-950 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 animate-on-scroll fade-in-up">
+            <h2 class="font-display font-bold text-3xl md:text-4xl text-carbon-900 dark:text-white mb-4">
+                {% trans "Our team" %}
+            </h2>
+            <p class="text-xl text-carbon-600 dark:text-carbon-300">
+                {% trans "Certified professionals passionate about energy innovation" %}
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 stagger-group mb-12">
+            {% for member in team_members %}
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 text-center stagger-item animate-on-scroll fade-in-up">
+                {% if member.photo %}
+                <img src="{{ member.photo.url }}" alt="{{ member.name }}" class="w-24 h-24 rounded-full object-cover mx-auto mb-6">
+                {% else %}
+                <div class="w-24 h-24 bg-gradient-to-br from-energy-600 to-volt-400 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-12 h-12 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                </div>
+                {% endif %}
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-2">{{ member.name }}</h3>
+                <p class="text-energy-600 font-medium mb-2">{{ member.role }}</p>
+                <p class="text-carbon-600 dark:text-carbon-400">{{ member.specialization }}</p>
+            </div>
+            {% empty %}
+            <!-- Fallback if no team members in database -->
+            <div class="bg-carbon-50 dark:bg-carbon-900 rounded-2xl p-8 border border-carbon-100 dark:border-carbon-800 text-center stagger-item animate-on-scroll fade-in-up">
+                <div class="w-24 h-24 bg-gradient-to-br from-energy-600 to-volt-400 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-12 h-12 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                </div>
+                <h3 class="font-display font-bold text-xl text-carbon-900 dark:text-white mb-2">{% trans "Expert Member" %}</h3>
+                <p class="text-energy-600 font-medium mb-2">{% trans "Technical Director" %}</p>
+                <p class="text-carbon-600 dark:text-carbon-400">{% trans "3D Design and Automation" %}</p>
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="text-center">
+            <a href="{% url 'core:contact' %}" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-energy-600 to-energy-700 hover:from-energy-500 hover:to-energy-600 text-white font-display font-semibold rounded-xl transition-all animate-on-scroll scale-in">
+                {% trans "Join our network of experts" %}
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA Section -->
+<section class="py-20 bg-gradient-to-br from-energy-600 to-energy-800 dark:from-energy-700 dark:to-carbon-900 relative overflow-hidden">
+    <div class="absolute inset-0 energy-grid opacity-10"></div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display font-bold text-3xl md:text-4xl text-white mb-6 animate-on-scroll fade-in-up">
+            {% trans "Let's build the future of energy together" %}
+        </h2>
+        <p class="text-xl text-energy-100 mb-10 animate-on-scroll fade-in-up" style="animation-delay: 0.2s;">
+            {% trans "Whether you're a developer, investor or engineering partner — we welcome collaborations that lead to innovation." %}
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-on-scroll scale-in" style="animation-delay: 0.4s;">
+            <a href="{% url 'core:contact' %}" class="px-8 py-4 bg-white text-energy-700 font-display font-semibold rounded-xl hover:bg-carbon-100 transition-colors flex items-center gap-2">
+                {% trans "Request a quote" %}
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+            <a href="{% url 'core:contact' %}" class="px-8 py-4 bg-transparent border-2 border-white/30 text-white font-display font-semibold rounded-xl hover:bg-white/10 transition-colors">
+                {% trans "Apply for partnership" %}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

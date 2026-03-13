@@ -1,0 +1,3595 @@
+# Russian translations for ENERGIQ project.
+# Copyright (C) 2026 ENERGIQ
+# This file is distributed under the same license as the ENERGIQ package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ENERGIQ 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-27 00:18+0200\n"
+"PO-Revision-Date: 2026-01-24 12:00+0200\n"
+"Last-Translator: ENERGIQ Team\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: blog/models.py:11
+msgid "Name"
+msgstr "Название"
+
+#: blog/models.py:16
+msgid "Tag"
+msgstr "Тег"
+
+#: blog/models.py:17 blog/models.py:52
+msgid "Tags"
+msgstr "Теги"
+
+# Blog model
+#: blog/models.py:34
+msgid "Title"
+msgstr "Заголовок"
+
+#: blog/models.py:36
+msgid "Excerpt"
+msgstr "Краткое описание"
+
+#: blog/models.py:37
+msgid "Content"
+msgstr "Содержание"
+
+#: blog/models.py:44
+msgid "Featured Image"
+msgstr "Главное изображение"
+
+#: blog/models.py:54
+msgid "Author"
+msgstr "Автор"
+
+#: blog/models.py:61
+msgid "Published"
+msgstr "Опубликовано"
+
+#: blog/models.py:67 core/models.py:46
+msgid "Meta Title"
+msgstr "Мета-заголовок"
+
+#: blog/models.py:68
+msgid "Falls back to post title if empty. Recommended: 50-60 characters"
+msgstr ""
+"Используется заголовок поста, если пусто. Рекомендуется: 50-60 символов"
+
+#: blog/models.py:73 core/models.py:51
+msgid "Meta Description"
+msgstr "Мета-описание"
+
+#: blog/models.py:74
+msgid "Falls back to excerpt if empty. Recommended: 150-160 characters"
+msgstr ""
+"Используется краткое описание, если пусто. Рекомендуется: 150-160 символов"
+
+#: blog/models.py:80 core/models.py:72
+msgid "OG Image"
+msgstr "OG Изображение"
+
+#: blog/models.py:81
+msgid "Falls back to featured image if empty. Recommended: 1200x630 pixels"
+msgstr ""
+"Используется главное изображение, если пусто. Рекомендуется: 1200x630пикселей"
+
+#: blog/models.py:86 core/models.py:85
+msgid "Robots"
+msgstr "Robots"
+
+#: blog/models.py:87 core/models.py:86
+msgid "E.g., \"index, follow\" or \"noindex, nofollow\""
+msgstr "Напр.: \"index, follow\" или \"noindex, nofollow\""
+
+#: blog/models.py:92
+msgid "Article"
+msgstr "Статья"
+
+#: blog/models.py:93 blog/templates/blog/list.html:17
+msgid "Articles"
+msgstr "Статьи"
+
+#: blog/templates/blog/detail.html:4 blog/templates/blog/detail.html:60
+#: blog/templates/blog/detail.html:87 blog/templates/blog/list.html:4
+#: core/models.py:23 core/templates/base.html:290 core/templates/base.html:339
+#: core/templates/base.html:488
+msgid "Blog"
+msgstr "Блог"
+
+# Navigation
+#: blog/templates/blog/detail.html:54 blog/templates/blog/detail.html:85
+#: core/models.py:12 core/templates/base.html:274 core/templates/base.html:335
+msgid "Home"
+msgstr "Главная"
+
+#: blog/templates/blog/detail.html:162
+msgid "Share this article"
+msgstr "Поделиться статьёй"
+
+#: blog/templates/blog/detail.html:187
+msgid "Copy link"
+msgstr "Копировать ссылку"
+
+#: blog/templates/blog/detail.html:201
+msgid "Back to all articles"
+msgstr "Назад ко всем статьям"
+
+#: blog/templates/blog/detail.html:211 blog/templates/blog/list.html:136
+msgid "Categories"
+msgstr "Категории"
+
+#: blog/templates/blog/detail.html:219 blog/templates/blog/list.html:144
+msgid "No categories available"
+msgstr "Нет доступных категорий"
+
+#: blog/templates/blog/detail.html:227
+msgid "Related articles"
+msgstr "Похожие статьи"
+
+#: blog/templates/blog/detail.html:258
+msgid "Need help?"
+msgstr "Нужна помощь?"
+
+#: blog/templates/blog/detail.html:259
+msgid "Our specialists are ready to help you"
+msgstr "Наши специалисты готовы вам помочь"
+
+#: blog/templates/blog/detail.html:262 blog/templates/blog/list.html:172
+#: core/templates/partials/faq_section.html:66
+msgid "Contact us"
+msgstr "Свяжитесь с нами"
+
+#: blog/templates/blog/list.html:19
+msgid "Blog & Resources"
+msgstr "Блог и Ресурсы"
+
+#: blog/templates/blog/list.html:23
+msgid "Technical articles, practical guides and news from the energy industry"
+msgstr ""
+"Технические статьи, практические руководства и новости энергетическойотрасли"
+
+#: blog/templates/blog/list.html:36
+msgid "Active filter"
+msgstr "Активный фильтр"
+
+#: blog/templates/blog/list.html:98
+msgid "Read"
+msgstr "Читать"
+
+#: blog/templates/blog/list.html:114
+msgid "No articles found"
+msgstr "Статьи не найдены"
+
+#: blog/templates/blog/list.html:117
+msgid "There are no articles in the category"
+msgstr "Нет статей в категории"
+
+#: blog/templates/blog/list.html:117
+msgid "at the moment"
+msgstr "на данный момент"
+
+#: blog/templates/blog/list.html:119
+msgid "The blog is being populated with new content."
+msgstr "Блог наполняется новым контентом."
+
+#: blog/templates/blog/list.html:124
+msgid "View all articles"
+msgstr "Смотреть все статьи"
+
+#: blog/templates/blog/list.html:152
+msgid "Recent articles"
+msgstr "Последние статьи"
+
+#: blog/templates/blog/list.html:168
+msgid "Have questions?"
+msgstr "Есть вопросы?"
+
+#: blog/templates/blog/list.html:169
+msgid "Contact us for a free consultation"
+msgstr "Свяжитесь с нами для бесплатной консультации"
+
+#: blog/urls.py:9
+msgid "tag/<slug:tag_slug>/"
+msgstr "tag/<slug:tag_slug>/"
+
+#: core/models.py:13 core/templates/base.html:317 core/templates/base.html:340
+#: core/templates/base.html:491 core/templates/pages/contact.html:4
+msgid "Contact"
+msgstr "Контакт"
+
+#: core/models.py:14 core/templates/base.html:278 core/templates/base.html:336
+#: core/templates/base.html:479 core/templates/pages/servicii.html:4
+msgid "Services"
+msgstr "Услуги"
+
+# Page names
+#: core/models.py:15 core/templates/base.html:213
+msgid "3D Design"
+msgstr "3D Проектирование"
+
+#: core/models.py:16 core/templates/base.html:221
+#: core/templates/pages/index.html:169 core/templates/pages/index.html:172
+#: core/templates/pages/servicii.html:49 core/templates/pages/servicii.html:52
+#: core/templates/servicii/instalare-mentenanta.html:4
+#: core/templates/servicii/instalare-mentenanta.html:17
+msgid "Installation & Maintenance"
+msgstr "Монтаж и обслуживание"
+
+#: core/models.py:17 core/templates/base.html:229
+#: core/templates/servicii/energie-regenerabila.html:4
+msgid "Renewable Energy"
+msgstr "Возобновляемая энергия"
+
+#: core/models.py:18 core/templates/base.html:237
+#: core/templates/servicii/audituri-energetice.html:4
+msgid "Energy Audits"
+msgstr "Энергетические аудиты"
+
+#: core/models.py:19 core/templates/base.html:245
+#: core/templates/servicii/automatizare.html:4
+msgid "Automation"
+msgstr "Автоматизация"
+
+#: core/models.py:20 core/templates/servicii/studii-fezabilitate.html:4
+msgid "Feasibility Studies"
+msgstr "Технико-экономические обоснования"
+
+#: core/models.py:21 core/templates/base.html:282 core/templates/base.html:337
+#: core/templates/base.html:482 core/templates/pages/proiecte.html:4
+msgid "Projects"
+msgstr "Проекты"
+
+#: core/models.py:22 core/templates/base.html:286 core/templates/base.html:338
+#: core/templates/base.html:485 core/templates/pages/despre-noi.html:4
+msgid "About Us"
+msgstr "О нас"
+
+# SeoPage model
+#: core/models.py:40
+msgid "Page"
+msgstr "Страница"
+
+#: core/models.py:47
+msgid "Recommended: 50-60 characters"
+msgstr "Рекомендуется: 50-60 символов"
+
+#: core/models.py:52
+msgid "Recommended: 150-160 characters"
+msgstr "Рекомендуется: 150-160 символов"
+
+#: core/models.py:59
+msgid "OG Title"
+msgstr "OG Заголовок"
+
+#: core/models.py:60
+msgid "Falls back to meta_title if empty"
+msgstr "Используется мета-заголовок, если пусто"
+
+#: core/models.py:65
+msgid "OG Description"
+msgstr "OG Описание"
+
+#: core/models.py:66
+msgid "Falls back to meta_description if empty"
+msgstr "Используется мета-описание, если пусто"
+
+#: core/models.py:73
+msgid "Recommended: 1200x630 pixels"
+msgstr "Рекомендуется: 1200x630 пикселей"
+
+#: core/models.py:79
+msgid "Canonical URL"
+msgstr "Канонический URL"
+
+#: core/models.py:80
+msgid "Leave empty to use current page URL"
+msgstr "Оставьте пустым для использования текущего URL"
+
+#: core/models.py:92
+msgid "Schema Type"
+msgstr "Тип схемы"
+
+#: core/models.py:100
+msgid "SEO Page"
+msgstr "SEO Страница"
+
+#: core/models.py:101
+msgid "SEO Pages"
+msgstr "SEO Страницы"
+
+#: core/templates/base.html:148
+msgid ""
+"High-precision energy solutions - 3D design, installation, automation and "
+"maintenance for Moldova and Romania"
+msgstr ""
+"Высокоточные энергетические решения - 3D проектирование, монтаж, "
+"автоматизация и обслуживание для Молдовы и Румынии"
+
+#: core/templates/base.html:207
+msgid "Energy Services"
+msgstr "Энергетические услуги"
+
+#: core/templates/base.html:214
+msgid "3D modeling and design of energy systems"
+msgstr "3D моделирование и проектирование энергетических систем"
+
+#: core/templates/base.html:222
+msgid "Professional installation and maintenance of energy equipment"
+msgstr "Профессиональный монтаж и обслуживание энергетического оборудования"
+
+#: core/templates/base.html:230
+msgid "Solar panels and renewable energy solutions"
+msgstr "Солнечные панели и решения возобновляемой энергетики"
+
+#: core/templates/base.html:238
+msgid "Professional energy audits and efficiency analysis"
+msgstr "Профессиональные энергоаудиты и анализ эффективности"
+
+#: core/templates/base.html:246
+msgid "Smart building automation and control systems"
+msgstr "Автоматизация умного дома и системы управления"
+
+#: core/templates/base.html:301
+msgid "Toggle dark mode"
+msgstr "Переключить тёмный режим"
+
+#: core/templates/base.html:344
+msgid "Language"
+msgstr "Язык"
+
+#: core/templates/base.html:357
+msgid "Dark Mode"
+msgstr "Тёмный режим"
+
+#: core/templates/base.html:370 core/templates/base.html:659
+#: core/templates/pages/index.html:67
+#: core/templates/servicii/audituri-energetice.html:372
+#: core/templates/servicii/automatizare.html:265
+#: core/templates/servicii/energie-regenerabila.html:197
+#: core/templates/servicii/instalare-mentenanta.html:166
+#: core/templates/servicii/studii-fezabilitate.html:354
+msgid "Call now"
+msgstr "Позвонить"
+
+# Footer
+#: core/templates/base.html:400
+msgid "Safety and comfort through innovative energy solutions"
+msgstr "Безопасность и комфорт через инновационные энергетические решения"
+
+#: core/templates/base.html:418
+msgid "Chișinău, Moldova"
+msgstr "Кишинёв, Молдова"
+
+#: core/templates/base.html:442
+msgid "Romania"
+msgstr "Румыния"
+
+#: core/templates/base.html:450
+msgid "Bucharest, Romania"
+msgstr "Бухарест, Румыния"
+
+#: core/templates/base.html:475
+msgid "Quick Links"
+msgstr "Быстрые ссылки"
+
+#: core/templates/base.html:503
+msgid "All rights reserved."
+msgstr "Все права защищены."
+
+#: core/templates/base.html:506 core/templates/pages/contact.html:110
+#: core/templates/pages/privacy-policy.html:4
+#: core/templates/pages/privacy-policy.html:16
+msgid "Privacy Policy"
+msgstr "Политика конфиденциальности"
+
+#: core/templates/base.html:507 core/templates/pages/contact.html:110
+#: core/templates/pages/terms-conditions.html:4
+#: core/templates/pages/terms-conditions.html:16
+msgid "Terms and Conditions"
+msgstr "Условия использования"
+
+# Cookie Banner
+#: core/templates/base.html:521
+msgid "We use cookies"
+msgstr "Мы используем cookies"
+
+#: core/templates/base.html:523
+msgid ""
+"We use cookies to improve your experience. You can configure preferences or "
+"accept all."
+msgstr ""
+"Мы используем cookies для улучшения вашего опыта. Вы можете настроить "
+"предпочтения или принять все."
+
+#: core/templates/base.html:528
+msgid "Configure"
+msgstr "Настроить"
+
+#: core/templates/base.html:532
+msgid "Accept all"
+msgstr "Принять все"
+
+#: core/templates/base.html:570
+msgid "Cookie settings"
+msgstr "Настройки cookies"
+
+#: core/templates/base.html:579
+msgid "Choose what types of cookies you want to allow."
+msgstr "Выберите, какие типы cookies вы хотите разрешить."
+
+#: core/templates/base.html:592
+msgid "Necessary"
+msgstr "Необходимые"
+
+#: core/templates/base.html:593
+msgid "Required"
+msgstr "Обязательно"
+
+#: core/templates/base.html:595
+msgid "Essential for website functionality."
+msgstr "Необходимы для работы сайта."
+
+#: core/templates/base.html:609
+msgid "Analytics"
+msgstr "Аналитика"
+
+#: core/templates/base.html:611
+msgid "Help us understand how you use the site."
+msgstr "Помогают нам понять, как вы используете сайт."
+
+#: core/templates/base.html:627
+msgid "Marketing"
+msgstr "Маркетинг"
+
+#: core/templates/base.html:629
+msgid "To show relevant ads."
+msgstr "Для показа релевантной рекламы."
+
+#: core/templates/base.html:642
+msgid "Only necessary"
+msgstr "Только необходимые"
+
+#: core/templates/base.html:646
+msgid "Save"
+msgstr "Сохранить"
+
+#: core/templates/base.html:662 core/templates/pages/index.html:70
+msgid "Get free quote"
+msgstr "Получить бесплатную оценку"
+
+# ============================================
+# CONTACT PAGE
+# ============================================
+#: core/templates/pages/contact.html:16
+msgid "Let's talk about your project"
+msgstr "Давайте обсудим ваш проект"
+
+#: core/templates/pages/contact.html:19
+msgid ""
+"Fill out the form and we will contact you as soon as possible to discuss "
+"your project."
+msgstr ""
+"Заполните форму, и мы свяжемся с вами в кратчайшие сроки для обсуждения "
+"вашего проекта."
+
+#: core/templates/pages/contact.html:35
+msgid "Full name"
+msgstr "Полное имя"
+
+#: core/templates/pages/contact.html:41
+#: core/templates/pages/privacy-policy.html:305
+#: core/templates/pages/terms-conditions.html:39
+msgid "Phone"
+msgstr "Телефон"
+
+#: core/templates/pages/contact.html:93
+#: core/templates/pages/privacy-policy.html:302
+#: core/templates/pages/terms-conditions.html:40
+msgid "Email"
+msgstr "Email"
+
+#: core/templates/pages/contact.html:100
+msgid "Briefly describe your project"
+msgstr "Кратко опишите ваш проект"
+
+#: core/templates/pages/contact.html:103
+msgid "Tell us about your project or energy need..."
+msgstr "Расскажите о вашем проекте или энергетической потребности..."
+
+#: core/templates/pages/contact.html:110
+msgid "I accept the"
+msgstr "Я принимаю"
+
+#: core/templates/pages/contact.html:110
+#, fuzzy
+#| msgid "I accept the processing of personal data according to the"
+msgid "and the processing of personal data according to the"
+msgstr "Я принимаю обработку персональных данных согласно"
+
+#: core/templates/pages/contact.html:120
+msgid "Send request"
+msgstr "Отправить запрос"
+
+#: core/templates/pages/contact.html:132
+msgid "Sending..."
+msgstr "Отправка..."
+
+#: core/templates/pages/contact.html:140
+msgid "Message sent successfully!"
+msgstr "Сообщение успешно отправлено!"
+
+#: core/templates/pages/contact.html:234
+msgid "Quick response"
+msgstr "Быстрый ответ"
+
+#: core/templates/pages/contact.html:235
+msgid "We contact you within 2 hours on business days"
+msgstr "Мы свяжемся с вами в течение 2 часов в рабочие дни"
+
+#: core/templates/pages/despre-noi.html:16
+msgid "We build the future of safe and intelligent energy"
+msgstr "Мы строим будущее безопасной и умной энергетики"
+
+#: core/templates/pages/despre-noi.html:19
+msgid "At ENERGIQ, innovation and reliability meet precision and passion."
+msgstr "В ENERGIQ инновации и надёжность встречаются с точностью и страстью."
+
+#: core/templates/pages/despre-noi.html:22
+msgid "Meet our team"
+msgstr "Познакомьтесь с командой"
+
+#: core/templates/pages/despre-noi.html:35
+msgid "Energy, Innovation and Integrity"
+msgstr "Энергия, Инновации и Честность"
+
+#: core/templates/pages/despre-noi.html:38
+msgid ""
+"ENERGIQ is an engineering company that offers advanced energy and electrical "
+"solutions in the construction, industrial and renewable sectors. Our mission "
+"is to create safe, efficient and intelligent energy systems through "
+"technology, precision and innovation."
+msgstr ""
+"ENERGIQ — инженерная компания, предлагающая продвинутые энергетические и "
+"электрические решения в строительном, промышленном и возобновляемом "
+"секторах. Наша миссия — создавать безопасные, эффективные и умные "
+"энергосистемы через технологии, точность и инновации."
+
+#: core/templates/pages/despre-noi.html:51
+msgid "Safety without compromise"
+msgstr "Безопасность без компромиссов"
+
+#: core/templates/pages/despre-noi.html:52
+msgid "We comply with the strictest security standards and certifications"
+msgstr "Мы соблюдаем самые строгие стандарты безопасности и сертификации"
+
+#: core/templates/pages/despre-noi.html:62
+msgid "Innovation through expertise"
+msgstr "Инновации через экспертизу"
+
+#: core/templates/pages/despre-noi.html:63
+msgid "We use state-of-the-art technologies and proven expertise"
+msgstr "Мы используем передовые технологии и проверенный опыт"
+
+#: core/templates/pages/despre-noi.html:73
+msgid "Trust through transparency"
+msgstr "Доверие через прозрачность"
+
+#: core/templates/pages/despre-noi.html:74
+msgid "Open communication and measurable results in every project"
+msgstr "Открытая коммуникация и измеримые результаты в каждом проекте"
+
+#: core/templates/pages/despre-noi.html:84
+msgid "Sustainability through intelligent design"
+msgstr "Устойчивость через умный дизайн"
+
+#: core/templates/pages/despre-noi.html:85
+msgid "We design solutions that protect the environment and reduce costs"
+msgstr "Проектируем решения, защищающие окружающую среду и снижающие затраты"
+
+#: core/templates/pages/despre-noi.html:95
+msgid "Our story"
+msgstr "Наша история"
+
+#: core/templates/pages/despre-noi.html:98
+msgid ""
+"Founded with the vision of combining engineering excellence with "
+"environmental responsibility, ENERGIQ has grown from a local expert to a "
+"regional leader in energy design and innovation — serving Moldova, Romania "
+"and beyond."
+msgstr ""
+"Основанная с видением объединения инженерного совершенства с экологической "
+"ответственностью, ENERGIQ выросла от локального эксперта до регионального "
+"лидера в энергетическом проектировании и инновациях — обслуживая Молдову, "
+"Румынию и не только."
+
+#: core/templates/pages/despre-noi.html:108
+msgid "Our team"
+msgstr "Наша команда"
+
+#: core/templates/pages/despre-noi.html:111
+msgid "Certified professionals passionate about energy innovation"
+msgstr ""
+"Сертифицированные профессионалы, увлечённые энергетическими инновациями"
+
+#: core/templates/pages/despre-noi.html:123
+msgid "Expert Member 1"
+msgstr "Эксперт 1"
+
+#: core/templates/pages/despre-noi.html:124 core/templates/pages/index.html:803
+msgid "Technical Director"
+msgstr "Технический директор"
+
+#: core/templates/pages/despre-noi.html:125
+msgid "3D Design and Automation"
+msgstr "3D Проектирование и Автоматизация"
+
+#: core/templates/pages/despre-noi.html:135
+msgid "Expert Member 2"
+msgstr "Эксперт 2"
+
+#: core/templates/pages/despre-noi.html:136
+msgid "ANRE Certified Energy Auditor"
+msgstr "Сертифицированный энергоаудитор ANRE"
+
+#: core/templates/pages/despre-noi.html:137
+msgid "Energy Efficiency and Renewable Solutions"
+msgstr "Энергоэффективность и Возобновляемые Решения"
+
+#: core/templates/pages/despre-noi.html:147
+msgid "Expert Member 3"
+msgstr "Эксперт 3"
+
+#: core/templates/pages/despre-noi.html:148
+msgid "Project Manager"
+msgstr "Менеджер проектов"
+
+#: core/templates/pages/despre-noi.html:149
+msgid "Industrial Installation and Maintenance"
+msgstr "Промышленный монтаж и обслуживание"
+
+#: core/templates/pages/despre-noi.html:155
+msgid "Join our network of experts"
+msgstr "Присоединяйтесь к нашей сети экспертов"
+
+#: core/templates/pages/despre-noi.html:169
+msgid "Let's build the future of energy together"
+msgstr "Давайте вместе построим будущее энергетики"
+
+#: core/templates/pages/despre-noi.html:172
+msgid ""
+"Whether you're a developer, investor or engineering partner — we welcome "
+"collaborations that lead to innovation."
+msgstr ""
+"Будь вы девелопером, инвестором или инженерным партнёром — мы приветствуем "
+"сотрудничество, ведущее к инновациям."
+
+#: core/templates/pages/despre-noi.html:176
+msgid "Request a quote"
+msgstr "Запросить предложение"
+
+#: core/templates/pages/despre-noi.html:182
+msgid "Apply for partnership"
+msgstr "Подать заявку на партнёрство"
+
+# ============================================
+# ADDITIONAL STRINGS FOR TEMPLATES
+# ============================================
+#: core/templates/pages/index.html:41
+msgid "High-precision energy"
+msgstr "Высокоточные энергетические"
+
+#: core/templates/pages/index.html:43
+msgid "solutions"
+msgstr "решения"
+
+#: core/templates/pages/index.html:57
+msgid "3D design, installation, automation and maintenance."
+msgstr "3D проектирование, монтаж, автоматизация и обслуживание."
+
+#: core/templates/pages/index.html:58
+msgid "Your trusted expert"
+msgstr "Ваш надёжный эксперт"
+
+#: core/templates/pages/index.html:58
+msgid "in energy efficiency and maximum safety."
+msgstr "в энергоэффективности и максимальной безопасности."
+
+# Benefits Section
+#: core/templates/pages/index.html:92
+msgid "We solve your energy challenges"
+msgstr "Мы решаем ваши энергетические задачи"
+
+#: core/templates/pages/index.html:105
+msgid "Guaranteed safety"
+msgstr "Гарантированная безопасность"
+
+#: core/templates/pages/index.html:107
+msgid ""
+"Complete certifications and expertise for total compliance. We work to the "
+"strictest standards."
+msgstr ""
+"Полная сертификация и экспертиза для полного соответствия. Работаем по самым "
+"строгим стандартам."
+
+#: core/templates/pages/index.html:118
+msgid "Maximum comfort"
+msgstr "Максимальный комфорт"
+
+#: core/templates/pages/index.html:120
+msgid ""
+"Personalized projects with 3D precision. We optimize every detail for your "
+"comfort."
+msgstr ""
+"Персонализированные проекты с 3D-точностью. Мы оптимизируем каждую деталь "
+"для вашего комфорта."
+
+#: core/templates/pages/index.html:131
+msgid "Real savings"
+msgstr "Реальная экономия"
+
+#: core/templates/pages/index.html:133
+#, python-format
+msgid ""
+"We reduce consumption by up to 40%%. Energy audits and efficient solutions "
+"for long-term savings."
+msgstr ""
+"Снижаем потребление до 40%%. Энергоаудиты и эффективные решения для "
+"долгосрочной экономии."
+
+# Services Section
+#: core/templates/pages/index.html:145 core/templates/pages/servicii.html:16
+msgid "Complete services from A to Z"
+msgstr "Полный комплекс услуг от А до Я"
+
+#: core/templates/pages/index.html:154 core/templates/pages/index.html:157
+#: core/templates/pages/servicii.html:32 core/templates/pages/servicii.html:35
+msgid "Electrical systems design"
+msgstr "Проектирование электрических систем"
+
+#: core/templates/pages/index.html:159 core/templates/pages/index.html:174
+#: core/templates/pages/index.html:189 core/templates/pages/index.html:204
+#: core/templates/pages/index.html:219 core/templates/pages/index.html:234
+msgid "Learn more"
+msgstr "Узнать больше"
+
+#: core/templates/pages/index.html:184 core/templates/pages/index.html:187
+#: core/templates/pages/servicii.html:66 core/templates/pages/servicii.html:69
+msgid "Renewable energy"
+msgstr "Возобновляемая энергия"
+
+#: core/templates/pages/index.html:199 core/templates/pages/index.html:202
+#: core/templates/pages/servicii.html:83 core/templates/pages/servicii.html:86
+msgid "Energy audits"
+msgstr "Энергетические аудиты"
+
+#: core/templates/pages/index.html:214 core/templates/pages/index.html:217
+#: core/templates/pages/servicii.html:100
+#: core/templates/pages/servicii.html:103
+msgid "Industrial automation"
+msgstr "Промышленная автоматизация"
+
+#: core/templates/pages/index.html:229 core/templates/pages/index.html:232
+#: core/templates/pages/servicii.html:117
+#: core/templates/pages/servicii.html:120
+msgid "Feasibility studies"
+msgstr "Технико-экономические обоснования"
+
+# Why Choose Us Section
+#: core/templates/pages/index.html:250
+msgid "Why choose ENERGIQ?"
+msgstr "Почему выбирают ENERGIQ?"
+
+#: core/templates/pages/index.html:262
+msgid "Guaranteed 3D precision"
+msgstr "Гарантированная 3D точность"
+
+#: core/templates/pages/index.html:263
+msgid "We visualize everything before implementation."
+msgstr "Визуализируем всё до начала работ."
+
+#: core/templates/pages/index.html:263
+msgid "Zero surprises, perfect results."
+msgstr "Ноль сюрпризов, идеальный результат."
+
+#: core/templates/pages/index.html:272
+#, python-format
+msgid "100%% certified team"
+msgstr "100%% сертифицированная команда"
+
+#: core/templates/pages/index.html:273
+msgid "Accredited energy auditor. Authorized electrician."
+msgstr "Аккредитованный энергоаудитор. Лицензированный электрик."
+
+#: core/templates/pages/index.html:273
+msgid "5+ years experience."
+msgstr "Опыт более 5 лет."
+
+#: core/templates/pages/index.html:282
+msgid "Fast delivery"
+msgstr "Быстрая реализация"
+
+#: core/templates/pages/index.html:283
+msgid "From project to commissioning in just 2-4 weeks."
+msgstr "От проекта до ввода в эксплуатацию всего за 2-4 недели."
+
+#: core/templates/pages/index.html:292
+msgid "Best price-quality ratio"
+msgstr "Лучшее соотношение цена-качество"
+
+#: core/templates/pages/index.html:293
+msgid "Invest wisely."
+msgstr "Инвестируйте правильно."
+
+#: core/templates/pages/index.html:293
+msgid "Save in the long term."
+msgstr "Экономьте в долгосрочной перспективе."
+
+#: core/templates/pages/index.html:293
+msgid "Extended warranty."
+msgstr "Расширенная гарантия."
+
+# Process Section
+#: core/templates/pages/index.html:310
+msgid "How we work"
+msgstr "Как мы работаем"
+
+#: core/templates/pages/index.html:312
+msgid "An efficient process from concept to completion"
+msgstr "Эффективный процесс от концепции до реализации"
+
+#: core/templates/pages/index.html:396
+msgid "Step 1"
+msgstr "Этап 1"
+
+#: core/templates/pages/index.html:397
+msgid "We discover your needs"
+msgstr "Выявляем ваши потребности"
+
+#: core/templates/pages/index.html:398
+msgid ""
+"Free consultation. We analyze the situation and propose personalized "
+"solutions for your challenges."
+msgstr ""
+"Бесплатная консультация. Анализируем ситуацию и предлагаем "
+"персонализированные решения для ваших задач."
+
+#: core/templates/pages/index.html:452
+msgid "Step 2"
+msgstr "Этап 2"
+
+#: core/templates/pages/index.html:453
+msgid "We design in 3D"
+msgstr "Проектируем в 3D"
+
+#: core/templates/pages/index.html:454
+msgid ""
+"Complete visualization. Quick approval. Transparent budget with no surprises."
+msgstr ""
+"Полная визуализация. Быстрое согласование. Прозрачный бюджет без сюрпризов."
+
+#: core/templates/pages/index.html:470
+msgid "Step 3"
+msgstr "Этап 3"
+
+#: core/templates/pages/index.html:471
+msgid "We implement and optimize"
+msgstr "Реализуем и оптимизируем"
+
+#: core/templates/pages/index.html:472
+msgid ""
+"Professional installation. Rigorous testing. Continuous support throughout "
+"the project."
+msgstr ""
+"Профессиональный монтаж. Строгое тестирование. Постоянная поддержка на "
+"протяжении всего проекта."
+
+#: core/templates/pages/index.html:525
+msgid "Step 4"
+msgstr "Этап 4"
+
+#: core/templates/pages/index.html:526
+msgid "Continuous maintenance"
+msgstr "Постоянное обслуживание"
+
+#: core/templates/pages/index.html:527
+msgid ""
+"24/7 support. Permanent optimization. Extended warranty for your peace of "
+"mind."
+msgstr ""
+"Поддержка 24/7. Постоянная оптимизация. Расширенная гарантия для вашего "
+"спокойствия."
+
+# Partners Section
+#: core/templates/pages/index.html:543
+msgid "Our trusted partners"
+msgstr "Наши надёжные партнёры"
+
+#: core/templates/pages/index.html:545
+msgid ""
+"We collaborate with leaders in the energy industry from Romania and Moldova"
+msgstr "Сотрудничаем с лидерами энергетической отрасли Румынии и Молдовы"
+
+#: core/templates/pages/index.html:698
+msgid "Active clients"
+msgstr "Активных клиентов"
+
+#: core/templates/pages/index.html:710
+msgid "Completed projects"
+msgstr "Завершённых проектов"
+
+#: core/templates/pages/index.html:722
+msgid "Years of experience"
+msgstr "Лет опыта"
+
+# Testimonials Section
+#: core/templates/pages/index.html:734
+msgid "What our clients say"
+msgstr "Что говорят наши клиенты"
+
+#: core/templates/pages/index.html:750
+#, python-format
+msgid ""
+"Impeccable professionalism. They reduced our consumption by 32%% in just 6 "
+"months."
+msgstr ""
+"Безупречный профессионализм. Снизили наше потребление на 32%% всего за 6 "
+"месяцев."
+
+#: core/templates/pages/index.html:757
+msgid "Operations Director"
+msgstr "Директор по операциям"
+
+#: core/templates/pages/index.html:758
+msgid "Industrial company"
+msgstr "Промышленная компания"
+
+#: core/templates/pages/index.html:773
+msgid ""
+"Complete turnkey solution. From project to implementation, everything worked "
+"perfectly."
+msgstr ""
+"Комплексное решение под ключ. От проекта до реализации — всё работало "
+"идеально."
+
+#: core/templates/pages/index.html:781
+msgid "Regional hotel chain"
+msgstr "Региональная сеть отелей"
+
+#: core/templates/pages/index.html:796
+msgid ""
+"Top technical expertise. The photovoltaic system implementation exceeded all "
+"our expectations."
+msgstr ""
+"Высочайшая техническая экспертиза. Внедрение фотоэлектрической системы "
+"превзошло все наши ожидания."
+
+#: core/templates/pages/index.html:804
+msgid "Logistics center"
+msgstr "Логистический центр"
+
+# CTA Section
+#: core/templates/pages/index.html:817
+msgid "Ready to optimize your energy consumption?"
+msgstr "Готовы оптимизировать энергопотребление?"
+
+#: core/templates/pages/index.html:820
+msgid ""
+"Request a free consultation and discover how we can make your energy systems "
+"more efficient."
+msgstr ""
+"Запросите бесплатную консультацию и узнайте, как мы можем сделать ваши "
+"энергосистемы эффективнее."
+
+#: core/templates/pages/index.html:824 core/templates/pages/servicii.html:144
+msgid "Request free consultation"
+msgstr "Запросить бесплатную консультацию"
+
+#: core/templates/pages/privacy-policy.html:18
+#: core/templates/pages/terms-conditions.html:18
+msgid "Effective date"
+msgstr "Дата вступления в силу"
+
+#: core/templates/pages/privacy-policy.html:31
+#: core/templates/pages/terms-conditions.html:72
+msgid "SCOPE OF APPLICATION"
+msgstr "СФЕРА ПРИМЕНЕНИЯ"
+
+#: core/templates/pages/privacy-policy.html:35
+msgid ""
+"This policy explains how we process the personal data of website visitors, "
+"clients and potential clients of VOFFLIGHT SRL, as well as persons who "
+"communicate with us through online forms, email or telephone. The policy "
+"applies together with the Terms and Conditions available at www.energiq.md/"
+"terms-and-conditions."
+msgstr ""
+"Эта политика объясняет, как мы обрабатываем персональные данные посетителей "
+"сайта, клиентов и потенциальных клиентов VOFFLIGHT SRL, а также лиц, которые "
+"связываются с нами через онлайн-формы, электронную почту или телефон. "
+"Политика применяется вместе с Условиями использования, доступными на www."
+"energiq.md/terms-and-conditions."
+
+#: core/templates/pages/privacy-policy.html:44
+msgid "WHAT DATA WE PROCESS"
+msgstr "КАКИЕ ДАННЫЕ МЫ ОБРАБАТЫВАЕМ"
+
+#: core/templates/pages/privacy-policy.html:49
+msgid "Directly provided data"
+msgstr "Данные, предоставленные напрямую"
+
+#: core/templates/pages/privacy-policy.html:49
+msgid ""
+"name and surname, email, phone, company/position, execution/project "
+"addresses, billing data, content of messages/quote requests, intervention "
+"scheduling preferences."
+msgstr ""
+"имя и фамилия, email, телефон, компания/должность, адреса выполнения/"
+"проекта, платёжные данные, содержание сообщений/запросов на расчёт, "
+"предпочтения по планированию вмешательств."
+
+#: core/templates/pages/privacy-policy.html:53
+msgid "Data generated/provided by third parties"
+msgstr "Данные, созданные/предоставленные третьими лицами"
+
+#: core/templates/pages/privacy-policy.html:53
+msgid ""
+"if online payments are used, payment identifiers (tokenized) from the bank "
+"processor, confirmations and transaction status, anti-fraud verifications."
+msgstr ""
+"при использовании онлайн-платежей — платёжные идентификаторы "
+"(токенизированные) от банковского процессора, подтверждения и статус "
+"транзакций, проверки на мошенничество."
+
+#: core/templates/pages/privacy-policy.html:57
+msgid "Technical/analytical data"
+msgstr "Технические/аналитические данные"
+
+#: core/templates/pages/privacy-policy.html:57
+msgid ""
+"IP addresses, cookie identifiers, browser type/version, device settings, "
+"pages visited, usage events (according to cookie settings and consent)."
+msgstr ""
+"IP-адреса, идентификаторы cookie, тип/версия браузера, настройки устройства, "
+"посещённые страницы, события использования (согласно настройкам cookie и "
+"согласию)."
+
+#: core/templates/pages/privacy-policy.html:61
+msgid "Support/customer relations"
+msgstr "Поддержка/отношения с клиентами"
+
+#: core/templates/pages/privacy-policy.html:61
+msgid ""
+"request records, support tickets, correspondence and, where applicable, "
+"intervention reports/sheets."
+msgstr ""
+"записи запросов, заявки в службу поддержки, переписка и, при необходимости, "
+"отчёты/акты о вмешательствах."
+
+#: core/templates/pages/privacy-policy.html:70
+msgid "LEGAL BASIS FOR PROCESSING"
+msgstr "ПРАВОВЫЕ ОСНОВАНИЯ ДЛЯ ОБРАБОТКИ"
+
+#: core/templates/pages/privacy-policy.html:75
+msgid ""
+"Performance of a contract or pre-contractual steps (quote requests, "
+"technical evaluations, service provision, billing)."
+msgstr ""
+"Исполнение договора или преддоговорные действия (запросы на расчёт, "
+"техническая оценка, оказание услуг, выставление счетов)."
+
+#: core/templates/pages/privacy-policy.html:79
+msgid "Fulfillment of legal obligations (fiscal-accounting, archiving)."
+msgstr ""
+"Исполнение правовых обязательств (налогово-бухгалтерских, архивирование)."
+
+#: core/templates/pages/privacy-policy.html:83
+msgid ""
+"Legitimate interest (IT security, fraud prevention, service improvement, "
+"defense of rights)."
+msgstr ""
+"Законный интерес (IT-безопасность, предотвращение мошенничества, улучшение "
+"услуг, защита прав)."
+
+#: core/templates/pages/privacy-policy.html:87
+msgid ""
+"Consent (email marketing, non-essential cookies, certain analytics/"
+"remarketing). You can withdraw your consent at any time."
+msgstr ""
+"Согласие (email-маркетинг, необязательные cookie, определённая аналитика/"
+"ремаркетинг). Вы можете отозвать своё согласие в любое время."
+
+#: core/templates/pages/privacy-policy.html:96
+msgid "PURPOSES OF PROCESSING"
+msgstr "ЦЕЛИ ОБРАБОТКИ"
+
+#: core/templates/pages/privacy-policy.html:101
+msgid "Website administration and provision of informational content."
+msgstr "Администрирование сайта и предоставление информационного контента."
+
+#: core/templates/pages/privacy-policy.html:105
+msgid ""
+"Management of quote requests, scheduling of visits/executions, contractual "
+"and post-sale communication."
+msgstr ""
+"Управление запросами на расчёт, планирование визитов/работ, договорная и "
+"послепродажная коммуникация."
+
+#: core/templates/pages/privacy-policy.html:109
+msgid ""
+"Online payment processing (if active) through the bank processor and fraud "
+"prevention."
+msgstr ""
+"Обработка онлайн-платежей (если активна) через банковский процессор и "
+"предотвращение мошенничества."
+
+#: core/templates/pages/privacy-policy.html:113
+msgid ""
+"Website usage analysis and experience improvement (only with consent for non-"
+"essential cookies)."
+msgstr ""
+"Анализ использования сайта и улучшение пользовательского опыта (только с "
+"согласием на необязательные cookie)."
+
+#: core/templates/pages/privacy-policy.html:117
+msgid "Direct marketing via email/SMS only with consent."
+msgstr "Прямой маркетинг по email/SMS только с согласия."
+
+#: core/templates/pages/privacy-policy.html:126
+msgid "ONLINE PAYMENTS"
+msgstr "ОНЛАЙН-ПЛАТЕЖИ"
+
+#: core/templates/pages/privacy-policy.html:130
+msgid ""
+"If you use card payment, payment data is collected and processed on the bank "
+"processor's secure page. We do not store or access complete card data. We "
+"may receive from the processor information about transaction status, amount, "
+"currency and technical identifiers, exclusively for confirmation, settlement "
+"and fraud prevention."
+msgstr ""
+"При использовании карточной оплаты платёжные данные собираются и "
+"обрабатываются на защищённой странице банковского процессора. Мы не храним и "
+"не имеем доступа к полным данным карты. Мы можем получать от процессора "
+"информацию о статусе транзакции, сумме, валюте и технических идентификаторах "
+"исключительно для подтверждения, расчётов и предотвращения мошенничества."
+
+#: core/templates/pages/privacy-policy.html:139
+msgid "RECIPIENTS AND PROCESSORS"
+msgstr "ПОЛУЧАТЕЛИ И ОБРАБОТЧИКИ"
+
+#: core/templates/pages/privacy-policy.html:143
+msgid ""
+"IT suppliers (hosting, maintenance, email, CRM), commercial bank payment "
+"processor (if online payments are active), analytical/anti-fraud solution "
+"providers, consultants (legal/accounting), public authorities when required "
+"by law. We transmit only necessary data, based on contracts and "
+"confidentiality and security obligations."
+msgstr ""
+"IT-поставщики (хостинг, обслуживание, email, CRM), банковский платёжный "
+"процессор (если онлайн-платежи активны), поставщики аналитических/антифрод "
+"решений, консультанты (юридические/бухгалтерские), государственные органы "
+"при требовании закона. Мы передаём только необходимые данные на основании "
+"договоров и обязательств конфиденциальности и безопасности."
+
+#: core/templates/pages/privacy-policy.html:152
+msgid "INTERNATIONAL TRANSFERS"
+msgstr "МЕЖДУНАРОДНЫЕ ПЕРЕДАЧИ"
+
+#: core/templates/pages/privacy-policy.html:156
+msgid ""
+"If certain suppliers operate outside the Republic of Moldova or in states "
+"without an equivalent level of protection, we will ensure adequate "
+"safeguards (standard contractual clauses or other recognized mechanisms) and "
+"will indicate these transfers in the Cookie Policy/relevant section."
+msgstr ""
+"Если определённые поставщики работают за пределами Республики Молдова или в "
+"государствах без эквивалентного уровня защиты, мы обеспечим адекватные "
+"гарантии (стандартные договорные положения или другие признанные механизмы) "
+"и укажем эти передачи в Политике Cookie/соответствующем разделе."
+
+#: core/templates/pages/privacy-policy.html:165
+msgid "DATA RETENTION"
+msgstr "ХРАНЕНИЕ ДАННЫХ"
+
+#: core/templates/pages/privacy-policy.html:170
+msgid "Contractual and customer relationship data"
+msgstr "Данные о договорных и клиентских отношениях"
+
+#: core/templates/pages/privacy-policy.html:170
+msgid ""
+"for the duration of the contractual relationship and a subsequent period "
+"necessary for establishing, exercising or defending a right in court."
+msgstr ""
+"на период действия договорных отношений и последующий период, необходимый "
+"для установления, осуществления или защиты права в суде."
+
+#: core/templates/pages/privacy-policy.html:174
+msgid "Financial-accounting documents"
+msgstr "Финансово-бухгалтерские документы"
+
+#: core/templates/pages/privacy-policy.html:174
+msgid "according to applicable legislation."
+msgstr "в соответствии с применимым законодательством."
+
+#: core/templates/pages/privacy-policy.html:178
+msgid "Technical/analytical logs"
+msgstr "Технические/аналитические логи"
+
+#: core/templates/pages/privacy-policy.html:178
+msgid ""
+"according to operational cycles and cookie settings (reduced term for IP/ID "
+"where possible)."
+msgstr ""
+"в соответствии с операционными циклами и настройками cookie (сокращённый "
+"срок для IP/ID, где возможно)."
+
+#: core/templates/pages/privacy-policy.html:182
+msgid "Upon expiration of deadlines, data is deleted or securely anonymized."
+msgstr "По истечении сроков данные удаляются или надёжно анонимизируются."
+
+#: core/templates/pages/privacy-policy.html:191
+msgid "SECURITY"
+msgstr "БЕЗОПАСНОСТЬ"
+
+#: core/templates/pages/privacy-policy.html:195
+msgid ""
+"We apply appropriate technical and organizational measures (access control, "
+"encryption in transit, data limitation, backup policies, periodic reviews). "
+"Although we make reasonable efforts, no system can guarantee absolute "
+"security."
+msgstr ""
+"Мы применяем соответствующие технические и организационные меры (контроль "
+"доступа, шифрование при передаче, ограничение данных, политики резервного "
+"копирования, периодические проверки). Хотя мы прилагаем разумные усилия, ни "
+"одна система не может гарантировать абсолютную безопасность."
+
+#: core/templates/pages/privacy-policy.html:204
+msgid "YOUR RIGHTS"
+msgstr "ВАШИ ПРАВА"
+
+#: core/templates/pages/privacy-policy.html:209
+msgid ""
+"You have the right of access, rectification, erasure (under legal "
+"conditions), restriction, objection to processing, data portability (where "
+"applicable), as well as the right not to be subject to a decision based "
+"solely on automated processing, including profiling, if it produces similar "
+"legal effects."
+msgstr ""
+"Вы имеете право на доступ, исправление, удаление (при соблюдении правовых "
+"условий), ограничение, возражение против обработки, переносимость данных "
+"(где применимо), а также право не подвергаться решению, основанному "
+"исключительно на автоматизированной обработке, включая профилирование, если "
+"оно производит аналогичные правовые последствия."
+
+#: core/templates/pages/privacy-policy.html:213
+msgid ""
+"You can withdraw your consent at any time, without affecting the legality of "
+"processing performed prior to withdrawal."
+msgstr ""
+"Вы можете отозвать своё согласие в любое время, не влияя на законность "
+"обработки, выполненной до отзыва."
+
+#: core/templates/pages/privacy-policy.html:217
+msgid ""
+"You can file a complaint with the National Center for Personal Data "
+"Protection of the Republic of Moldova."
+msgstr ""
+"Вы можете подать жалобу в Национальный центр защиты персональных данных "
+"Республики Молдова."
+
+#: core/templates/pages/privacy-policy.html:221
+msgid "To exercise your rights, contact us at"
+msgstr "Для реализации ваших прав свяжитесь с нами по адресу"
+
+#: core/templates/pages/privacy-policy.html:221
+msgid "or at"
+msgstr "или по адресу"
+
+#: core/templates/pages/privacy-policy.html:221
+msgid "We may request additional information to confirm your identity."
+msgstr ""
+"Мы можем запросить дополнительную информацию для подтверждения вашей "
+"личности."
+
+#: core/templates/pages/privacy-policy.html:230
+msgid "MINORS"
+msgstr "НЕСОВЕРШЕННОЛЕТНИЕ"
+
+#: core/templates/pages/privacy-policy.html:234
+msgid ""
+"Our services are primarily aimed at adults. We do not intentionally process "
+"minors' data for marketing purposes. If you have reason to believe we have "
+"collected data from a minor without the legal representative's consent, "
+"please contact us for deletion."
+msgstr ""
+"Наши услуги в первую очередь ориентированы на взрослых. Мы намеренно не "
+"обрабатываем данные несовершеннолетних в маркетинговых целях. Если у вас "
+"есть основания полагать, что мы собрали данные несовершеннолетнего без "
+"согласия законного представителя, пожалуйста, свяжитесь с нами для удаления."
+
+#: core/templates/pages/privacy-policy.html:243
+msgid "AUTOMATED DECISIONS AND PROFILING"
+msgstr "АВТОМАТИЗИРОВАННЫЕ РЕШЕНИЯ И ПРОФИЛИРОВАНИЕ"
+
+#: core/templates/pages/privacy-policy.html:247
+msgid ""
+"We do not make decisions with legal or similar effects solely on the basis "
+"of automated processing. We may use aggregate/statistical analyses to "
+"improve services, without producing individual legal effects."
+msgstr ""
+"Мы не принимаем решений с правовыми или аналогичными последствиями "
+"исключительно на основе автоматизированной обработки. Мы можем использовать "
+"агрегированный/статистический анализ для улучшения услуг, не производя "
+"индивидуальных правовых последствий."
+
+#: core/templates/pages/privacy-policy.html:256
+#: core/templates/pages/terms-conditions.html:292
+msgid "THIRD-PARTY LINKS AND SERVICES"
+msgstr "ССЫЛКИ И УСЛУГИ ТРЕТЬИХ ЛИЦ"
+
+#: core/templates/pages/privacy-policy.html:260
+msgid ""
+"The website may include links to external services (e.g., bank payment page, "
+"analytics solutions). We do not control their policies; please consult the "
+"privacy policies of the respective providers."
+msgstr ""
+"Сайт может содержать ссылки на внешние сервисы (например, страницу "
+"банковской оплаты, аналитические решения). Мы не контролируем их политики; "
+"пожалуйста, ознакомьтесь с политиками конфиденциальности соответствующих "
+"провайдеров."
+
+#: core/templates/pages/privacy-policy.html:269
+msgid "POLICY MODIFICATIONS"
+msgstr "ИЗМЕНЕНИЯ ПОЛИТИКИ"
+
+#: core/templates/pages/privacy-policy.html:274
+msgid ""
+"We may periodically update this policy to reflect legislative or operational "
+"changes. The current version is available at"
+msgstr ""
+"Мы можем периодически обновлять эту политику для отражения законодательных "
+"или операционных изменений. Актуальная версия доступна на"
+
+#: core/templates/pages/privacy-policy.html:278
+msgid ""
+"If changes are substantial, we will notify users by reasonable means (e.g., "
+"banner or email, where applicable)."
+msgstr ""
+"Если изменения существенны, мы уведомим пользователей разумными средствами "
+"(например, баннером или по email, где применимо)."
+
+#: core/templates/pages/privacy-policy.html:287
+msgid "CONTACT"
+msgstr "КОНТАКТ"
+
+#: core/templates/pages/privacy-policy.html:293
+msgid "Operator"
+msgstr "Оператор"
+
+#: core/templates/pages/privacy-policy.html:296
+#: core/templates/pages/terms-conditions.html:38
+msgid "Address"
+msgstr "Адрес"
+
+#: core/templates/pages/privacy-policy.html:299
+msgid "IDNO"
+msgstr "IDNO"
+
+#: core/templates/pages/privacy-policy.html:308
+msgid "Website"
+msgstr "Веб-сайт"
+
+# ============================================
+# PROJECTS PAGE
+# ============================================
+#: core/templates/pages/proiecte.html:16
+msgid "Measurable results for our clients"
+msgstr "Измеримые результаты для наших клиентов"
+
+#: core/templates/pages/proiecte.html:19
+msgid ""
+"Real case studies with measurable KPIs. This is what success looks like in "
+"energy projects."
+msgstr ""
+"Реальные кейсы с измеримыми KPI. Вот как выглядит успех в энергетических "
+"проектах."
+
+#: core/templates/pages/proiecte.html:56
+msgid "Industrial"
+msgstr "Промышленность"
+
+#: core/templates/pages/proiecte.html:58
+msgid "Energy efficiency for industrial complex"
+msgstr "Энергоэффективность промышленного комплекса"
+
+#: core/templates/pages/proiecte.html:65 core/templates/pages/proiecte.html:142
+#: core/templates/pages/proiecte.html:213
+msgid "Context"
+msgstr "Контекст"
+
+#: core/templates/pages/proiecte.html:66
+msgid ""
+"15,000 sqm factory with energy costs of 180,000 EUR/year. Outdated "
+"electrical installation from the 90s, no monitoring system."
+msgstr ""
+"Завод 15 000 м² с затратами на энергию 180 000 EUR/год. Устаревшая "
+"электроустановка 90-х годов, без системы мониторинга."
+
+#: core/templates/pages/proiecte.html:69 core/templates/pages/proiecte.html:146
+#: core/templates/pages/proiecte.html:217
+msgid "Objectives"
+msgstr "Цели"
+
+#: core/templates/pages/proiecte.html:70
+#, python-format
+msgid ""
+"Reduce energy consumption by min 25%% and full compliance with current "
+"safety standards."
+msgstr ""
+"Сокращение энергопотребления минимум на 25%% и полное соответствие текущим "
+"стандартам безопасности."
+
+#: core/templates/pages/proiecte.html:74 core/templates/pages/proiecte.html:151
+#: core/templates/pages/proiecte.html:222
+msgid "Implemented solution"
+msgstr "Реализованное решение"
+
+#: core/templates/pages/proiecte.html:80
+msgid "Detailed energy audit and 3D design of the new installation"
+msgstr "Детальный энергоаудит и 3D проектирование новой установки"
+
+#: core/templates/pages/proiecte.html:86
+msgid "Complete replacement of electrical panels and cabling"
+msgstr "Полная замена электрощитов и кабельных систем"
+
+#: core/templates/pages/proiecte.html:92
+msgid "Installation of intelligent LED lighting system with presence sensors"
+msgstr ""
+"Установка интеллектуальной LED-системы освещения с датчиками присутствия"
+
+#: core/templates/pages/proiecte.html:98
+msgid "Installation of 250 kWp photovoltaic panels on roofs"
+msgstr "Установка 250 кВт солнечных панелей на крышах"
+
+#: core/templates/pages/proiecte.html:105
+msgid "Consumption reduction"
+msgstr "Снижение потребления"
+
+#: core/templates/pages/proiecte.html:109
+msgid "Annual savings"
+msgstr "Годовая экономия"
+
+#: core/templates/pages/proiecte.html:112
+#: core/templates/servicii/energie-regenerabila.html:124
+msgid "years"
+msgstr "лет"
+
+#: core/templates/pages/proiecte.html:113
+msgid "Full ROI"
+msgstr "Полная окупаемость"
+
+#: core/templates/pages/proiecte.html:118
+#: core/templates/pages/proiecte.html:189
+#: core/templates/pages/proiecte.html:260
+msgid "Timeline"
+msgstr "Сроки"
+
+# ============================================
+# COMMON / MISC
+# ============================================
+#: core/templates/pages/proiecte.html:118
+#: core/templates/pages/proiecte.html:183
+#: core/templates/pages/proiecte.html:189
+#: core/templates/pages/proiecte.html:260
+msgid "months"
+msgstr "месяцев"
+
+#: core/templates/pages/proiecte.html:120
+#: core/templates/pages/proiecte.html:191
+#: core/templates/pages/proiecte.html:262
+msgid "Discuss your project"
+msgstr "Обсудить ваш проект"
+
+#: core/templates/pages/proiecte.html:135
+msgid "Hospitality"
+msgstr "Гостиничный бизнес"
+
+#: core/templates/pages/proiecte.html:136
+msgid "Automation and green energy for hotel"
+msgstr "Автоматизация и зелёная энергия для отеля"
+
+#: core/templates/pages/proiecte.html:143
+msgid ""
+"Four premium hotels with 280 rooms total. High operational costs, variable "
+"comfort depending on season."
+msgstr ""
+"Четыре премиум-отеля с 280 номерами. Высокие операционные затраты, "
+"переменный комфорт в зависимости от сезона."
+
+#: core/templates/pages/proiecte.html:147
+#, python-format
+msgid ""
+"Complete automation for maximum comfort and reducing operational expenses by "
+"30%%."
+msgstr ""
+"Полная автоматизация для максимального комфорта и сокращения операционных "
+"расходов на 30%%."
+
+#: core/templates/pages/proiecte.html:157
+msgid "Installation of BMS (Building Management System) in all hotels"
+msgstr "Установка BMS (системы управления зданием) во всех отелях"
+
+#: core/templates/pages/proiecte.html:163
+msgid "HVAC automation with intelligent per-room settings"
+msgstr "Автоматизация HVAC с интеллектуальными настройками по номерам"
+
+#: core/templates/pages/proiecte.html:169
+msgid "180 kWp photovoltaic panels distributed across 4 locations"
+msgstr "180 кВт солнечных панелей, распределённых по 4 объектам"
+
+#: core/templates/pages/proiecte.html:176
+msgid "Operational costs"
+msgstr "Операционные затраты"
+
+#: core/templates/pages/proiecte.html:180
+msgid "Satisfaction rating"
+msgstr "Рейтинг удовлетворённости"
+
+#: core/templates/pages/proiecte.html:184
+msgid "Implementation"
+msgstr "Реализация"
+
+#: core/templates/pages/proiecte.html:206
+msgid "Logistics & Warehousing"
+msgstr "Логистика и складирование"
+
+#: core/templates/pages/proiecte.html:207
+msgid "Sustainable logistics center"
+msgstr "Устойчивый логистический центр"
+
+#: core/templates/pages/proiecte.html:214
+msgid ""
+"New 25,000 sqm logistics center. Requirement for LEED Gold certification and "
+"minimal operational costs."
+msgstr ""
+"Новый логистический центр 25 000 м². Требование сертификации LEED Gold и "
+"минимальных операционных затрат."
+
+#: core/templates/pages/proiecte.html:218
+msgid ""
+"Design and implement a state-of-the-art electrical installation with focus "
+"on sustainability."
+msgstr ""
+"Проектирование и внедрение современной электроустановки с акцентом на "
+"устойчивое развитие."
+
+#: core/templates/pages/proiecte.html:228
+msgid "Complete 3D design with consumption simulations"
+msgstr "Полное 3D проектирование с симуляцией потребления"
+
+#: core/templates/pages/proiecte.html:234
+msgid "500 kWp photovoltaic system with 200 kWh storage batteries"
+msgstr "Фотоэлектрическая система 500 кВт с накопителями 200 кВт·ч"
+
+#: core/templates/pages/proiecte.html:240
+msgid "Fast charging stations for the electric vehicle fleet"
+msgstr "Станции быстрой зарядки для парка электромобилей"
+
+#: core/templates/pages/proiecte.html:247
+msgid "Energy autonomy"
+msgstr "Энергоавтономность"
+
+#: core/templates/pages/proiecte.html:251
+msgid "CO2/year"
+msgstr "CO2/год"
+
+#: core/templates/pages/proiecte.html:255
+msgid "Gold achieved"
+msgstr "Gold получен"
+
+# ============================================
+# SERVICES PAGE
+# ============================================
+#: core/templates/pages/servicii.html:19
+msgid ""
+"From design and installation to maintenance and consulting, we offer "
+"complete solutions for all your energy needs."
+msgstr ""
+"От проектирования и монтажа до обслуживания и консалтинга — предлагаем "
+"комплексные решения для всех ваших энергетических потребностей."
+
+#: core/templates/pages/servicii.html:36
+msgid ""
+"Advanced 3D electrical design for maximum precision and complete "
+"visualization of electrical systems."
+msgstr ""
+"Продвинутое 3D проектирование электрики для максимальной точности и полной "
+"визуализации электрических систем."
+
+#: core/templates/pages/servicii.html:38 core/templates/pages/servicii.html:55
+#: core/templates/pages/servicii.html:72 core/templates/pages/servicii.html:89
+#: core/templates/pages/servicii.html:106
+#: core/templates/pages/servicii.html:123
+msgid "Details"
+msgstr "Подробнее"
+
+#: core/templates/pages/servicii.html:53
+msgid ""
+"Professional installation and periodic maintenance for the safety and "
+"efficiency of electrical installations."
+msgstr ""
+"Профессиональный монтаж и периодическое обслуживание для безопасности и "
+"эффективности электроустановок."
+
+#: core/templates/pages/servicii.html:70
+msgid ""
+"Complete renewable energy solutions: photovoltaic, wind and other green "
+"energy sources."
+msgstr ""
+"Комплексные решения возобновляемой энергии: фотоэлектрика, ветер и другие "
+"зелёные источники энергии."
+
+#: core/templates/pages/servicii.html:87
+msgid ""
+"Detailed energy audits to identify savings and efficiency opportunities."
+msgstr ""
+"Детальные энергоаудиты для выявления возможностей экономии и повышения "
+"эффективности."
+
+#: core/templates/pages/servicii.html:104
+msgid ""
+"Advanced industrial automation to optimize processes and reduce operational "
+"costs."
+msgstr ""
+"Продвинутая промышленная автоматизация для оптимизации процессов и снижения "
+"операционных затрат."
+
+#: core/templates/pages/servicii.html:121
+msgid ""
+"Technical-economic and feasibility studies to support investment decisions."
+msgstr ""
+"Технико-экономические обоснования для поддержки инвестиционных решений."
+
+#: core/templates/pages/servicii.html:138
+msgid "Don't know where to start?"
+msgstr "Не знаете с чего начать?"
+
+#: core/templates/pages/servicii.html:141
+msgid ""
+"Request a free consultation and we will analyze your needs together to find "
+"the optimal solution."
+msgstr ""
+"Запросите бесплатную консультацию, и мы вместе проанализируем ваши "
+"потребности для поиска оптимального решения."
+
+#: core/templates/pages/terms-conditions.html:31
+msgid "COMPANY IDENTIFICATION"
+msgstr "ИДЕНТИФИКАЦИЯ КОМПАНИИ"
+
+#: core/templates/pages/terms-conditions.html:36
+msgid "Company"
+msgstr "Компания"
+
+#: core/templates/pages/terms-conditions.html:37
+msgid "Administrator"
+msgstr "Администратор"
+
+#: core/templates/pages/terms-conditions.html:50
+msgid "ACCEPTANCE OF TERMS"
+msgstr "ПРИНЯТИЕ УСЛОВИЙ"
+
+#: core/templates/pages/terms-conditions.html:55
+msgid ""
+"Accessing and using the website www.energiq.md implies acceptance of these "
+"Terms and Conditions (T&C)."
+msgstr ""
+"Доступ и использование веб-сайта www.energiq.md подразумевает принятие "
+"настоящих Условий использования (УИ)."
+
+#: core/templates/pages/terms-conditions.html:59
+msgid ""
+"If we use contact forms, quote requests, appointments or (when available) "
+"payment functions, express checking of 'I accept the Terms and Conditions' "
+"may be required."
+msgstr ""
+"При использовании контактных форм, запросов на расчёт, записи на приём или "
+"(при наличии) платёжных функций может потребоваться явная отметка 'Я "
+"принимаю Условия использования'."
+
+#: core/templates/pages/terms-conditions.html:63
+msgid "If you do not agree with the T&C, please do not use the website."
+msgstr "Если вы не согласны с УИ, пожалуйста, не используйте веб-сайт."
+
+#: core/templates/pages/terms-conditions.html:77
+msgid ""
+"The website functions primarily as a 'business card' and presentation portal "
+"for the design, installation, maintenance, energy audit, industrial "
+"automation and renewable energy solutions services of VOFFLIGHT SRL, as well "
+"as, when available, as an interface for quote requests or online payments."
+msgstr ""
+"Веб-сайт функционирует в первую очередь как 'визитная карточка' и "
+"презентационный портал для услуг проектирования, монтажа, обслуживания, "
+"энергоаудита, промышленной автоматизации и решений в области возобновляемой "
+"энергетики VOFFLIGHT SRL, а также, при наличии, как интерфейс для запросов "
+"на расчёт или онлайн-платежей."
+
+#: core/templates/pages/terms-conditions.html:81
+msgid ""
+"The website can be used by anyone. The conclusion of contracts for services "
+"takes place on the basis of offers transmitted by the Company and accepted "
+"in writing by the client (order/contract). Online purchases, if activated, "
+"can only be made by adults with full legal capacity or by the legal "
+"representative."
+msgstr ""
+"Веб-сайтом может пользоваться любой желающий. Заключение договоров на "
+"оказание услуг происходит на основании предложений, переданных Компанией и "
+"принятых клиентом в письменной форме (заказ/договор). Онлайн-покупки, если "
+"активированы, могут осуществляться только совершеннолетними с полной "
+"дееспособностью или законным представителем."
+
+#: core/templates/pages/terms-conditions.html:90
+msgid "DESCRIPTION OF SERVICES"
+msgstr "ОПИСАНИЕ УСЛУГ"
+
+#: core/templates/pages/terms-conditions.html:95
+msgid ""
+"Services may include, but are not limited to: electrical systems and "
+"automation design (including 3D modeling), installation and commissioning, "
+"maintenance, energy audit, studies and consulting, photovoltaic/renewable "
+"energy solutions, efficiency and consumption optimization."
+msgstr ""
+"Услуги могут включать, но не ограничиваться: проектирование электрических "
+"систем и автоматизации (включая 3D-моделирование), монтаж и пусконаладку, "
+"техническое обслуживание, энергоаудит, исследования и консалтинг, "
+"фотоэлектрические/возобновляемые энергетические решения, оптимизация "
+"эффективности и потребления."
+
+#: core/templates/pages/terms-conditions.html:99
+msgid ""
+"Service descriptions, technical specifications, applicable standards, "
+"execution stages, estimated deadlines and deliverables are communicated in "
+"the offer/contract and may be detailed in technical annexes."
+msgstr ""
+"Описания услуг, технические характеристики, применимые стандарты, этапы "
+"выполнения, ориентировочные сроки и результаты сообщаются в предложении/"
+"договоре и могут быть детализированы в технических приложениях."
+
+#: core/templates/pages/terms-conditions.html:103
+msgid ""
+"We reserve the right to update the website content, portfolio, features and "
+"availability of services. The provisions of point 17 apply accordingly."
+msgstr ""
+"Мы оставляем за собой право обновлять содержимое веб-сайта, портфолио, "
+"функции и доступность услуг. Положения пункта 17 применяются соответственно."
+
+#: core/templates/pages/terms-conditions.html:112
+msgid "PRICES, QUOTES AND DISPLAY ERRORS"
+msgstr "ЦЕНЫ, РАСЧЁТЫ И ОШИБКИ ОТОБРАЖЕНИЯ"
+
+#: core/templates/pages/terms-conditions.html:117
+msgid ""
+"Prices displayed on the website (if any) are for informational purposes. The "
+"firm offer (quote, deadlines) is transmitted after technical analysis and "
+"may include a site visit."
+msgstr ""
+"Цены, отображаемые на веб-сайте (при наличии), носят информационный "
+"характер. Твёрдое предложение (расчёт, сроки) передаётся после технического "
+"анализа и может включать выезд на объект."
+
+#: core/templates/pages/terms-conditions.html:121
+msgid ""
+"We reserve the right to correct obvious price/description errors. In such "
+"cases, we inform you and offer you the option to confirm the corrected offer "
+"or to cancel without costs."
+msgstr ""
+"Мы оставляем за собой право исправлять очевидные ошибки в ценах/описаниях. В "
+"таких случаях мы информируем вас и предлагаем возможность подтвердить "
+"исправленное предложение или отказаться без затрат."
+
+#: core/templates/pages/terms-conditions.html:130
+msgid "CONTRACT CONCLUSION"
+msgstr "ЗАКЛЮЧЕНИЕ ДОГОВОРА"
+
+#: core/templates/pages/terms-conditions.html:135
+msgid ""
+"Typical steps: quote request, technical evaluation, offer/contract "
+"transmission, acceptance, (if applicable) advance payment, execution "
+"planning."
+msgstr ""
+"Типичные этапы: запрос на расчёт, техническая оценка, передача предложения/"
+"договора, принятие, (при необходимости) авансовый платёж, планирование "
+"выполнения."
+
+#: core/templates/pages/terms-conditions.html:139
+msgid ""
+"The contract is considered concluded at the time of written acceptance of "
+"the offer/contract; for online payments (if activated), upon payment "
+"confirmation you will receive a confirmation on a durable medium (email)."
+msgstr ""
+"Договор считается заключённым в момент письменного принятия предложения/"
+"договора; при онлайн-платежах (если активированы) после подтверждения "
+"платежа вы получите подтверждение на долговременном носителе (email)."
+
+#: core/templates/pages/terms-conditions.html:148
+msgid "PAYMENTS AND SECURITY"
+msgstr "ПЛАТЕЖИ И БЕЗОПАСНОСТЬ"
+
+#: core/templates/pages/terms-conditions.html:153
+msgid ""
+"Accepted payment methods (e.g., bank card on the processor's secure page) "
+"are displayed at checkout or mentioned in the offer/contract."
+msgstr ""
+"Принимаемые способы оплаты (например, банковская карта на защищённой "
+"странице процессора) отображаются при оформлении заказа или указываются в "
+"предложении/договоре."
+
+#: core/templates/pages/terms-conditions.html:157
+msgid ""
+"Card data is processed exclusively by the payment processor; the Company "
+"does not store or access complete card data."
+msgstr ""
+"Данные карты обрабатываются исключительно платёжным процессором; Компания не "
+"хранит и не имеет доступа к полным данным карты."
+
+#: core/templates/pages/terms-conditions.html:161
+msgid ""
+"For fraud prevention, we may request additional verifications or refuse "
+"transactions."
+msgstr ""
+"Для предотвращения мошенничества мы можем запросить дополнительные проверки "
+"или отказать в транзакциях."
+
+#: core/templates/pages/terms-conditions.html:170
+msgid "SCHEDULING, EXECUTION AND RECEPTION OF SERVICES"
+msgstr "ПЛАНИРОВАНИЕ, ВЫПОЛНЕНИЕ И ПРИЁМКА УСЛУГ"
+
+#: core/templates/pages/terms-conditions.html:175
+msgid ""
+"Scheduling of interventions/execution is done by mutual agreement, depending "
+"on team availability and technical particularities."
+msgstr ""
+"Планирование вмешательств/выполнения осуществляется по взаимному согласию в "
+"зависимости от доступности команды и технических особенностей."
+
+#: core/templates/pages/terms-conditions.html:179
+msgid ""
+"Service reception is done through minutes/intervention report; for projects, "
+"testing, commissioning and training stages apply."
+msgstr ""
+"Приёмка услуг осуществляется через акт/отчёт о вмешательстве; для проектов "
+"применяются этапы тестирования, пусконаладки и обучения."
+
+#: core/templates/pages/terms-conditions.html:183
+msgid ""
+"For equipment solutions, deadlines may depend on stocks/transport and other "
+"factors independent of the Company (customs, suppliers)."
+msgstr ""
+"Для оборудования сроки могут зависеть от наличия/транспортировки и других "
+"факторов, независящих от Компании (таможня, поставщики)."
+
+#: core/templates/pages/terms-conditions.html:192
+msgid "RIGHT OF WITHDRAWAL (CONSUMERS) AND SERVICE PARTICULARITIES"
+msgstr "ПРАВО НА ОТКАЗ (ПОТРЕБИТЕЛИ) И ОСОБЕННОСТИ УСЛУГ"
+
+#: core/templates/pages/terms-conditions.html:197
+msgid ""
+"For services started at the express request of the consumer before the "
+"expiry of the legal withdrawal period, they may lose the right of withdrawal "
+"proportionally to the service provided, according to legislation."
+msgstr ""
+"Для услуг, начатых по явному запросу потребителя до истечения законного "
+"срока отказа, они могут потерять право на отказ пропорционально "
+"предоставленной услуге в соответствии с законодательством."
+
+#: core/templates/pages/terms-conditions.html:201
+msgid ""
+"For products/equipment procured on order, withdrawal exceptions may apply "
+"according to law and supplier policies."
+msgstr ""
+"Для продуктов/оборудования, закупаемых по заказу, могут применяться "
+"исключения из права отказа в соответствии с законом и политиками поставщиков."
+
+#: core/templates/pages/terms-conditions.html:210
+msgid "INTELLECTUAL PROPERTY"
+msgstr "ИНТЕЛЛЕКТУАЛЬНАЯ СОБСТВЕННОСТЬ"
+
+#: core/templates/pages/terms-conditions.html:215
+msgid ""
+"All rights to trademarks, texts, design, photographs, technical materials "
+"and website content belong to VOFFLIGHT SRL or partners/licensors."
+msgstr ""
+"Все права на товарные знаки, тексты, дизайн, фотографии, технические "
+"материалы и содержимое веб-сайта принадлежат VOFFLIGHT SRL или партнёрам/"
+"лицензиарам."
+
+#: core/templates/pages/terms-conditions.html:219
+msgid ""
+"Copying/reproduction of website content without the written consent of the "
+"rights holders is prohibited."
+msgstr ""
+"Копирование/воспроизведение содержимого веб-сайта без письменного согласия "
+"правообладателей запрещено."
+
+#: core/templates/pages/terms-conditions.html:228
+msgid "USER ACCOUNTS"
+msgstr "УЧЁТНЫЕ ЗАПИСИ ПОЛЬЗОВАТЕЛЕЙ"
+
+#: core/templates/pages/terms-conditions.html:233
+msgid ""
+"You are responsible for the confidentiality of authentication data and "
+"actions from your account."
+msgstr ""
+"Вы несёте ответственность за конфиденциальность данных аутентификации и "
+"действия с вашей учётной записи."
+
+#: core/templates/pages/terms-conditions.html:237
+msgid ""
+"We may suspend/close accounts in case of abuse, fraud or non-compliance with "
+"T&C."
+msgstr ""
+"Мы можем приостановить/закрыть учётные записи в случае злоупотребления, "
+"мошенничества или несоблюдения УИ."
+
+#: core/templates/pages/terms-conditions.html:246
+msgid "ACCEPTABLE USE OF THE WEBSITE"
+msgstr "ДОПУСТИМОЕ ИСПОЛЬЗОВАНИЕ САЙТА"
+
+#: core/templates/pages/terms-conditions.html:251
+msgid ""
+"It is prohibited to use the website for illegal activities, malware "
+"distribution, unauthorized access attempts, automatic data collection "
+"without consent, or any actions that may affect the integrity/security of "
+"services."
+msgstr ""
+"Запрещается использовать веб-сайт для незаконной деятельности, "
+"распространения вредоносного ПО, попыток несанкционированного доступа, "
+"автоматического сбора данных без согласия или любых действий, которые могут "
+"повлиять на целостность/безопасность услуг."
+
+#: core/templates/pages/terms-conditions.html:260
+msgid "LIMITATION OF LIABILITY"
+msgstr "ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ"
+
+#: core/templates/pages/terms-conditions.html:265
+msgid ""
+"To the extent permitted by law, our liability for claims related to website "
+"use is limited to direct, foreseeable and proven damage; for projects/works, "
+"contractual limitations and conditions apply."
+msgstr ""
+"В пределах, допускаемых законом, наша ответственность по претензиям, "
+"связанным с использованием веб-сайта, ограничивается прямым, предвидимым и "
+"доказанным ущербом; для проектов/работ применяются договорные ограничения и "
+"условия."
+
+#: core/templates/pages/terms-conditions.html:269
+msgid ""
+"We are not liable for indirect losses, loss of opportunity, data/profit "
+"losses, interruptions caused by third-party services, suppliers, networks or "
+"factors beyond our control."
+msgstr ""
+"Мы не несём ответственности за косвенные убытки, упущенную выгоду, потерю "
+"данных/прибыли, перебои, вызванные услугами третьих лиц, поставщиками, "
+"сетями или факторами, находящимися вне нашего контроля."
+
+#: core/templates/pages/terms-conditions.html:278
+msgid "FORCE MAJEURE"
+msgstr "ФОРС-МАЖОР"
+
+#: core/templates/pages/terms-conditions.html:283
+msgid ""
+"Neither party is liable for non-performance in cases of justifiable "
+"impediment according to the Civil Code of the Republic of Moldova; the "
+"affected party will notify the other party."
+msgstr ""
+"Ни одна из сторон не несёт ответственности за неисполнение в случаях "
+"обоснованного препятствия согласно Гражданскому кодексу Республики Молдова; "
+"затронутая сторона уведомит другую сторону."
+
+#: core/templates/pages/terms-conditions.html:297
+msgid ""
+"The website may contain links to third-party services (payment pages, "
+"external tools). We do not control their content or availability."
+msgstr ""
+"Веб-сайт может содержать ссылки на сервисы третьих лиц (платёжные страницы, "
+"внешние инструменты). Мы не контролируем их содержимое или доступность."
+
+#: core/templates/pages/terms-conditions.html:306
+msgid "PRIVACY AND COOKIES"
+msgstr "КОНФИДЕНЦИАЛЬНОСТЬ И COOKIE"
+
+#: core/templates/pages/terms-conditions.html:311
+msgid ""
+"Data processing takes place according to the Privacy Policy and Cookie "
+"Policy published on the website."
+msgstr ""
+"Обработка данных осуществляется в соответствии с Политикой "
+"конфиденциальности и Политикой Cookie, опубликованными на веб-сайте."
+
+#: core/templates/pages/terms-conditions.html:315
+msgid ""
+"When using online payments (if available), certain data may be transmitted "
+"to the bank processor, strictly for transaction processing and fraud "
+"prevention."
+msgstr ""
+"При использовании онлайн-платежей (если доступны) определённые данные могут "
+"передаваться банковскому процессору строго для обработки транзакций и "
+"предотвращения мошенничества."
+
+#: core/templates/pages/terms-conditions.html:324
+msgid "MODIFICATION OF T&C"
+msgstr "ИЗМЕНЕНИЕ УСЛОВИЙ ИСПОЛЬЗОВАНИЯ"
+
+#: core/templates/pages/terms-conditions.html:329
+msgid ""
+"We may update the T&C at any time; the version in force is the one published "
+"on the website at the time of use."
+msgstr ""
+"Мы можем обновлять УИ в любое время; действующей является версия, "
+"опубликованная на веб-сайте в момент использования."
+
+#: core/templates/pages/terms-conditions.html:333
+msgid ""
+"For substantial changes concerning ongoing contracts, we will inform by "
+"reasonable means (email/account display, if available)."
+msgstr ""
+"О существенных изменениях, касающихся действующих договоров, мы уведомим "
+"разумными средствами (email/отображение в аккаунте, если доступно)."
+
+#: core/templates/pages/terms-conditions.html:342
+msgid "APPLICABLE LAW AND DISPUTE RESOLUTION"
+msgstr "ПРИМЕНИМОЕ ПРАВО И РАЗРЕШЕНИЕ СПОРОВ"
+
+#: core/templates/pages/terms-conditions.html:347
+msgid "This document is governed by the law of the Republic of Moldova."
+msgstr "Настоящий документ регулируется законодательством Республики Молдова."
+
+#: core/templates/pages/terms-conditions.html:351
+msgid ""
+"Disputes are resolved amicably; otherwise, they are under the jurisdiction "
+"of the courts in Chișinău municipality. Consumers may use alternative "
+"mechanisms where available."
+msgstr ""
+"Споры разрешаются мирным путём; в противном случае они подсудны судам "
+"муниципия Кишинёв. Потребители могут использовать альтернативные механизмы, "
+"где они доступны."
+
+#: core/templates/pages/terms-conditions.html:360
+msgid "SPECIAL PROVISIONS"
+msgstr "СПЕЦИАЛЬНЫЕ ПОЛОЖЕНИЯ"
+
+#: core/templates/pages/terms-conditions.html:365
+msgid ""
+"Automatic renewal of certain services (if subscriptions, monitoring, "
+"maintenance exist) is done only with prior consent and with the possibility "
+"of stopping before the renewal date."
+msgstr ""
+"Автоматическое продление определённых услуг (если существуют подписки, "
+"мониторинг, обслуживание) осуществляется только с предварительного согласия "
+"и с возможностью остановки до даты продления."
+
+#: core/templates/pages/terms-conditions.html:369
+msgid ""
+"Upon termination of a subscription, access to included services ceases at "
+"the end of the already paid period, unless otherwise provided in the offer."
+msgstr ""
+"При прекращении подписки доступ к включённым услугам прекращается в конце "
+"уже оплаченного периода, если иное не предусмотрено в предложении."
+
+#: core/templates/pages/terms-conditions.html:378
+msgid "RESTRICTIVE MEASURES / EXPORT"
+msgstr "ОГРАНИЧИТЕЛЬНЫЕ МЕРЫ / ЭКСПОРТ"
+
+#: core/templates/pages/terms-conditions.html:383
+msgid ""
+"Products/services cannot be used for purposes prohibited by applicable "
+"sanctions regimes; we reserve the right to block delivery/activation in such "
+"situations."
+msgstr ""
+"Продукты/услуги не могут использоваться в целях, запрещённых применимыми "
+"санкционными режимами; мы оставляем за собой право заблокировать доставку/"
+"активацию в таких ситуациях."
+
+#: core/templates/pages/terms-conditions.html:392
+msgid "LANGUAGE VERSIONS"
+msgstr "ЯЗЫКОВЫЕ ВЕРСИИ"
+
+#: core/templates/pages/terms-conditions.html:397
+msgid ""
+"In case of discrepancies between language versions, the Romanian version "
+"prevails, unless otherwise indicated."
+msgstr ""
+"В случае расхождений между языковыми версиями румынская версия имеет "
+"приоритет, если не указано иное."
+
+#: core/templates/partials/faq_section.html:23
+msgid "Frequently Asked Questions"
+msgstr "Часто задаваемые вопросы"
+
+#: core/templates/partials/faq_section.html:26
+msgid "Find answers to the most common questions about our services"
+msgstr "Найдите ответы на самые распространённые вопросы о наших услугах"
+
+#: core/templates/partials/faq_section.html:63
+msgid "Didn't find your answer?"
+msgstr "Не нашли ответ?"
+
+# Header/Footer
+#: core/templates/partials/language_switcher.html:17
+msgid "Change language"
+msgstr "Изменить язык"
+
+#: core/templates/servicii/audituri-energetice.html:21
+msgid "Professional analysis"
+msgstr "Профессиональный анализ"
+
+#: core/templates/servicii/audituri-energetice.html:24
+msgid "Certified Energy Audits"
+msgstr "Сертифицированные энергоаудиты"
+
+#: core/templates/servicii/audituri-energetice.html:27
+#, python-format
+msgid ""
+"Discover where energy is lost in your building and how you can reduce costs "
+"by up to 40%%. Audits according to European standards."
+msgstr ""
+"Узнайте, где теряется энергия в вашем здании и как можно сократить расходы "
+"до 40%%. Аудиты по европейским стандартам."
+
+#: core/templates/servicii/audituri-energetice.html:30
+msgid "Request free audit"
+msgstr "Запросить бесплатный аудит"
+
+#: core/templates/servicii/audituri-energetice.html:41
+msgid "Audits completed"
+msgstr "Завершённых аудитов"
+
+#: core/templates/servicii/audituri-energetice.html:45
+msgid "Average savings"
+msgstr "Средняя экономия"
+
+#: core/templates/servicii/audituri-energetice.html:49
+msgid "Certified"
+msgstr "Сертифицировано"
+
+#: core/templates/servicii/audituri-energetice.html:66
+msgid "How old is your building?"
+msgstr "Сколько лет вашему зданию?"
+
+#: core/templates/servicii/audituri-energetice.html:68
+msgid "Under 10 years"
+msgstr "Менее 10 лет"
+
+#: core/templates/servicii/audituri-energetice.html:69
+msgid "10-25 years"
+msgstr "10-25 лет"
+
+#: core/templates/servicii/audituri-energetice.html:70
+msgid "Over 25 years"
+msgstr "Более 25 лет"
+
+#: core/templates/servicii/audituri-energetice.html:75
+msgid "What type of insulation does the building have?"
+msgstr "Какой тип изоляции у здания?"
+
+#: core/templates/servicii/audituri-energetice.html:77
+msgid "Modern insulation (after 2010)"
+msgstr "Современная изоляция (после 2010)"
+
+#: core/templates/servicii/audituri-energetice.html:78
+msgid "Partial insulation"
+msgstr "Частичная изоляция"
+
+#: core/templates/servicii/audituri-energetice.html:79
+msgid "No insulation/don\\'t know"
+msgstr "Без изоляции/не знаю"
+
+#: core/templates/servicii/audituri-energetice.html:84
+msgid "How old is the HVAC equipment?"
+msgstr "Сколько лет оборудованию HVAC?"
+
+#: core/templates/servicii/audituri-energetice.html:86
+msgid "Under 5 years"
+msgstr "Менее 5 лет"
+
+#: core/templates/servicii/audituri-energetice.html:87
+msgid "5-15 years"
+msgstr "5-15 лет"
+
+#: core/templates/servicii/audituri-energetice.html:88
+msgid "Over 15 years"
+msgstr "Более 15 лет"
+
+#: core/templates/servicii/audituri-energetice.html:93
+msgid "Do you have a consumption monitoring system?"
+msgstr "Есть ли у вас система мониторинга потребления?"
+
+#: core/templates/servicii/audituri-energetice.html:95
+msgid "Yes, with real-time analysis"
+msgstr "Да, с анализом в реальном времени"
+
+#: core/templates/servicii/audituri-energetice.html:96
+msgid "Only classic meters"
+msgstr "Только классические счётчики"
+
+#: core/templates/servicii/audituri-energetice.html:97
+msgid "I don\\'t monitor"
+msgstr "Не отслеживаю"
+
+#: core/templates/servicii/audituri-energetice.html:116
+msgid "Excellent"
+msgstr "Отлично"
+
+#: core/templates/servicii/audituri-energetice.html:116
+msgid ""
+"Your building is energy efficient! An audit could identify small "
+"optimizations."
+msgstr ""
+"Ваше здание энергоэффективно! Аудит может выявить небольшие возможности "
+"оптимизации."
+
+#: core/templates/servicii/audituri-energetice.html:117
+msgid "Medium"
+msgstr "Средне"
+
+#: core/templates/servicii/audituri-energetice.html:117
+msgid ""
+"There is significant savings potential. A complete audit is recommended."
+msgstr "Есть значительный потенциал экономии. Рекомендуется полный аудит."
+
+#: core/templates/servicii/audituri-energetice.html:118
+msgid "Urgent"
+msgstr "Срочно"
+
+#: core/templates/servicii/audituri-energetice.html:118
+msgid ""
+"The building is losing a lot of energy. An energy audit is essential to "
+"reduce costs."
+msgstr ""
+"Здание теряет много энергии. Энергоаудит необходим для сокращения расходов."
+
+#: core/templates/servicii/audituri-energetice.html:132
+msgid "Quick test: How efficient is your building?"
+msgstr "Быстрый тест: Насколько эффективно ваше здание?"
+
+#: core/templates/servicii/audituri-energetice.html:133
+msgid "Answer 4 questions and find out the savings potential"
+msgstr "Ответьте на 4 вопроса и узнайте потенциал экономии"
+
+#: core/templates/servicii/audituri-energetice.html:140
+msgid "Progress"
+msgstr "Прогресс"
+
+#: core/templates/servicii/audituri-energetice.html:171
+#: core/templates/servicii/studii-fezabilitate.html:157
+msgid "Back"
+msgstr "Назад"
+
+#: core/templates/servicii/audituri-energetice.html:176
+msgid "Next"
+msgstr "Далее"
+
+#: core/templates/servicii/audituri-energetice.html:180
+msgid "See result"
+msgstr "Посмотреть результат"
+
+#: core/templates/servicii/audituri-energetice.html:210
+msgid "Efficiency level"
+msgstr "Уровень эффективности"
+
+#: core/templates/servicii/audituri-energetice.html:218
+msgid "Improvement potential"
+msgstr "Потенциал улучшения"
+
+#: core/templates/servicii/audituri-energetice.html:222
+msgid "Estimated savings/year"
+msgstr "Ожидаемая экономия/год"
+
+#: core/templates/servicii/audituri-energetice.html:227
+msgid "Request free detailed audit"
+msgstr "Запросить бесплатный детальный аудит"
+
+#: core/templates/servicii/audituri-energetice.html:235
+msgid "Retake test"
+msgstr "Пройти тест заново"
+
+#: core/templates/servicii/audituri-energetice.html:247
+msgid "How the energy audit works"
+msgstr "Как работает энергоаудит"
+
+#: core/templates/servicii/audituri-energetice.html:258
+msgid "Complete scan"
+msgstr "Полное сканирование"
+
+#: core/templates/servicii/audituri-energetice.html:259
+msgid ""
+"We thermographically analyze all systems and identify energy loss points"
+msgstr ""
+"Проводим термографический анализ всех систем и выявляем точки потерь энергии"
+
+#: core/templates/servicii/audituri-energetice.html:268
+msgid "Loss identification"
+msgstr "Выявление потерь"
+
+#: core/templates/servicii/audituri-energetice.html:269
+msgid ""
+"We measure exactly how much is lost and where, with concrete figures and "
+"clear visualizations"
+msgstr ""
+"Точно измеряем, сколько и где теряется, с конкретными цифрами и наглядной "
+"визуализацией"
+
+#: core/templates/servicii/audituri-energetice.html:278
+msgid "Concrete recommendations"
+msgstr "Конкретные рекомендации"
+
+#: core/templates/servicii/audituri-energetice.html:279
+msgid ""
+"You receive a detailed plan with solutions prioritized by ROI and impact"
+msgstr ""
+"Вы получаете детальный план с решениями, приоритизированными по ROI и влиянию"
+
+#: core/templates/servicii/audituri-energetice.html:289
+msgid "What the energy audit detects"
+msgstr "Что выявляет энергоаудит"
+
+#: core/templates/servicii/audituri-energetice.html:299
+msgid "Common problems"
+msgstr "Частые проблемы"
+
+#: core/templates/servicii/audituri-energetice.html:304
+msgid "Deficient or degraded thermal insulation"
+msgstr "Дефектная или изношенная теплоизоляция"
+
+#: core/templates/servicii/audituri-energetice.html:308
+msgid "Outdated or inefficient HVAC equipment"
+msgstr "Устаревшее или неэффективное оборудование HVAC"
+
+#: core/templates/servicii/audituri-energetice.html:312
+msgid "High consumption lighting"
+msgstr "Высокопотребляющее освещение"
+
+#: core/templates/servicii/audituri-energetice.html:316
+msgid "Losses in the electrical installation"
+msgstr "Потери в электроустановке"
+
+#: core/templates/servicii/audituri-energetice.html:320
+msgid "Lack of automation and control"
+msgstr "Отсутствие автоматизации и контроля"
+
+#: core/templates/servicii/audituri-energetice.html:331
+msgid "Recommended solutions"
+msgstr "Рекомендуемые решения"
+
+#: core/templates/servicii/audituri-energetice.html:336
+msgid "Thermal rehabilitation with high-performance materials"
+msgstr "Тепловая реабилитация с высокоэффективными материалами"
+
+#: core/templates/servicii/audituri-energetice.html:340
+msgid "Upgrade to A+++ efficiency HVAC systems"
+msgstr "Обновление до систем HVAC с эффективностью A+++"
+
+#: core/templates/servicii/audituri-energetice.html:344
+msgid "Complete transition to smart LED lighting"
+msgstr "Полный переход на интеллектуальное LED-освещение"
+
+#: core/templates/servicii/audituri-energetice.html:348
+msgid "Modernization of electrical panels and wiring"
+msgstr "Модернизация электрощитов и проводки"
+
+#: core/templates/servicii/audituri-energetice.html:352
+msgid "BMS implementation for centralized control"
+msgstr "Внедрение BMS для централизованного управления"
+
+#: core/templates/servicii/audituri-energetice.html:363
+msgid "First step to efficiency: the free audit"
+msgstr "Первый шаг к эффективности: бесплатный аудит"
+
+#: core/templates/servicii/audituri-energetice.html:365
+msgid ""
+"Schedule a free preliminary evaluation and discover your building's real "
+"savings potential."
+msgstr ""
+"Запланируйте бесплатную предварительную оценку и откройте реальный потенциал "
+"экономии вашего здания."
+
+#: core/templates/servicii/audituri-energetice.html:375
+msgid "Fill out the form"
+msgstr "Заполните форму"
+
+#: core/templates/servicii/automatizare.html:22
+msgid "Smart Building"
+msgstr "Умное здание"
+
+#: core/templates/servicii/automatizare.html:25
+msgid "Automation & Intelligent Control"
+msgstr "Автоматизация и интеллектуальное управление"
+
+#: core/templates/servicii/automatizare.html:28
+msgid ""
+"Transform your building into an intelligent ecosystem that self-optimizes "
+"for maximum comfort and minimum costs."
+msgstr ""
+"Превратите ваше здание в интеллектуальную экосистему, которая самостоятельно "
+"оптимизируется для максимального комфорта и минимальных затрат."
+
+#: core/templates/servicii/automatizare.html:31
+#: core/templates/servicii/energie-regenerabila.html:200
+#: core/templates/servicii/studii-fezabilitate.html:99
+msgid "Request consultation"
+msgstr "Запросить консультацию"
+
+#: core/templates/servicii/automatizare.html:73
+msgid "Centralized control for all systems"
+msgstr "Централизованное управление всеми системами"
+
+#: core/templates/servicii/automatizare.html:84
+msgid "Systems we automate"
+msgstr "Системы, которые мы автоматизируем"
+
+#: core/templates/servicii/automatizare.html:85
+msgid "We integrate and control all aspects of your building"
+msgstr "Интегрируем и контролируем все аспекты вашего здания"
+
+#: core/templates/servicii/automatizare.html:95
+msgid "Intelligent HVAC"
+msgstr "Интеллектуальный HVAC"
+
+#: core/templates/servicii/automatizare.html:96
+msgid ""
+"Adaptive climate control with automatic learning for comfort and efficiency"
+msgstr ""
+"Адаптивный климат-контроль с автоматическим обучением для комфорта и "
+"эффективности"
+
+#: core/templates/servicii/automatizare.html:105
+msgid "Smart Lighting"
+msgstr "Умное освещение"
+
+#: core/templates/servicii/automatizare.html:106
+msgid "Automatic control based on presence, natural light and scenarios"
+msgstr ""
+"Автоматическое управление на основе присутствия, естественного света и "
+"сценариев"
+
+#: core/templates/servicii/automatizare.html:115
+msgid "Security"
+msgstr "Безопасность"
+
+#: core/templates/servicii/automatizare.html:116
+msgid "Access control, CCTV and alarms integrated in a single platform"
+msgstr "Контроль доступа, видеонаблюдение и сигнализация в единой платформе"
+
+#: core/templates/servicii/automatizare.html:125
+msgid "Energy"
+msgstr "Энергия"
+
+#: core/templates/servicii/automatizare.html:126
+msgid "Real-time consumption monitoring with automatic optimization"
+msgstr "Мониторинг потребления в реальном времени с автоматическойоптимизацией"
+
+#: core/templates/servicii/automatizare.html:135
+msgid "Audio/Video"
+msgstr "Аудио/Видео"
+
+#: core/templates/servicii/automatizare.html:136
+msgid "Integrated conference systems and digital signage"
+msgstr "Интегрированные конференц-системы и цифровые табло"
+
+#: core/templates/servicii/automatizare.html:145
+msgid "Blinds & Shading"
+msgstr "Жалюзи и затенение"
+
+#: core/templates/servicii/automatizare.html:146
+msgid "Automatic solar control for thermal and light comfort"
+msgstr "Автоматическое управление солнцем для теплового и светового комфорта"
+
+#: core/templates/servicii/automatizare.html:157
+msgid "Building Management System (BMS)"
+msgstr "Система управления зданием (BMS)"
+
+#: core/templates/servicii/automatizare.html:159
+msgid ""
+"A single platform to control, monitor and optimize all building systems. "
+"Accessible from anywhere, anytime."
+msgstr ""
+"Единая платформа для управления, мониторинга и оптимизации всех систем "
+"здания. Доступна откуда угодно и в любое время."
+
+#: core/templates/servicii/automatizare.html:169
+msgid "Unified dashboard"
+msgstr "Единая панель управления"
+
+#: core/templates/servicii/automatizare.html:170
+msgid "All data and controls in a single intuitive interface"
+msgstr "Все данные и элементы управления в едином интуитивном интерфейсе"
+
+#: core/templates/servicii/automatizare.html:180
+msgid "Real-time alerts"
+msgstr "Оповещения в реальном времени"
+
+#: core/templates/servicii/automatizare.html:181
+msgid "Instant notifications for anomalies or critical events"
+msgstr "Мгновенные уведомления об аномалиях или критических событиях"
+
+#: core/templates/servicii/automatizare.html:191
+msgid "Automatic reports"
+msgstr "Автоматические отчёты"
+
+#: core/templates/servicii/automatizare.html:192
+msgid "Consumption and performance analyses generated periodically"
+msgstr "Периодически генерируемые анализы потребления и производительности"
+
+#: core/templates/servicii/automatizare.html:202
+msgid "Mobile access"
+msgstr "Мобильный доступ"
+
+#: core/templates/servicii/automatizare.html:203
+msgid "Control and monitoring from phone or tablet"
+msgstr "Управление и мониторинг с телефона или планшета"
+
+#: core/templates/servicii/automatizare.html:216
+msgid "BMS Dashboard"
+msgstr "Панель BMS"
+
+#: core/templates/servicii/automatizare.html:217
+msgid "Centralized control"
+msgstr "Централизованный контроль"
+
+#: core/templates/servicii/automatizare.html:229
+msgid "Benefits of automation"
+msgstr "Преимущества автоматизации"
+
+#: core/templates/servicii/automatizare.html:235
+msgid "Operational cost reduction"
+msgstr "Сокращение операционных затрат"
+
+#: core/templates/servicii/automatizare.html:239
+msgid "Employee productivity"
+msgstr "Продуктивность сотрудников"
+
+#: core/templates/servicii/automatizare.html:243
+msgid "System uptime"
+msgstr "Время работы системы"
+
+#: core/templates/servicii/automatizare.html:247
+msgid "Continuous monitoring"
+msgstr "Непрерывный мониторинг"
+
+#: core/templates/servicii/automatizare.html:256
+msgid "Ready for the building of the future?"
+msgstr "Готовы к зданию будущего?"
+
+#: core/templates/servicii/automatizare.html:258
+msgid ""
+"Let's discuss how automation can transform your operations and significantly "
+"reduce costs."
+msgstr ""
+"Давайте обсудим, как автоматизация может трансформировать вашу деятельность "
+"и значительно сократить затраты."
+
+#: core/templates/servicii/automatizare.html:268
+msgid "Request demo"
+msgstr "Запросить демо"
+
+#: core/templates/servicii/energie-regenerabila.html:21
+msgid "Clean energy"
+msgstr "Чистая энергия"
+
+#: core/templates/servicii/energie-regenerabila.html:24
+msgid "Renewable Energy Solutions"
+msgstr "Решения возобновляемой энергии"
+
+#: core/templates/servicii/energie-regenerabila.html:27
+msgid ""
+"Photovoltaic, wind and hybrid systems for energy independence, reduced costs "
+"and long-term sustainability."
+msgstr ""
+"Фотоэлектрические, ветровые и гибридные системы для энергетической "
+"независимости, снижения затрат и долгосрочной устойчивости."
+
+#: core/templates/servicii/energie-regenerabila.html:30
+msgid "Start your journey"
+msgstr "Начните свой путь"
+
+#: core/templates/servicii/energie-regenerabila.html:43
+msgid "Solar"
+msgstr "Солнечная"
+
+#: core/templates/servicii/energie-regenerabila.html:49
+msgid "Wind"
+msgstr "Ветровая"
+
+#: core/templates/servicii/energie-regenerabila.html:55
+msgid "Storage"
+msgstr "Хранение"
+
+#: core/templates/servicii/energie-regenerabila.html:60
+msgid "Average monthly savings"
+msgstr "Средняя ежемесячная экономия"
+
+#: core/templates/servicii/energie-regenerabila.html:78
+msgid "Calculate your energy freedom"
+msgstr "Рассчитайте свою энергетическую свободу"
+
+#: core/templates/servicii/energie-regenerabila.html:79
+msgid ""
+"Discover how much you can save and how fast you can recover your investment"
+msgstr ""
+"Узнайте, сколько вы можете сэкономить и как быстро окупить ваши инвестиции"
+
+#: core/templates/servicii/energie-regenerabila.html:91
+msgid "Solar Savings Calculator"
+msgstr "Калькулятор солнечной экономии"
+
+#: core/templates/servicii/energie-regenerabila.html:92
+msgid "Find out how much you can save with renewable energy"
+msgstr "Узнайте, сколько вы можете сэкономить с возобновляемой энергией"
+
+#: core/templates/servicii/energie-regenerabila.html:99
+msgid "Current monthly bill"
+msgstr "Текущий ежемесячный счёт"
+
+#: core/templates/servicii/energie-regenerabila.html:106
+msgid "System size"
+msgstr "Размер системы"
+
+#: core/templates/servicii/energie-regenerabila.html:117
+msgid "Monthly savings"
+msgstr "Ежемесячная экономия"
+
+#: core/templates/servicii/energie-regenerabila.html:121
+msgid "Yearly savings"
+msgstr "Годовая экономия"
+
+#: core/templates/servicii/energie-regenerabila.html:125
+msgid "Investment recovery"
+msgstr "Возврат инвестиций"
+
+#: core/templates/servicii/energie-regenerabila.html:137
+msgid "Complete solutions for clean energy"
+msgstr "Комплексные решения для чистой энергии"
+
+#: core/templates/servicii/energie-regenerabila.html:146
+msgid "Design and installation of photovoltaic systems (roof and ground)"
+msgstr "Проектирование и монтаж фотоэлектрических систем (крыша и земля)"
+
+#: core/templates/servicii/energie-regenerabila.html:152
+msgid "Wind system integration for hybrid and standalone solutions"
+msgstr "Интеграция ветровых систем для гибридных и автономных решений"
+
+#: core/templates/servicii/energie-regenerabila.html:158
+msgid "Energy storage systems (batteries, smart inverters, management)"
+msgstr "Системы накопления энергии (батареи, умные инверторы, управление)"
+
+#: core/templates/servicii/energie-regenerabila.html:164
+msgid "Hybrid solutions combining solar, wind and grid backup"
+msgstr ""
+"Гибридные решения, сочетающие солнечную, ветровую энергию и резерв отсети"
+
+#: core/templates/servicii/energie-regenerabila.html:170
+msgid "Performance monitoring and real-time dashboards"
+msgstr "Мониторинг производительности и панели в реальном времени"
+
+#: core/templates/servicii/energie-regenerabila.html:176
+msgid "Maintenance and warranty support for long-term stability"
+msgstr "Поддержка обслуживания и гарантии для долгосрочной стабильности"
+
+#: core/templates/servicii/energie-regenerabila.html:188
+msgid "Energy freedom for the next 25 years"
+msgstr "Энергетическая свобода на следующие 25 лет"
+
+#: core/templates/servicii/energie-regenerabila.html:190
+msgid ""
+"Invest today in independence and save tomorrow. Let's calculate your "
+"benefits together."
+msgstr ""
+"Инвестируйте сегодня в независимость и экономьте завтра. Давайте вместе "
+"рассчитаем вашу выгоду."
+
+#: core/templates/servicii/instalare-mentenanta.html:20
+msgid ""
+"Professional electrical installation and maintenance services for "
+"residential, commercial and industrial spaces - with long-term safety and "
+"efficiency guarantee."
+msgstr ""
+"Профессиональные услуги по монтажу и обслуживанию электрики для жилых, "
+"коммерческих и промышленных помещений — с долгосрочной гарантией "
+"безопасности и эффективности."
+
+#: core/templates/servicii/instalare-mentenanta.html:22
+msgid "Your safety starts with our precision"
+msgstr "Ваша безопасность начинается с нашей точности"
+
+#: core/templates/servicii/instalare-mentenanta.html:31
+msgid "Our Work Process"
+msgstr "Наш рабочий процесс"
+
+#: core/templates/servicii/instalare-mentenanta.html:32
+msgid "Follow each step of the implementation"
+msgstr "Следите за каждым шагом реализации"
+
+#: core/templates/servicii/instalare-mentenanta.html:40
+msgid "Initial Consultation"
+msgstr "Первичная консультация"
+
+#: core/templates/servicii/instalare-mentenanta.html:41
+msgid "We collect data about existing systems and your objectives"
+msgstr "Собираем данные о существующих системах и ваших целях"
+
+#: core/templates/servicii/instalare-mentenanta.html:48
+msgid "Design & Engineering"
+msgstr "Проектирование и инженерия"
+
+#: core/templates/servicii/instalare-mentenanta.html:49
+msgid "We create detailed plans and technical specifications"
+msgstr "Создаём детальные планы и технические спецификации"
+
+#: core/templates/servicii/instalare-mentenanta.html:56
+msgid "Installation"
+msgstr "Монтаж"
+
+#: core/templates/servicii/instalare-mentenanta.html:57
+msgid "Professional implementation with certified equipment"
+msgstr "Профессиональная реализация с сертифицированным оборудованием"
+
+#: core/templates/servicii/instalare-mentenanta.html:64
+msgid "Testing & Optimization"
+msgstr "Тестирование и оптимизация"
+
+#: core/templates/servicii/instalare-mentenanta.html:65
+msgid "We verify performance and calibrate the system"
+msgstr "Проверяем производительность и калибруем систему"
+
+#: core/templates/servicii/instalare-mentenanta.html:72
+msgid "Training"
+msgstr "Обучение"
+
+#: core/templates/servicii/instalare-mentenanta.html:73
+msgid "We train your team for optimal operation"
+msgstr "Обучаем вашу команду для оптимальной работы"
+
+#: core/templates/servicii/instalare-mentenanta.html:80
+msgid "Maintenance"
+msgstr "Обслуживание"
+
+#: core/templates/servicii/instalare-mentenanta.html:81
+msgid "Continuous monitoring and long-term support"
+msgstr "Непрерывный мониторинг и долгосрочная поддержка"
+
+#: core/templates/servicii/instalare-mentenanta.html:91
+msgid "Why trust us with your installation?"
+msgstr "Почему доверить нам вашу установку?"
+
+#: core/templates/servicii/instalare-mentenanta.html:101
+msgid "Complete certifications"
+msgstr "Полные сертификации"
+
+#: core/templates/servicii/instalare-mentenanta.html:102
+msgid "All our technicians are ANRE authorized and internationally certified"
+msgstr "Все наши техники авторизованы ANRE и имеют международные сертификаты"
+
+#: core/templates/servicii/instalare-mentenanta.html:111
+msgid "Fast response"
+msgstr "Быстрое реагирование"
+
+#: core/templates/servicii/instalare-mentenanta.html:112
+msgid "Intervention within maximum 2 hours for emergencies in urban areas"
+msgstr ""
+"Вмешательство максимум в течение 2 часов при аварийных ситуациях вгородских "
+"районах"
+
+#: core/templates/servicii/instalare-mentenanta.html:121
+msgid "Proven experience"
+msgstr "Подтверждённый опыт"
+
+#: core/templates/servicii/instalare-mentenanta.html:122
+msgid "Over 15 years of experience in residential and industrial projects"
+msgstr "Более 15 лет опыта в жилых и промышленных проектах"
+
+#: core/templates/servicii/instalare-mentenanta.html:133
+msgid "Always-on support"
+msgstr "Постоянная поддержка"
+
+#: core/templates/servicii/instalare-mentenanta.html:135
+msgid ""
+"You are never alone. Our rapid intervention team is available non-stop for "
+"electrical emergencies."
+msgstr ""
+"Вы никогда не одиноки. Наша команда быстрого реагирования доступна "
+"круглосуточно для электрических аварий."
+
+#: core/templates/servicii/instalare-mentenanta.html:142
+msgid "Dedicated phone line for emergencies"
+msgstr "Выделенная телефонная линия для экстренных случаев"
+
+#: core/templates/servicii/instalare-mentenanta.html:148
+msgid "Modern equipment for rapid diagnostics"
+msgstr "Современное оборудование для быстрой диагностики"
+
+#: core/templates/servicii/instalare-mentenanta.html:154
+msgid "Spare parts available immediately"
+msgstr "Запасные части доступны сразу"
+
+#: core/templates/servicii/instalare-mentenanta.html:161
+msgid "Emergency services"
+msgstr "Аварийные службы"
+
+#: core/templates/servicii/instalare-mentenanta.html:177
+msgid "Schedule a free inspection"
+msgstr "Запланируйте бесплатную проверку"
+
+#: core/templates/servicii/instalare-mentenanta.html:179
+msgid ""
+"Let us evaluate your installation and provide you with personalized "
+"recommendations for maximum safety."
+msgstr ""
+"Позвольте нам оценить вашу установку и предоставить персонализированные "
+"рекомендации для максимальной безопасности."
+
+#: core/templates/servicii/instalare-mentenanta.html:182
+msgid "I want a free inspection"
+msgstr "Хочу бесплатную проверку"
+
+#: core/templates/servicii/proiectare-3d.html:4
+#: core/templates/servicii/proiectare-3d.html:23
+msgid "3D Electrical Design"
+msgstr "3D Электрическое проектирование"
+
+# ============================================
+# 3D DESIGN SERVICE PAGE
+# ============================================
+#: core/templates/servicii/proiectare-3d.html:20
+msgid "Advanced Design"
+msgstr "Продвинутое проектирование"
+
+#: core/templates/servicii/proiectare-3d.html:26
+msgid ""
+"Advanced 3D electrical design for maximum precision and complete "
+"visualization of electrical systems before execution."
+msgstr ""
+"Продвинутое 3D электрическое проектирование для максимальной точности и "
+"полной визуализации электрических систем до реализации."
+
+#: core/templates/servicii/proiectare-3d.html:38
+msgid "Compare: Before vs After"
+msgstr "Сравните: До и После"
+
+#: core/templates/servicii/proiectare-3d.html:41
+msgid "See the difference between 3D design and traditional 2D methods."
+msgstr "Увидьте разницу между 3D проектированием и традиционными 2D методами."
+
+#: core/templates/servicii/proiectare-3d.html:50
+msgid "Show 2D"
+msgstr "Показать 2D"
+
+#: core/templates/servicii/proiectare-3d.html:50
+msgid "Show 3D"
+msgstr "Показать 3D"
+
+#: core/templates/servicii/proiectare-3d.html:59
+msgid "Frequent execution errors"
+msgstr "Частые ошибки при исполнении"
+
+#: core/templates/servicii/proiectare-3d.html:65
+msgid "Unforeseen costs"
+msgstr "Непредвиденные затраты"
+
+#: core/templates/servicii/proiectare-3d.html:75
+msgid "Maximum precision in execution"
+msgstr "Максимальная точность при исполнении"
+
+#: core/templates/servicii/proiectare-3d.html:81
+msgid "Controlled and transparent budget"
+msgstr "Контролируемый и прозрачный бюджет"
+
+#: core/templates/servicii/proiectare-3d.html:93
+msgid "2D Plan"
+msgstr "2D План"
+
+#: core/templates/servicii/proiectare-3d.html:95
+msgid "Traditional 2D Design"
+msgstr "Традиционное 2D проектирование"
+
+#: core/templates/servicii/proiectare-3d.html:106
+msgid "Complete 3D Visualization"
+msgstr "Полная 3D визуализация"
+
+#: core/templates/servicii/proiectare-3d.html:119
+msgid "How we transform vision into reality"
+msgstr "Как мы превращаем видение в реальность"
+
+#: core/templates/servicii/proiectare-3d.html:132
+msgid "Complete visualization"
+msgstr "Полная визуализация"
+
+#: core/templates/servicii/proiectare-3d.html:133
+msgid ""
+"See your project before it exists. Precise 3D modeling for zero surprises."
+msgstr ""
+"Увидьте ваш проект до его создания. Точное 3D моделирование для нуля "
+"сюрпризов."
+
+#: core/templates/servicii/proiectare-3d.html:142
+msgid "Conflict detection"
+msgstr "Обнаружение конфликтов"
+
+#: core/templates/servicii/proiectare-3d.html:143
+msgid "We identify and resolve issues before execution."
+msgstr "Выявляем и решаем проблемы до реализации."
+
+#: core/templates/servicii/proiectare-3d.html:152
+msgid "Route optimization"
+msgstr "Оптимизация трасс"
+
+#: core/templates/servicii/proiectare-3d.html:153
+msgid "We optimize every detail for perfect results."
+msgstr "Оптимизируем каждую деталь для идеальных результатов."
+
+#: core/templates/servicii/proiectare-3d.html:164
+msgid "Traditional design vs 3D"
+msgstr "Традиционное проектирование vs 3D"
+
+#: core/templates/servicii/proiectare-3d.html:173
+msgid "Traditional design"
+msgstr "Традиционное проектирование"
+
+#: core/templates/servicii/proiectare-3d.html:176
+msgid ""
+"Traditional 2D design generates costly errors in execution, unforeseen "
+"conflicts between installations, and delays on site."
+msgstr ""
+"Традиционное 2D проектирование генерирует дорогостоящие ошибки при "
+"исполнении, непредвиденные конфликты между установками и задержки на объекте."
+
+#: core/templates/servicii/proiectare-3d.html:181
+msgid "Costly errors discovered late in execution"
+msgstr "Дорогостоящие ошибки, обнаруженные поздно при исполнении"
+
+#: core/templates/servicii/proiectare-3d.html:185
+msgid "Conflicts between installations and time losses"
+msgstr "Конфликты между установками и потери времени"
+
+#: core/templates/servicii/proiectare-3d.html:189
+msgid "Exceeded budgets and unplanned modifications"
+msgstr "Превышение бюджетов и незапланированные изменения"
+
+#: core/templates/servicii/proiectare-3d.html:197
+msgid "With ENERGIQ 3D technology"
+msgstr "С технологией ENERGIQ 3D"
+
+#: core/templates/servicii/proiectare-3d.html:200
+msgid ""
+"We use professional 3D design software (AutoCAD, Revit, EPLAN) for complete "
+"electrical installation modeling."
+msgstr ""
+"Используем профессиональное 3D программное обеспечение (AutoCAD, Revit, "
+"EPLAN) для полного моделирования электроустановки."
+
+#: core/templates/servicii/proiectare-3d.html:205
+msgid "Early detection of errors and conflicts"
+msgstr "Раннее обнаружение ошибок и конфликтов"
+
+#: core/templates/servicii/proiectare-3d.html:209
+msgid "Perfect coordination between all teams"
+msgstr "Идеальная координация между всеми командами"
+
+#: core/templates/servicii/proiectare-3d.html:213
+msgid "Precise budgets and execution without surprises"
+msgstr "Точные бюджеты и исполнение без сюрпризов"
+
+#: core/templates/servicii/proiectare-3d.html:226
+msgid "Guaranteed technical excellence"
+msgstr "Гарантированное техническое совершенство"
+
+#: core/templates/servicii/proiectare-3d.html:236
+msgid ""
+"Complete 3D models of electrical installations integrated with architecture"
+msgstr "Полные 3D модели электроустановок, интегрированные с архитектурой"
+
+#: core/templates/servicii/proiectare-3d.html:242
+msgid "Detailed execution plans with section and axonometric views"
+msgstr "Детальные планы исполнения с разрезами и аксонометрическими видами"
+
+#: core/templates/servicii/proiectare-3d.html:248
+msgid "Precise material lists automatically generated from the model"
+msgstr "Точные списки материалов, автоматически сгенерированные из модели"
+
+#: core/templates/servicii/proiectare-3d.html:254
+msgid "Automatic conflict detection between installations"
+msgstr "Автоматическое обнаружение конфликтов между установками"
+
+#: core/templates/servicii/proiectare-3d.html:260
+msgid "Technical documentation compliant with current standards"
+msgstr "Техническая документация, соответствующая действующим стандартам"
+
+#: core/templates/servicii/proiectare-3d.html:266
+msgid "Technical support during execution with quick updates"
+msgstr "Техническая поддержка во время исполнения с быстрыми обновлениями"
+
+#: core/templates/servicii/proiectare-3d.html:276
+msgid "Visualize your project in 3D"
+msgstr "Визуализируйте ваш проект в 3D"
+
+#: core/templates/servicii/proiectare-3d.html:279
+msgid ""
+"Request a free demonstration and see how 3D technology transforms electrical "
+"design."
+msgstr ""
+"Запросите бесплатную демонстрацию и увидьте, как 3D технология "
+"трансформирует электрическое проектирование."
+
+#: core/templates/servicii/proiectare-3d.html:282
+msgid "I want a 3D demo"
+msgstr "Хочу 3D демо"
+
+#: core/templates/servicii/studii-fezabilitate.html:20
+msgid "Strategic analysis"
+msgstr "Стратегический анализ"
+
+#: core/templates/servicii/studii-fezabilitate.html:23
+msgid "Energy Feasibility Studies"
+msgstr "Энергетические технико-экономические обоснования"
+
+#: core/templates/servicii/studii-fezabilitate.html:26
+msgid ""
+"Complete analyses for energy projects: technical, financial and risk "
+"evaluation. Informed decisions based on concrete data."
+msgstr ""
+"Полный анализ энергетических проектов: техническая, финансовая и рисковая "
+"оценка. Обоснованные решения на основе конкретных данных."
+
+#: core/templates/servicii/studii-fezabilitate.html:28
+msgid "Smart investments, predictable results"
+msgstr "Умные инвестиции, предсказуемые результаты"
+
+#: core/templates/servicii/studii-fezabilitate.html:41
+msgid "What type of energy project are you planning?"
+msgstr "Какой тип энергетического проекта вы планируете?"
+
+#: core/templates/servicii/studii-fezabilitate.html:43
+msgid "Photovoltaic system"
+msgstr "Фотоэлектрическая система"
+
+#: core/templates/servicii/studii-fezabilitate.html:44
+msgid "Energy efficiency"
+msgstr "Энергоэффективность"
+
+#: core/templates/servicii/studii-fezabilitate.html:45
+msgid "Building automation"
+msgstr "Автоматизация зданий"
+
+#: core/templates/servicii/studii-fezabilitate.html:46
+msgid "Complex/hybrid project"
+msgstr "Комплексный/гибридный проект"
+
+#: core/templates/servicii/studii-fezabilitate.html:51
+msgid "What is the estimated budget for the project?"
+msgstr "Какой предполагаемый бюджет проекта?"
+
+#: core/templates/servicii/studii-fezabilitate.html:53
+msgid "Under 50,000 EUR"
+msgstr "До 50 000 EUR"
+
+#: core/templates/servicii/studii-fezabilitate.html:54
+msgid "50,000 - 200,000 EUR"
+msgstr "50 000 - 200 000 EUR"
+
+#: core/templates/servicii/studii-fezabilitate.html:55
+msgid "200,000 - 500,000 EUR"
+msgstr "200 000 - 500 000 EUR"
+
+#: core/templates/servicii/studii-fezabilitate.html:56
+msgid "Over 500,000 EUR"
+msgstr "Свыше 500 000 EUR"
+
+#: core/templates/servicii/studii-fezabilitate.html:61
+msgid "What is the desired implementation timeline?"
+msgstr "Какие желаемые сроки реализации?"
+
+# ============================================
+# COMMON / MISC
+# ============================================
+#: core/templates/servicii/studii-fezabilitate.html:63
+msgid "Under 3 months"
+msgstr "До 3 месяцев"
+
+# ============================================
+# COMMON / MISC
+# ============================================
+#: core/templates/servicii/studii-fezabilitate.html:64
+msgid "3-6 months"
+msgstr "3-6 месяцев"
+
+# ============================================
+# COMMON / MISC
+# ============================================
+#: core/templates/servicii/studii-fezabilitate.html:65
+msgid "6-12 months"
+msgstr "6-12 месяцев"
+
+# ============================================
+# COMMON / MISC
+# ============================================
+#: core/templates/servicii/studii-fezabilitate.html:66
+msgid "Over 12 months"
+msgstr "Более 12 месяцев"
+
+#: core/templates/servicii/studii-fezabilitate.html:71
+msgid "What level of technical documentation do you have available?"
+msgstr "Какой уровень технической документации у вас есть?"
+
+#: core/templates/servicii/studii-fezabilitate.html:73
+msgid "Complete projects and plans"
+msgstr "Полные проекты и планы"
+
+#: core/templates/servicii/studii-fezabilitate.html:74
+msgid "Partial documentation"
+msgstr "Частичная документация"
+
+#: core/templates/servicii/studii-fezabilitate.html:75
+msgid "Basic information only"
+msgstr "Только базовая информация"
+
+#: core/templates/servicii/studii-fezabilitate.html:76
+msgid "No documentation"
+msgstr "Нет документации"
+
+#: core/templates/servicii/studii-fezabilitate.html:90
+msgid "High viability"
+msgstr "Высокая жизнеспособность"
+
+#: core/templates/servicii/studii-fezabilitate.html:92
+msgid ""
+"Your project has excellent chances of success! We recommend proceeding to "
+"the detailed study phase."
+msgstr ""
+"Ваш проект имеет отличные шансы на успех! Рекомендуем перейти к фазе "
+"детального исследования."
+
+#: core/templates/servicii/studii-fezabilitate.html:93
+msgid "Request complete study"
+msgstr "Запросить полное исследование"
+
+#: core/templates/servicii/studii-fezabilitate.html:96
+msgid "Medium viability"
+msgstr "Средняя жизнеспособность"
+
+#: core/templates/servicii/studii-fezabilitate.html:98
+msgid ""
+"The project requires additional analysis to optimize parameters. A "
+"preliminary study would clarify the risks."
+msgstr ""
+"Проект требует дополнительного анализа для оптимизации параметров. "
+"Предварительное исследование прояснит риски."
+
+#: core/templates/servicii/studii-fezabilitate.html:102
+msgid "Requires re-evaluation"
+msgstr "Требует переоценки"
+
+#: core/templates/servicii/studii-fezabilitate.html:104
+msgid ""
+"Current parameters present challenges. We recommend a consultation to "
+"identify alternatives."
+msgstr ""
+"Текущие параметры представляют сложности. Рекомендуем консультацию для "
+"выявления альтернатив."
+
+#: core/templates/servicii/studii-fezabilitate.html:105
+msgid "Schedule consultation"
+msgstr "Запланировать консультацию"
+
+#: core/templates/servicii/studii-fezabilitate.html:117
+msgid "Evaluate your project viability"
+msgstr "Оцените жизнеспособность вашего проекта"
+
+#: core/templates/servicii/studii-fezabilitate.html:118
+msgid "Answer a few questions for a quick estimate"
+msgstr "Ответьте на несколько вопросов для быстрой оценки"
+
+#: core/templates/servicii/studii-fezabilitate.html:125
+msgid "Step"
+msgstr "Шаг"
+
+#: core/templates/servicii/studii-fezabilitate.html:125
+msgid "of"
+msgstr "из"
+
+#: core/templates/servicii/studii-fezabilitate.html:126
+msgid "completed"
+msgstr "завершено"
+
+#: core/templates/servicii/studii-fezabilitate.html:163
+msgid "See evaluation"
+msgstr "Посмотреть оценку"
+
+#: core/templates/servicii/studii-fezabilitate.html:199
+msgid "ROI Analysis"
+msgstr "Анализ ROI"
+
+#: core/templates/servicii/studii-fezabilitate.html:200
+msgid "Included in study"
+msgstr "Включено в исследование"
+
+#: core/templates/servicii/studii-fezabilitate.html:203
+#: core/templates/servicii/studii-fezabilitate.html:272
+msgid "Implementation plan"
+msgstr "План реализации"
+
+#: core/templates/servicii/studii-fezabilitate.html:204
+msgid "Detailed"
+msgstr "Детальный"
+
+#: core/templates/servicii/studii-fezabilitate.html:207
+#: core/templates/servicii/studii-fezabilitate.html:262
+msgid "Risk assessment"
+msgstr "Оценка рисков"
+
+#: core/templates/servicii/studii-fezabilitate.html:208
+msgid "Complete"
+msgstr "Полный"
+
+#: core/templates/servicii/studii-fezabilitate.html:219
+msgid "Redo evaluation"
+msgstr "Повторить оценку"
+
+#: core/templates/servicii/studii-fezabilitate.html:231
+msgid "What a complete feasibility study includes"
+msgstr "Что включает полное технико-экономическое обоснование"
+
+#: core/templates/servicii/studii-fezabilitate.html:242
+msgid "Technical analysis"
+msgstr "Технический анализ"
+
+#: core/templates/servicii/studii-fezabilitate.html:243
+msgid ""
+"Detailed evaluation of technical requirements, compatibility and available "
+"solutions"
+msgstr ""
+"Детальная оценка технических требований, совместимости и доступных решений"
+
+#: core/templates/servicii/studii-fezabilitate.html:252
+msgid "Financial analysis"
+msgstr "Финансовый анализ"
+
+#: core/templates/servicii/studii-fezabilitate.html:253
+msgid ""
+"Investment calculation, savings, ROI and cash-flow over the entire lifespan"
+msgstr ""
+"Расчёт инвестиций, экономии, ROI и денежного потока на весь срок службы"
+
+#: core/templates/servicii/studii-fezabilitate.html:263
+msgid ""
+"Identification and quantification of technical, financial and implementation "
+"risks"
+msgstr ""
+"Идентификация и количественная оценка технических, финансовых и рисков "
+"внедрения"
+
+#: core/templates/servicii/studii-fezabilitate.html:273
+msgid ""
+"Detailed timeline with stages, required resources and critical milestones"
+msgstr ""
+"Детальный график с этапами, необходимыми ресурсами и критическими вехами"
+
+#: core/templates/servicii/studii-fezabilitate.html:282
+msgid "Legal compliance"
+msgstr "Юридическое соответствие"
+
+#: core/templates/servicii/studii-fezabilitate.html:283
+msgid ""
+"Verification of legal requirements, necessary permits and applicable "
+"standards"
+msgstr ""
+"Проверка юридических требований, необходимых разрешений и применимых "
+"стандартов"
+
+#: core/templates/servicii/studii-fezabilitate.html:292
+msgid "Final recommendations"
+msgstr "Итоговые рекомендации"
+
+#: core/templates/servicii/studii-fezabilitate.html:293
+msgid "Clear GO/NO-GO conclusion with justification and recommended next steps"
+msgstr ""
+"Чёткое заключение GO/NO-GO с обоснованием и рекомендуемыми следующимишагами"
+
+#: core/templates/servicii/studii-fezabilitate.html:303
+msgid "The development process"
+msgstr "Процесс разработки"
+
+#: core/templates/servicii/studii-fezabilitate.html:311
+msgid "Data collection"
+msgstr "Сбор данных"
+
+#: core/templates/servicii/studii-fezabilitate.html:312
+msgid "We gather all relevant information about the project and context"
+msgstr "Собираем всю релевантную информацию о проекте и контексте"
+
+#: core/templates/servicii/studii-fezabilitate.html:319
+msgid "Analysis"
+msgstr "Анализ"
+
+#: core/templates/servicii/studii-fezabilitate.html:320
+msgid "We evaluate each technical, financial and operational aspect"
+msgstr "Оцениваем каждый технический, финансовый и операционный аспект"
+
+#: core/templates/servicii/studii-fezabilitate.html:327
+msgid "Modeling"
+msgstr "Моделирование"
+
+#: core/templates/servicii/studii-fezabilitate.html:328
+msgid "We create scenarios and simulations for various configurations"
+msgstr "Создаём сценарии и симуляции для различных конфигураций"
+
+#: core/templates/servicii/studii-fezabilitate.html:335
+msgid "Report"
+msgstr "Отчёт"
+
+#: core/templates/servicii/studii-fezabilitate.html:336
+msgid "We deliver complete documentation with clear recommendations"
+msgstr "Предоставляем полную документацию с чёткими рекомендациями"
+
+#: core/templates/servicii/studii-fezabilitate.html:345
+msgid "Safe investments start with solid data"
+msgstr "Безопасные инвестиции начинаются с надёжных данных"
+
+#: core/templates/servicii/studii-fezabilitate.html:347
+msgid ""
+"Don't leave important projects to chance. Request a feasibility study and "
+"make informed decisions."
+msgstr ""
+"Не оставляйте важные проекты на волю случая. Запросите технико-экономическое "
+"обоснование и принимайте обоснованные решения."
+
+#: core/templates/servicii/studii-fezabilitate.html:357
+msgid "Request study"
+msgstr "Запросить исследование"
+
+# URL paths (for i18n_patterns)
+#: core/urls.py:9
+msgid "contact/"
+msgstr "kontakt/"
+
+#: core/urls.py:10
+msgid "services/"
+msgstr "uslugi/"
+
+#: core/urls.py:11
+msgid "services/3d-design/"
+msgstr "uslugi/3d-proektirovanie/"
+
+#: core/urls.py:12
+msgid "services/installation-maintenance/"
+msgstr "uslugi/montazh-obsluzhivanie/"
+
+#: core/urls.py:13
+msgid "services/renewable-energy/"
+msgstr "uslugi/vozobnovlyaemaya-energiya/"
+
+#: core/urls.py:14
+msgid "services/energy-audits/"
+msgstr "uslugi/energeticheskie-audity/"
+
+#: core/urls.py:15
+msgid "services/automation/"
+msgstr "uslugi/avtomatizaciya/"
+
+#: core/urls.py:16
+msgid "services/feasibility-studies/"
+msgstr "uslugi/tekhniko-ekonomicheskie-obosnovaniya/"
+
+#: core/urls.py:17
+msgid "projects/"
+msgstr "proekty/"
+
+#: core/urls.py:18
+msgid "about-us/"
+msgstr "o-nas/"
+
+#: core/urls.py:19
+#, fuzzy
+#| msgid "Privacy Policy"
+msgid "privacy-policy/"
+msgstr "Политика конфиденциальности"
+
+#: core/urls.py:20
+msgid "terms-and-conditions/"
+msgstr ""
+
+#: core/views.py:52
+msgid "How much does a photovoltaic system for a house cost?"
+msgstr "Сколько стоит фотоэлектрическая система для дома?"
+
+#: core/views.py:53
+msgid ""
+"The cost varies depending on consumption and size. For an average house, "
+"systems start from 5,000-8,000 EUR for 5kW. We offer free consultation to "
+"calculate exactly which system suits you."
+msgstr ""
+"Стоимость варьируется в зависимости от потребления и размера. Для среднего "
+"дома системы начинаются от 5 000-8 000 EUR за 5 кВт. Мы предлагаем "
+"бесплатную консультацию, чтобы рассчитать, какая система вам подходит."
+
+#: core/views.py:56
+msgid "How long does it take to recover the investment?"
+msgstr "Через сколько окупается инвестиция?"
+
+#: core/views.py:57
+msgid ""
+"On average, a photovoltaic system pays for itself in 4-7 years, depending on "
+"your consumption and energy tariffs. After this period, the energy produced "
+"is practically free for the next 20+ years."
+msgstr ""
+"В среднем фотоэлектрическая система окупается за 4-7 лет, в зависимости от "
+"вашего потребления и тарифов на энергию. После этого периода произведённая "
+"энергия практически бесплатна в течение следующих 20+ лет."
+
+#: core/views.py:60
+msgid "What warranty do solar panels have?"
+msgstr "Какая гарантия на солнечные панели?"
+
+#: core/views.py:61
+#, fuzzy, python-format
+#| msgid ""
+#| "The premium solar panels we install come with a 25-year performance "
+#| "warranty (min. 80% efficiency). Inverters have a 5-10 year warranty. We "
+#| "also offer a 5-year installation warranty."
+msgid ""
+"The premium solar panels we install come with a 25-year performance warranty "
+"(min. 80% efficiency). Inverters have a 5-10 year warranty. We also offer a "
+"5-year installation warranty."
+msgstr ""
+"Премиальные солнечные панели, которые мы устанавливаем, имеют 25-летнюю "
+"гарантию производительности (мин. 80%% эффективности). Инверторы имеют "
+"гарантию 5-10 лет. Мы также предлагаем 5-летнюю гарантию на установку."
+
+#: core/views.py:64
+msgid "Can I sell excess energy to the grid?"
+msgstr "Могу ли я продавать избыток энергии в сеть?"
+
+#: core/views.py:65
+msgid ""
+"Yes! In Moldova and Romania there are net metering systems that allow you to "
+"sell excess energy back to the grid, further reducing your monthly costs."
+msgstr ""
+"Да! В Молдове и Румынии существуют системы нетто-учёта, которые позволяют "
+"продавать избыточную энергию обратно в сеть, ещё больше снижая ваши "
+"ежемесячные расходы."
+
+#: core/views.py:68
+msgid "Do panels work in winter or cloudy weather?"
+msgstr "Работают ли панели зимой или в пасмурную погоду?"
+
+#: core/views.py:69
+msgid ""
+"Yes, solar panels work even in diffuse light conditions. Production is lower "
+"in winter, but modern systems are optimized for the climate in Moldova and "
+"Romania."
+msgstr ""
+"Да, солнечные панели работают даже при рассеянном свете. Производство зимой "
+"ниже, но современные системы оптимизированы для климата Молдовы и Румынии."
+
+# Language names
+#: energiq/settings.py:139
+msgid "Română"
+msgstr "Română"
+
+#: energiq/settings.py:140
+msgid "Русский"
+msgstr "Русский"
+
+#: energiq/settings.py:141
+msgid "English"
+msgstr "English"
+
+#: energiq/urls.py:30
+msgid "blog/"
+msgstr "blog/"
+
+#~ msgid "Privacy"
+#~ msgstr "Конфиденциальность"
+
+#~ msgid "Terms"
+#~ msgstr "Условия"
+
+#~ msgid "Cookies"
+#~ msgstr "Cookies"
+
+# ============================================
+# HOME PAGE (index.html)
+# ============================================
+# Hero Section
+#~ msgid "High-precision energy solutions"
+#~ msgstr "Высокоточные энергетические решения"
+
+#~ msgid "high precision"
+#~ msgstr "высокая точность"
+
+#~ msgid ""
+#~ "Customized projects with 3D precision. We optimize every detail for your "
+#~ "comfort."
+#~ msgstr ""
+#~ "Индивидуальные проекты с 3D точностью. Оптимизируем каждую деталь для "
+#~ "вашего комфорта."
+
+#~ msgid ""
+#~ "We visualize everything before implementation. Zero surprises, perfect "
+#~ "results."
+#~ msgstr ""
+#~ "Визуализируем всё до реализации. Ноль сюрпризов, идеальные результаты."
+
+#~ msgid ""
+#~ "Accredited energy auditor. Authorized electrician. 5+ years experience."
+#~ msgstr ""
+#~ "Аккредитованный энергоаудитор. Лицензированный электрик. 5+ лет опыта."
+
+#~ msgid "You invest correctly. Save in the long term. Extended warranty."
+#~ msgstr ""
+#~ "Инвестируете правильно. Экономите в долгосрочной перспективе. Расширенная "
+#~ "гарантия."
+
+#~ msgid "CEO"
+#~ msgstr "Генеральный директор"
+
+#~ msgid "Moldova"
+#~ msgstr "Молдова"
+
+#~ msgid "We will contact you within 2 hours on business days"
+#~ msgstr "Свяжемся с вами в течение 2 часов в рабочие дни"
+
+#~ msgid ""
+#~ "Reduce energy consumption by at least 25% and full compliance with "
+#~ "current safety standards."
+#~ msgstr ""
+#~ "Снижение энергопотребления минимум на 25% и полное соответствие "
+#~ "современным стандартам безопасности."
+
+#~ msgid "Installation of 250 kWp solar panels on roofs"
+#~ msgstr "Монтаж 250 кВт солнечных панелей на крышах"
+
+#~ msgid ""
+#~ "Complete automation for maximum comfort and 30% reduction in operational "
+#~ "expenses."
+#~ msgstr ""
+#~ "Полная автоматизация для максимального комфорта и снижение операционных "
+#~ "расходов на 30%."
+
+#~ msgid "180 kWp solar panels distributed across 4 locations"
+#~ msgstr "180 кВт солнечных панелей, распределённых по 4 локациям"
+
+#~ msgid "Logistics & Storage"
+#~ msgstr "Логистика и складирование"
+
+#~ msgid ""
+#~ "Design and implementation of state-of-the-art electrical installation "
+#~ "with focus on sustainability."
+#~ msgstr ""
+#~ "Проектирование и внедрение современной электроустановки с акцентом на "
+#~ "устойчивость."
+
+#~ msgid "Fast charging stations for electric vehicle fleet"
+#~ msgstr "Станции быстрой зарядки для парка электромобилей"
+
+# ============================================
+# ABOUT US PAGE
+# ============================================
+#~ msgid "Building the future of safe and smart energy"
+#~ msgstr "Строим будущее безопасной и умной энергетики"
+
+#~ msgid "We respect the strictest security standards and certifications"
+#~ msgstr "Соблюдаем самые строгие стандарты безопасности и сертификации"
+
+#~ msgid "We use cutting-edge technology and proven expertise"
+#~ msgstr "Используем передовые технологии и проверенную экспертизу"
+
+#~ msgid "Let's build together the future of energy"
+#~ msgstr "Давайте вместе строить будущее энергетики"
+
+#~ msgid "Enter phone number without international prefix"
+#~ msgstr "Введите номер телефона без международного кода"
