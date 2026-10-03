@@ -1,7 +1,7 @@
 #!/bin/bash
 # ENERGIQ Server Setup Script
 # Run this on the VPS as root: bash server-setup.sh
-# Before running: 1) Update DB_PASSWORD variable below
+# Before running: 1) export DB_PASSWORD=... (must match .env)
 #                 2) Ensure DNS is pointing to this server
 
 set -e  # Exit on any error
@@ -11,7 +11,7 @@ APP_NAME="energiq"
 APP_DIR="/var/www/energiq"
 DB_NAME="energiq_db"
 DB_USER="energiq_user"
-DB_PASSWORD="***REMOVED***"  # CHANGE THIS - must match .env
+DB_PASSWORD="${DB_PASSWORD:?export DB_PASSWORD first}"
 DOMAIN="energiq.md"
 
 # Colors for output
